@@ -13,14 +13,14 @@
     FixedVersion: 1.4-r0
     Status: fixed
     Layer:
-      Digest: sha256:4fb2480d338abc982ac2f44edf25b65b6f27d0771a62af37ee9f557edefe11af
-      DiffID: sha256:a0a4ea065526659c180c5308d5257edf1da87eef1c8900d019c212a8c4bc3fcb
+      Digest: sha256:3d63e78b9b14ba0494de43cbf9b0eaf95f824e0440a6c48b27718bc21ee75afc
+      DiffID: sha256:987a27fea766ecba4d9e84fc6ab48197fe9d06e2ef2befd65fae3e9aa4ddac72
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-4738
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:10394bab233e7d421cc9ce50d302995d5e6b011190726ddf448d996f2d515aa3
+    Fingerprint: sha256:7e349ff861754dab0fbda8407614537ddb20f0c7238ff2269a11754eda02268e
     Title: Improper Restriction of Operations within the Bounds of a Memory Buffe ...
     Description: |-
       Improper Restriction of Operations within the Bounds of a Memory Buffer vulnerability in OSGeo gdal (frmts/zlib/contrib/infback9 modules). This vulnerability is associated with program files inftree9.C‎.
