@@ -22,16 +22,16 @@
                               ├ InstalledVersion: v1.27.3 
                               ├ FixedVersion    : 1.26.11, 1.27.4 
                               ├ Status          : fixed 
-                              ├ Layer            ╭ Digest: sha256:b0d55fd96911a1f8821a8850fc6e9d73237a185de24ac
-                              │                  │         e1c181d7c3239fc4f43 
-                              │                  ╰ DiffID: sha256:cd49f46787cc4148524fb829896e4d00649316877e0bd
-                              │                            00942a134527614d3db 
+                              ├ Layer            ╭ Digest: sha256:f63dabdf9b1e1310606ed3309db6ae160e09414cd5e15
+                              │                  │         381a825f20e325cb1d2 
+                              │                  ╰ DiffID: sha256:80fa520073b1e84ee775b874d80c1c86edac85b996cd0
+                              │                            412e1591c5d38a4d419 
                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
                               ├ DataSource       ╭ ID  : govulndb 
                               │                  ├ Name: The Go Vulnerability Database 
                               │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                              ├ Fingerprint     : sha256:66b3d603c580f2cfa1224b3ee8092194d32b7b50d786c95301676e
-                              │                   7c9e2f9c38 
+                              ├ Fingerprint     : sha256:6c99bd29230802be1b0baa5a79ea1978ab7054014e96d1e85d0ee4
+                              │                   5d1c2b6436 
                               ├ Title           : net/http: golang: net/http: Denial of Service via race
                               │                   condition when handling oversized HTTP/1 requests 
                               ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
@@ -62,7 +62,6 @@
                               ├ References                                                                    
                               │                  ─────────────────────────────────────────────────────────────
                               │                  https://access.redhat.com/errata/RHSA-2026:102586            
-                              │                  https://access.redhat.com/errata/RHSA-2026:102592            
                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                               │                  https://bugzilla.redhat.com/2571442                          
                               │                  https://bugzilla.redhat.com/2571443                          
@@ -101,7 +100,7 @@
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                              │                  https://errata.almalinux.org/8/ALSA-2026-102592.html         
+                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
                               │                  https://errata.rockylinux.org/RLSA-2026:102586               
                               │                  https://go.dev/cl/862185                                     
                               │                  https://go.dev/issue/82563                                   
