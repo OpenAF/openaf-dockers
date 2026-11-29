@@ -11,16 +11,16 @@
 │                             ├ InstalledVersion: 1.3.2-r1 
 │                             ├ FixedVersion    : 1.4-r0 
 │                             ├ Status          : fixed 
-│                             ├ Layer            ╭ Digest: sha256:05b172837c93e43df03998cebbddc1371d5bd759d0e95
-│                             │                  │         a39bae1eea507c6f65d 
-│                             │                  ╰ DiffID: sha256:4a6985960d1f697583f2ac25eb924d5ca639dc48eaa40
-│                             │                            97feb9c3030fc5c91ed 
+│                             ├ Layer            ╭ Digest: sha256:335ff677a5fd6f480b4f3d0766c0f0ed67b059ce16e90
+│                             │                  │         4dabbc3a53576b6371e 
+│                             │                  ╰ DiffID: sha256:2f46e586977cd0fee8741ff0503d969059a2baffacf6d
+│                             │                            9c228f530f44fa9d834 
 │                             ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4738 
 │                             ├ DataSource       ╭ ID  : alpine 
 │                             │                  ├ Name: Alpine Secdb 
 │                             │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                             ├ Fingerprint     : sha256:65d64110b330fffc6ae32cd8bfd30129a567455702909375338b76
-│                             │                   c41e4ae469 
+│                             ├ Fingerprint     : sha256:f8eec51f95a8dd51d4c7fd48e036897da11e668d0a9db835add976
+│                             │                   ca42386809 
 │                             ├ Title           : Improper Restriction of Operations within the Bounds of a
 │                             │                   Memory Buffe ... 
 │                             ├ Description     : Improper Restriction of Operations within the Bounds of a
