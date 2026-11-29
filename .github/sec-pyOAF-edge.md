@@ -20,8 +20,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:6637de6509905ddac0840154b98410bbd6d269f529f742dc008d4
-│                       │      │                   3b6e01da15c 
+│                       │      ├ Fingerprint     : sha256:2254d1f220c655567fea982a96e930078cd9bf08883aa70d615af
+│                       │      │                   80e43ae35bd 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -120,8 +120,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:79a8e1316f3d70861ec830cd9dd28cbf42b294b7fd105911b6181
-│                       │      │                   0e14906c3d0 
+│                       │      ├ Fingerprint     : sha256:cee1bdcfdb551f55183c35c2a91812ca704090a196408bad24643
+│                       │      │                   5f5c4a7ff80 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -200,8 +200,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:395fcebcf40fe9b5fc80544ac100294a220cbf8bdcad756eb8064
-│                       │      │                   3b3336a4d28 
+│                       │      ├ Fingerprint     : sha256:f30e5b36e2dac6150b1c891012cb28de7d021d3e970248289faa4
+│                       │      │                   67033bbabdf 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -300,8 +300,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:92d34db9c6ace4fa622ff1b7e1d789eae448ba312938efb2e234e
-│                       │      │                   bbdc16e739e 
+│                       │      ├ Fingerprint     : sha256:fae8a7210b1c96f9b9743119fe322ac89f206314b944546724700
+│                       │      │                   d309c84899d 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -385,8 +385,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:6788f9c38d66146f2511bc11c09ae18e496b45e092b20ab6bb506
-│                       │      │                   3bbd91e4587 
+│                       │      ├ Fingerprint     : sha256:aca7b3bb0d222ec14707cde842845713944f0f6153d56caf08392
+│                       │      │                   95b426333b9 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -470,8 +470,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:0cb60d5ee93376ce7ee1038e5dc90002db32f6843ccb288a44cee
-│                       │      │                   88c0854138f 
+│                       │      ├ Fingerprint     : sha256:16b55eaa8860ba0faf6b1b9c3a6105851793e346d8729f4895554
+│                       │      │                   7122bd7ae0a 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -570,8 +570,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:f9f38cd1b9edadef6dd8856bd435ba2a26dee3350d7a05137de4a
-│                       │      │                   97e2f16024a 
+│                       │      ├ Fingerprint     : sha256:ae8763c8977892d848fb8616227c6cf1694d8ac8a10510361b553
+│                       │      │                   db053a76f50 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -650,8 +650,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:97a379ab0db007940dd70712b3519a3d2589bd271e40c859f32e4
-│                       │      │                   586d19c20af 
+│                       │      ├ Fingerprint     : sha256:2f3bd7933e6317c59f53dbef65c8d688264c83db88dec6467e9ba
+│                       │      │                   06a7c2b0e97 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -750,8 +750,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:6f8ffc5b4f4e863ed4035674c4f286458a5b1e9a3d8ed98a7b0ef
-│                       │      │                   55afbe60ff3 
+│                       │      ├ Fingerprint     : sha256:ab95e14c779c94feb6ee83500c51f353f9049a65d2bb54acce504
+│                       │      │                   4823a6bc01f 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -835,8 +835,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:829dfc4a49ceee6548eeea72f964f56d2d02f5e896c370fe02e2b
-│                       │      │                   33e8d16541d 
+│                       │      ├ Fingerprint     : sha256:d94cd9056b9c1d52f54b1b2e9b8db843d11991642aa8804284cbb
+│                       │      │                   15e09333fd5 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -920,8 +920,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:84d5b71f929c0116285338e51ddaa28ae26971d68a4bdda965f45
-│                       │      │                   9eee079db9a 
+│                       │      ├ Fingerprint     : sha256:7ce7312f7a82c986657f4b292ab554d815f22c2ada582d2c5ed85
+│                       │      │                   07ae15da4f2 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -1020,8 +1020,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:f694363b743b0f1ffc60fb53117741ed9af00da4c35d4baf3f18a
-│                       │      │                   09ecd1ebc5a 
+│                       │      ├ Fingerprint     : sha256:d5771bda94a149d1e9176dab259421aaeacda6255a5325a055c88
+│                       │      │                   e78a1ffcf76 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -1100,8 +1100,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:e0eb86144895c2f1d6d5d3e2ce00b5ee73774256419458afba5e0
-│                       │      │                   b1b65a8a7bb 
+│                       │      ├ Fingerprint     : sha256:de8811b486a3299ec14df9ca289b93e437b928402beb8bfcf4d0b
+│                       │      │                   f54f810310e 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -1200,8 +1200,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:9ec692becbdd338f739f2c7a655e07a29a0cdfff5fb874fcb37e8
-│                       │      │                   27d9eadd4b6 
+│                       │      ├ Fingerprint     : sha256:3eaf4437d138b44b92d98b9af448137a12960edb5132c77458635
+│                       │      │                   96b74500a35 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -1285,8 +1285,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:82700b63dc4d695dfa851fb26f592923569cffa975e4f19bc8da3
-│                       │      │                   92c49d2d8ed 
+│                       │      ├ Fingerprint     : sha256:d003cf4516c6684bae40035533d921e0e153edcea625ab82fedec
+│                       │      │                   33c3a657d37 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -1369,8 +1369,8 @@
 │                              ├ DataSource       ╭ ID  : alpine 
 │                              │                  ├ Name: Alpine Secdb 
 │                              │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                              ├ Fingerprint     : sha256:43a14f3b9e6856704d449c08b6f15381645bd88df57575a681d4b
-│                              │                   f65c0a2083e 
+│                              ├ Fingerprint     : sha256:f38778d39012207641f8a17ac7129b78613751e46127e50db1168
+│                              │                   de8ac3f93dc 
 │                              ├ Title           : Improper Restriction of Operations within the Bounds of a
 │                              │                   Memory Buffe ... 
 │                              ├ Description     : Improper Restriction of Operations within the Bounds of a
