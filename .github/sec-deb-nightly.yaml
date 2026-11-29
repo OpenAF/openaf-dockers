@@ -23,14 +23,14 @@
     FixedVersion: 1.26.11, 1.27.4
     Status: fixed
     Layer:
-      Digest: sha256:f63dabdf9b1e1310606ed3309db6ae160e09414cd5e15381a825f20e325cb1d2
-      DiffID: sha256:80fa520073b1e84ee775b874d80c1c86edac85b996cd0412e1591c5d38a4d419
+      Digest: sha256:a8623d9b2fdc677eec4265cb9261551a370be71387ae84e485bcaa9509aea52c
+      DiffID: sha256:379bf683c230442a1ec372fef39f625d613932a844d78953de1f82ce81b948fe
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97054
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:6c99bd29230802be1b0baa5a79ea1978ab7054014e96d1e85d0ee45d1c2b6436
+    Fingerprint: sha256:888c176bb274b094733aec10e11213c8444c1265b6b3ae40a749bf8d67d17979
     Title: 'net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests'
     Description: 'For HTTP/1 servers, when MaxBytesReader''s limit is exceeded, "Connection: close" header is automatically set without synchronization, which might race with another header being set explicitly in the server handler. As a result, an HTTP/1 server that utilizes MaxBytesReader or MaxBytesHandler can crash due to runtime panic if its handler reads the request body concurrently with writing the response header.'
     Severity: MEDIUM
@@ -39,7 +39,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -54,6 +54,7 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
+    - https://access.redhat.com/errata/RHSA-2026:102592
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -92,7 +93,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-    - https://errata.almalinux.org/9/ALSA-2026-102586.html
+    - https://errata.almalinux.org/8/ALSA-2026-102592.html
     - https://errata.rockylinux.org/RLSA-2026:102586
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
