@@ -164,6 +164,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-770
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -187,6 +188,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107494             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107494             
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
@@ -267,6 +270,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-401
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -288,6 +292,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124709             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261117.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-124709             
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
@@ -373,6 +379,7 @@
 │                       │      │                  CWE-835
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -394,6 +401,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107496             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107496             
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
@@ -472,6 +481,7 @@
 │                       │      │                  CWE-407
 │                       │      │                  CWE-400
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -495,6 +505,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121482             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121482             
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
@@ -560,6 +572,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-476
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -583,6 +596,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-84786              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-84786              
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
@@ -669,6 +684,8 @@
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
 │                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
+│                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-95691              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
@@ -753,6 +770,7 @@
 │                       │      │                  CWE-125
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -774,6 +792,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-95692              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-95692              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
@@ -871,6 +891,7 @@
 │                       │      │                  CWE-416
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -892,6 +913,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107493             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261117.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107493             
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
@@ -1245,6 +1268,7 @@
 │                       │      │                  CWE-325
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -1266,6 +1290,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88823              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-88823              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
@@ -1325,6 +1351,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-770
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1348,6 +1375,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107494             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107494             
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
@@ -1428,6 +1457,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-401
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1449,6 +1479,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124709             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261117.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-124709             
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
@@ -1534,6 +1566,7 @@
 │                       │      │                  CWE-835
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1555,6 +1588,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107496             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107496             
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
@@ -1633,6 +1668,7 @@
 │                       │      │                  CWE-407
 │                       │      │                  CWE-400
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1656,6 +1692,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121482             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121482             
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
@@ -1721,6 +1759,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-476
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1744,6 +1783,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-84786              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-84786              
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
@@ -1830,6 +1871,8 @@
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
 │                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
+│                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-95691              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
@@ -1914,6 +1957,7 @@
 │                       │      │                  CWE-125
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -1935,6 +1979,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-95692              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-95692              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
@@ -2032,6 +2078,7 @@
 │                       │      │                  CWE-416
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -2053,6 +2100,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107493             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261117.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107493             
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
@@ -2406,6 +2455,7 @@
 │                       │      │                  CWE-325
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -2427,6 +2477,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88823              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-88823              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
@@ -2486,6 +2538,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-770
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2509,6 +2562,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107494             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107494             
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
@@ -2589,6 +2644,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-401
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2610,6 +2666,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124709             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261117.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-124709             
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
@@ -2695,6 +2753,7 @@
 │                       │      │                  CWE-835
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2716,6 +2775,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107496             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107496             
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
@@ -2794,6 +2855,7 @@
 │                       │      │                  CWE-407
 │                       │      │                  CWE-400
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2817,6 +2879,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-121482             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-121482             
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
@@ -2882,6 +2946,7 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-476
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2905,6 +2970,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-84786              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261124.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-84786              
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
@@ -2991,6 +3058,8 @@
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
 │                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
+│                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-95691              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
@@ -3075,6 +3144,7 @@
 │                       │      │                  CWE-125
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -3096,6 +3166,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-95692              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-95692              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
@@ -3193,6 +3265,7 @@
 │                       │      │                  CWE-416
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -3214,6 +3287,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-107493             
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261117.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-107493             
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
@@ -3567,6 +3642,7 @@
 │                       │      │                  CWE-325
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -3588,6 +3664,8 @@
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-88823              
 │                       │      │                                                                               
 │                       │      │                  https://openssl-library.org/news/secadv/20261110.txt         
+│                       │      │                                                                               
+│                       │      │                  https://ubuntu.com/security/notices/USN-9466-1               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-88823              
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
