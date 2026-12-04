@@ -127,6 +127,7 @@
     - CWE-770
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -145,6 +146,7 @@
     - https://github.com/openssl/openssl/pull/33544
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107494
     PublishedDate: '2026-11-18T12:17:01.347Z'
     LastModifiedDate: '2026-11-24T12:17:15.133Z'
@@ -207,6 +209,7 @@
     - CWE-401
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -224,6 +227,7 @@
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-124709
     PublishedDate: '2026-11-17T09:17:27.227Z'
     LastModifiedDate: '2026-11-17T22:17:22.377Z'
@@ -291,6 +295,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -308,6 +313,7 @@
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
@@ -370,6 +376,7 @@
     - CWE-400
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -388,6 +395,7 @@
     - https://github.com/openssl/openssl/pull/33546
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-121482
     PublishedDate: '2026-11-18T12:17:04.423Z'
     LastModifiedDate: '2026-11-24T12:17:17.953Z'
@@ -445,6 +453,7 @@
     - CWE-476
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -463,6 +472,7 @@
     - https://github.com/openssl/openssl/pull/33634
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-84786
     PublishedDate: '2026-11-18T12:17:23.473Z'
     LastModifiedDate: '2026-11-24T12:17:26.13Z'
@@ -533,6 +543,7 @@
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95691
     PublishedDate: '2026-11-10T19:21:39.377Z'
     LastModifiedDate: '2026-11-16T20:19:19.43Z'
@@ -598,6 +609,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -615,6 +627,7 @@
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95692
     PublishedDate: '2026-11-10T19:21:39.53Z'
     LastModifiedDate: '2026-11-16T19:17:54.88Z'
@@ -690,6 +703,7 @@
     VendorSeverity:
       azure: 3
       julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
@@ -707,6 +721,7 @@
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107493
     PublishedDate: '2026-11-17T09:17:25.87Z'
     LastModifiedDate: '2026-11-17T22:17:20.83Z'
@@ -985,6 +1000,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
@@ -1002,6 +1018,7 @@
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
@@ -1051,6 +1068,7 @@
     - CWE-770
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -1069,6 +1087,7 @@
     - https://github.com/openssl/openssl/pull/33544
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107494
     PublishedDate: '2026-11-18T12:17:01.347Z'
     LastModifiedDate: '2026-11-24T12:17:15.133Z'
@@ -1131,6 +1150,7 @@
     - CWE-401
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -1148,6 +1168,7 @@
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-124709
     PublishedDate: '2026-11-17T09:17:27.227Z'
     LastModifiedDate: '2026-11-17T22:17:22.377Z'
@@ -1215,6 +1236,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -1232,6 +1254,7 @@
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
@@ -1294,6 +1317,7 @@
     - CWE-400
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -1312,6 +1336,7 @@
     - https://github.com/openssl/openssl/pull/33546
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-121482
     PublishedDate: '2026-11-18T12:17:04.423Z'
     LastModifiedDate: '2026-11-24T12:17:17.953Z'
@@ -1369,6 +1394,7 @@
     - CWE-476
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -1387,6 +1413,7 @@
     - https://github.com/openssl/openssl/pull/33634
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-84786
     PublishedDate: '2026-11-18T12:17:23.473Z'
     LastModifiedDate: '2026-11-24T12:17:26.13Z'
@@ -1457,6 +1484,7 @@
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95691
     PublishedDate: '2026-11-10T19:21:39.377Z'
     LastModifiedDate: '2026-11-16T20:19:19.43Z'
@@ -1522,6 +1550,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -1539,6 +1568,7 @@
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95692
     PublishedDate: '2026-11-10T19:21:39.53Z'
     LastModifiedDate: '2026-11-16T19:17:54.88Z'
@@ -1614,6 +1644,7 @@
     VendorSeverity:
       azure: 3
       julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
@@ -1631,6 +1662,7 @@
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107493
     PublishedDate: '2026-11-17T09:17:25.87Z'
     LastModifiedDate: '2026-11-17T22:17:20.83Z'
@@ -1909,6 +1941,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
@@ -1926,6 +1959,7 @@
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
@@ -1975,6 +2009,7 @@
     - CWE-770
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -1993,6 +2028,7 @@
     - https://github.com/openssl/openssl/pull/33544
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107494
     PublishedDate: '2026-11-18T12:17:01.347Z'
     LastModifiedDate: '2026-11-24T12:17:15.133Z'
@@ -2055,6 +2091,7 @@
     - CWE-401
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -2072,6 +2109,7 @@
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-124709
     PublishedDate: '2026-11-17T09:17:27.227Z'
     LastModifiedDate: '2026-11-17T22:17:22.377Z'
@@ -2139,6 +2177,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -2156,6 +2195,7 @@
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
@@ -2218,6 +2258,7 @@
     - CWE-400
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -2236,6 +2277,7 @@
     - https://github.com/openssl/openssl/pull/33546
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-121482
     PublishedDate: '2026-11-18T12:17:04.423Z'
     LastModifiedDate: '2026-11-24T12:17:17.953Z'
@@ -2293,6 +2335,7 @@
     - CWE-476
     VendorSeverity:
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -2311,6 +2354,7 @@
     - https://github.com/openssl/openssl/pull/33634
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-84786
     PublishedDate: '2026-11-18T12:17:23.473Z'
     LastModifiedDate: '2026-11-24T12:17:26.13Z'
@@ -2381,6 +2425,7 @@
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95691
     PublishedDate: '2026-11-10T19:21:39.377Z'
     LastModifiedDate: '2026-11-16T20:19:19.43Z'
@@ -2446,6 +2491,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -2463,6 +2509,7 @@
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95692
     PublishedDate: '2026-11-10T19:21:39.53Z'
     LastModifiedDate: '2026-11-16T19:17:54.88Z'
@@ -2538,6 +2585,7 @@
     VendorSeverity:
       azure: 3
       julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
@@ -2555,6 +2603,7 @@
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107493
     PublishedDate: '2026-11-17T09:17:25.87Z'
     LastModifiedDate: '2026-11-17T22:17:20.83Z'
@@ -2833,6 +2882,7 @@
     VendorSeverity:
       azure: 2
       julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
@@ -2850,6 +2900,7 @@
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
