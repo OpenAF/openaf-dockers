@@ -20,8 +20,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:a9c6ad6a3c750b0e170601c1bd6f188c46dcaa91191c0409205a2
-│                       │      │                   1261b1ce262 
+│                       │      ├ Fingerprint     : sha256:8df1d4d26216ca310998d5bd085f35de638498955a988eaa522f2
+│                       │      │                   232a91e1003 
 │                       │      ├ Title           : busybox: BusyBox: Information disclosure via unconfigured
 │                       │      │                   HTTP daemon document root 
 │                       │      ├ Description     : Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox
@@ -73,8 +73,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:780c3d46e2bc223d1f9588e4a2629f55419f9d969d7145964658c
-│                       │      │                   13da641059a 
+│                       │      ├ Fingerprint     : sha256:4d4122746b9b904813ee1f0b850385a12dcf7b45b6e8aceb4f2c6
+│                       │      │                   215534af846 
 │                       │      ├ Title           : busybox: BusyBox: Information disclosure via unconfigured
 │                       │      │                   HTTP daemon document root 
 │                       │      ├ Description     : Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox
@@ -126,8 +126,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:96541c56d4e35f1f22d6959e593ec27bab8c07ee6ccb5d5422aa1
-│                       │      │                   b6d70ca29c1 
+│                       │      ├ Fingerprint     : sha256:1c86bff10141e04294cf08c895def03585304fe3d22386bdbc730
+│                       │      │                   496db31d5e8 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC frame
 │                       │      │                    queueing 
 │                       │      ├ Description     : Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID
@@ -163,7 +163,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-770
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
@@ -211,8 +212,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:9a51a698f487eac2f8e715d0507ebc11e244d263c4dfe606cbd70
-│                       │      │                   fb3444ec05f 
+│                       │      ├ Fingerprint     : sha256:781d333bcba1ec29508ff45e44dddaab3d9f21d3a2cd1242e8e76
+│                       │      │                   e927c5013eb 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
 │                       │      │                   stream handling 
 │                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
@@ -315,8 +316,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:ea536b221bd7c861055af6cd8bd14d3c642c0c68ad8fbb030c28d
-│                       │      │                   2ee77ad8d91 
+│                       │      ├ Fingerprint     : sha256:2e5e4de39f0d022617311366eb0ceeb9054deeb6d23ca0e6a5dc9
+│                       │      │                   cf08009a65c 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -377,7 +378,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-835
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
@@ -424,8 +426,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:9bbabd509e5c992db842570de71ee6da5a9f86507769f9876e519
-│                       │      │                   30938bbdc02 
+│                       │      ├ Fingerprint     : sha256:116eff579ec3ffb9995758ae0268699967656f5335834209de4c2
+│                       │      │                   e806041b567 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
 │                       │      │                   PKCS#7 SignedData message 
 │                       │      ├ Description     : Issue summary: Verifying a maliciously crafted CMS or PKCS#7
@@ -480,7 +482,8 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-407
 │                       │      │                  CWE-400
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
@@ -528,8 +531,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:f7df5c7e5bc8ebeaddaa2d145ae948c8552b89b5006a15e0b6793
-│                       │      │                   dc160d23edc 
+│                       │      ├ Fingerprint     : sha256:ef42b4e389e7d23a82d1aa6eebfdfbe18b58ccb4fddcb7e478b80
+│                       │      │                   2bf143b4eba 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
 │                       │      │                   dereference during DANE TLSA record processing 
 │                       │      ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
@@ -571,7 +574,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-476
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
@@ -619,8 +623,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:3bf0db56cbdb5745c026c6e579181a788868ac21d4f8859b4372a
-│                       │      │                   991ae18275c 
+│                       │      ├ Fingerprint     : sha256:1fcccfdcd990262417b8d2872d02af56a47bbc8ef05b602b55dba
+│                       │      │                   32f6f2d796c 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -661,7 +665,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-416
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -706,8 +711,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:348d5a6abc2c05f9f90451faadf2224138fd5f78dcc6ff9b487af
-│                       │      │                   78b59267de6 
+│                       │      ├ Fingerprint     : sha256:3fbc54b3d4a83d0a12aacfc25285897289936be491bbd43555d21
+│                       │      │                   ea28843305c 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -768,7 +773,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-125
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
@@ -815,8 +821,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:b280fd2e9e0c276225871abc1a39d7da6fb9cd9caaeb38ed8192a
-│                       │      │                   6e9b2ea8093 
+│                       │      ├ Fingerprint     : sha256:80a8df9f7b3a325b42be182b94110429752bf957e38f68475241d
+│                       │      │                   1f742579af6 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
 │                       │      │                   in PEM_X509_INFO_read_bio_ex 
 │                       │      ├ Description     : Issue summary: When an application passes a stack to
@@ -889,7 +895,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-416
-│                       │      ├ VendorSeverity   ╭ azure : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 3 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
@@ -936,8 +943,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:75b5bdabe0460f91b83b314eec9d5ec7e544109ec5d8d3cdb1b8e
-│                       │      │                   18778871344 
+│                       │      ├ Fingerprint     : sha256:3f3fd86e6ee92cf7919e91c510959420e66a6f5c4a72c49bdec7a
+│                       │      │                   df554ea11dd 
 │                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
 │                       │      │                    additional authenticated data in AES-SIV 
 │                       │      ├ Description     : Issue summary: An application that passes additional
@@ -1029,8 +1036,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:ed485a12c3c68b624e9d191edf056855fcd1c0b453c222d84b881
-│                       │      │                   55e4e7fb9c0 
+│                       │      ├ Fingerprint     : sha256:04b78b85768928e537a40a141b00f42a42b896fdc5be71b7a92f5
+│                       │      │                   8368396d3e2 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │      │                   out-of-order QUIC stream fragment buffering 
 │                       │      ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -1085,7 +1092,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-770
-│                       │      ├ VendorSeverity   ╭ julia : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 2 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N
@@ -1128,8 +1136,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:07e064c14556ebd331faf6907a84d19aa7e7ff3577231ba57e3ce
-│                       │      │                   4e93c31abb6 
+│                       │      ├ Fingerprint     : sha256:ea3afb92347a3e9492d7bc2365faeefe28e2825e3cd6bc993324b
+│                       │      │                   78f3d1a509d 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -1175,7 +1183,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-457
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 2 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
@@ -1219,8 +1228,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:3607bdc113026ffc387f252f92defb6230f6adb0495c8ee3d81e2
-│                       │      │                   8b9e8275564 
+│                       │      ├ Fingerprint     : sha256:ebefed5126ea23b3a528fa285bef915bbd07a67d314d3c16e9828
+│                       │      │                   127079088dc 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -1266,7 +1275,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-325
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
@@ -1313,8 +1323,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:9e21ec0e665d0530217c83b2d2e2b9ee437f4474461676c8ba2e5
-│                       │      │                   53b79148e1c 
+│                       │      ├ Fingerprint     : sha256:dc0b893532959b58a02edefacc72ec087e1d0ea1146910eef8b3a
+│                       │      │                   2dcf342e9ef 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC frame
 │                       │      │                    queueing 
 │                       │      ├ Description     : Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID
@@ -1350,7 +1360,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-770
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
@@ -1398,8 +1409,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:fa0423789c8c00f7071cd854d96344532043984c2a3f0c27019a8
-│                       │      │                   7dfe534e83c 
+│                       │      ├ Fingerprint     : sha256:9a8375306254e4af131c1ee3fb27dd6e5069e823b11fb58c58158
+│                       │      │                   d40240c1025 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
 │                       │      │                   stream handling 
 │                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
@@ -1502,8 +1513,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:bd997471a620e46a6a46b1187d4ba4ef3130778ca022bacf10edd
-│                       │      │                   c241de53ad0 
+│                       │      ├ Fingerprint     : sha256:d2e378010ab72a54d224769c9cba0daf0bebe36c6d525be398854
+│                       │      │                   000784db52a 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -1564,7 +1575,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-835
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
@@ -1611,8 +1623,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:25b7ad825480fb92e95df0cafa35e215a46838c3d5dc5430ee907
-│                       │      │                   977194abc5e 
+│                       │      ├ Fingerprint     : sha256:57e7327c924a2f77dc02652a7c80ce7b0f763fdb8a193095cc40d
+│                       │      │                   7d2a7826f40 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
 │                       │      │                   PKCS#7 SignedData message 
 │                       │      ├ Description     : Issue summary: Verifying a maliciously crafted CMS or PKCS#7
@@ -1667,7 +1679,8 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-407
 │                       │      │                  CWE-400
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
@@ -1715,8 +1728,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:b37cb2202a13e24080271a4813b3e4b1a78aa1f042c1e17316e39
-│                       │      │                   dbe06f257d4 
+│                       │      ├ Fingerprint     : sha256:d1c8780bb09bc866595b9745b2688c1eb6a3d35bdaa2aef941287
+│                       │      │                   1f57e84d4be 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
 │                       │      │                   dereference during DANE TLSA record processing 
 │                       │      ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
@@ -1758,7 +1771,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-476
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
@@ -1806,8 +1820,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:fafde9d52ac4aca0a825f4e62496f9e2d2b4c928890a0ee082cb6
-│                       │      │                   5330f9b580f 
+│                       │      ├ Fingerprint     : sha256:b074345543921f6ef3602df917da153a0b2259c9d3854cc7fb86e
+│                       │      │                   856722ca90d 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -1848,7 +1862,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-416
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -1893,8 +1908,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:5f9cc9a494af619622a6f5e6dc9ab5c1d44f4922ea0742a6269ea
-│                       │      │                   9c39290db98 
+│                       │      ├ Fingerprint     : sha256:b1fe2c18e4670d090fa0c8d25de92494ec9b93e7c9702c6e9b7d2
+│                       │      │                   4535a70d65e 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -1955,7 +1970,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-125
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
@@ -2002,8 +2018,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:88faf6e3431c8ced67e2bbfa0976a58aa7ec8a70db40e272e11cf
-│                       │      │                   de3b4d26942 
+│                       │      ├ Fingerprint     : sha256:071eb4e5e41179b51134262944a052ad92b0b0a7eaac503043ff9
+│                       │      │                   8192c0cc833 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
 │                       │      │                   in PEM_X509_INFO_read_bio_ex 
 │                       │      ├ Description     : Issue summary: When an application passes a stack to
@@ -2076,7 +2092,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-416
-│                       │      ├ VendorSeverity   ╭ azure : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 3 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
@@ -2123,8 +2140,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:749222d94b9bc5530e724a76a3d4fe8c113f8bd5e705b52955b2a
-│                       │      │                   2f1e32adc16 
+│                       │      ├ Fingerprint     : sha256:f2fedde271a5ad46459cb638fd84b06f4f834bda0ebc22c75b86c
+│                       │      │                   add36edb573 
 │                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
 │                       │      │                    additional authenticated data in AES-SIV 
 │                       │      ├ Description     : Issue summary: An application that passes additional
@@ -2216,8 +2233,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:df051b11e9a069f431c685d02c33f39f48a12ac15ac8922313bc0
-│                       │      │                   280d3be51a0 
+│                       │      ├ Fingerprint     : sha256:f1e48a5cd1121a052e68f14e957aaa077120d0ea6e75c58140fbe
+│                       │      │                   bda001138b3 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │      │                   out-of-order QUIC stream fragment buffering 
 │                       │      ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -2272,7 +2289,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-770
-│                       │      ├ VendorSeverity   ╭ julia : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 2 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N
@@ -2315,8 +2333,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:03a3e56ce29fa8ea86642a96be73290f8488d99267fe99fc2e508
-│                       │      │                   655064c24aa 
+│                       │      ├ Fingerprint     : sha256:5da8de807e540dc5ad53e11a36ea7224c4a00b62e0e1b6f182196
+│                       │      │                   b7ae50919a9 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -2362,7 +2380,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-457
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 2 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
@@ -2406,8 +2425,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:5b4c0cfaceab33eec5af3b270fd505f4ea076c13be2b3fa56b783
-│                       │      │                   d8be8fb1f72 
+│                       │      ├ Fingerprint     : sha256:db77e4ec929e4c45cf253eabcfee75df12b347083fefafb5d5a9b
+│                       │      │                   c250427009c 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -2453,7 +2472,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-325
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
@@ -2500,8 +2520,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:fb9b9b8db542a178a65f38a01032a817f3ad01fda3c575c50c031
-│                       │      │                   f78b945622a 
+│                       │      ├ Fingerprint     : sha256:2cc69427c9503f0eedb3c35b4d1681dd53b46e2b4cbe8923e9c31
+│                       │      │                   69a8f0a8e7b 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC frame
 │                       │      │                    queueing 
 │                       │      ├ Description     : Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID
@@ -2537,7 +2557,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-770
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
@@ -2585,8 +2606,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:7f5ac1b57052d97e4b62bec8d28dbefef695f5bee297711df264e
-│                       │      │                   b0bb78f2949 
+│                       │      ├ Fingerprint     : sha256:7a210f0bbfbbd443b0b7b720e3e1be2b7e3cbc0823723b7f70ac0
+│                       │      │                   c47f49f6fc5 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
 │                       │      │                   stream handling 
 │                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
@@ -2689,8 +2710,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:7cfee7bdb938508c3653d156addc2480b7869821fefa1c07f192a
-│                       │      │                   8f0ccd892aa 
+│                       │      ├ Fingerprint     : sha256:50875751161c4f8d24efc47a6cba75907593737536413d2ef16d8
+│                       │      │                   85cfed9c0ee 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -2751,7 +2772,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-835
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
@@ -2798,8 +2820,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:bcd1c81585f64ebabc31677d908db5209cff89f05d2e22487aa43
-│                       │      │                   b9167d82baa 
+│                       │      ├ Fingerprint     : sha256:9b9d94328b63110d3423fff3b62d1f35df318bea16354755b4a59
+│                       │      │                   090d752b661 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
 │                       │      │                   PKCS#7 SignedData message 
 │                       │      ├ Description     : Issue summary: Verifying a maliciously crafted CMS or PKCS#7
@@ -2854,7 +2876,8 @@
 │                       │      │                  ───────
 │                       │      │                  CWE-407
 │                       │      │                  CWE-400
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
@@ -2902,8 +2925,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:a58a5c35d3daa6a086160328c2caae9646de44d3b83ba34f57cdf
-│                       │      │                   ec2687b77fd 
+│                       │      ├ Fingerprint     : sha256:13af69b7f16c6830eefdac4503d48a7e2f6df83d57afbc799edac
+│                       │      │                   4afe93dced3 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
 │                       │      │                   dereference during DANE TLSA record processing 
 │                       │      ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
@@ -2945,7 +2968,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-476
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
@@ -2993,8 +3017,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:0253190468d9975065ce8b997383c1550f0c46d7f16446861de1b
-│                       │      │                   8f543e9f29b 
+│                       │      ├ Fingerprint     : sha256:e0f5ac7ce9e46a9c3a7fc905ee701fdd9f5649609ce0ad25e1e5e
+│                       │      │                   65b0d496147 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -3035,7 +3059,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-416
-│                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -3080,8 +3105,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:3d76aba0f86049ec9da6a9bbffcb167eb509d60e09c526d17cab2
-│                       │      │                   8c845cefc4d 
+│                       │      ├ Fingerprint     : sha256:cf77ff2555fbc436222bf9f2217015b0b5061165aba0d9fe93912
+│                       │      │                   62bb43722d0 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -3142,7 +3167,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-125
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
@@ -3189,8 +3215,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:d1c1599c0e499cb0c95aac6bed4db7fe7829cecf6f0ef7b3d0202
-│                       │      │                   0386365b94a 
+│                       │      ├ Fingerprint     : sha256:fc0cc243b8f56daee1bedf0d689e5847d8a4e1591c1404e30daff
+│                       │      │                   88af0c8f12a 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
 │                       │      │                   in PEM_X509_INFO_read_bio_ex 
 │                       │      ├ Description     : Issue summary: When an application passes a stack to
@@ -3263,7 +3289,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-416
-│                       │      ├ VendorSeverity   ╭ azure : 3 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 3 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
@@ -3310,8 +3337,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:66ac1253cb1cc2699cf8dad57c1884ef6b4bbac4dc70bab70f1ec
-│                       │      │                   9e5336d6ff3 
+│                       │      ├ Fingerprint     : sha256:0208a157f5eeeb76aa11c424858ffe0ff89fdc3f097b58164c688
+│                       │      │                   fdf087c545c 
 │                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
 │                       │      │                    additional authenticated data in AES-SIV 
 │                       │      ├ Description     : Issue summary: An application that passes additional
@@ -3403,8 +3430,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:544edbdd03811e3da5c048338e70f01659b165b055e7fdb5a4ba1
-│                       │      │                   a2a97390993 
+│                       │      ├ Fingerprint     : sha256:a30b79bd41dcfbe3e92e0ffb9741d3f88eaaf104614881714f014
+│                       │      │                   a73d61cf560 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │      │                   out-of-order QUIC stream fragment buffering 
 │                       │      ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -3459,7 +3486,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-770
-│                       │      ├ VendorSeverity   ╭ julia : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ julia : 2 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N
@@ -3502,8 +3530,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:59f627b0f6885104bab0fcc76ee55d576f8fa131653d1f163a182
-│                       │      │                   5a0a85bb17c 
+│                       │      ├ Fingerprint     : sha256:4832685563ca766fc6cf8a3467402db95e9dd7878b3a5441cc70a
+│                       │      │                   b5c45065b12 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -3549,7 +3577,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-457
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 2 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
@@ -3593,8 +3622,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:ad100d0fef05c7c04342c3e6e6c9c225b2796a54c865b1d0b7534
-│                       │      │                   f20608bcb74 
+│                       │      ├ Fingerprint     : sha256:194764de1f357026c7ed373817181d6401c0d308be40cae69f0e1
+│                       │      │                   eca54f19a12 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -3640,7 +3669,8 @@
 │                       │      ├ CweIDs                  
 │                       │      │                  ───────
 │                       │      │                  CWE-325
-│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      ├ VendorSeverity   ╭ amazon: 2 
+│                       │      │                  ├ azure : 2 
 │                       │      │                  ├ julia : 3 
 │                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
@@ -3687,8 +3717,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:bfe95008de8d5bf01f77be1df64780217bac19b70e3d25a4bb4a9
-│                       │      │                   a7b53c42a38 
+│                       │      ├ Fingerprint     : sha256:187efd0fb720f018a1a91242791db38c449bc96b51de71b3f7e5c
+│                       │      │                   39affee6473 
 │                       │      ├ Title           : busybox: BusyBox: Information disclosure via unconfigured
 │                       │      │                   HTTP daemon document root 
 │                       │      ├ Description     : Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox
@@ -3739,8 +3769,8 @@
 │                              ├ DataSource       ╭ ID  : alpine 
 │                              │                  ├ Name: Alpine Secdb 
 │                              │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                              ├ Fingerprint     : sha256:160c58bee7833ef3ef67a50cd103f50bb1b85d6f33ce979a0ae07
-│                              │                   461c3ae33c3 
+│                              ├ Fingerprint     : sha256:0102bf1f064ac1b6e9fa7aea4bc15bf095e655b1b13b07830c45b
+│                              │                   2de4d23280f 
 │                              ├ Title           : Improper Restriction of Operations within the Bounds of a
 │                              │                   Memory Buffe ... 
 │                              ├ Description     : Improper Restriction of Operations within the Bounds of a
