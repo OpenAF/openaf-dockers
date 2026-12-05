@@ -594,7 +594,429 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-19617      
 │                       │       ├ PublishedDate   : 2026-08-14T06:17:14.41Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:17.687Z 
-│                       ├ [8]   ╭ VulnerabilityID : CVE-2026-107364 
+│                       ├ [8]   ╭ VulnerabilityID : CVE-2026-102010 
+│                       │       ├ PkgID           : gcc-16-base@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : gcc-16-base 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd6
+│                       │       │                  │       4&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 314f94fc9b2c39a8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:0577997f328302b51c1acc06ae32aa79f551a337ff2f0fb6f9fc
+│                       │       │                   ab48d8bf036a 
+│                       │       ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
+│                       │       │                   Service via use-after-free in binary heap erase_if 
+│                       │       ├ Description     : A flaw was found in GCC. When an application calls the
+│                       │       │                   erase_if function on a binary heap priority queue in
+│                       │       │                   libstdc++, the library reallocates storage but fails to
+│                       │       │                   update its internal entry pointer. An attacker capable of
+│                       │       │                   triggering this operation can exploit this use-after-free
+│                       │       │                   condition, leading to a Denial of Service (DoS) via an
+│                       │       │                   application crash or potential memory corruption. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-825
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 7 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102895             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:73642              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:74569              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:89830              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:89891              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:90915              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98474              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98475              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98483              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98576              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98577              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98580              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99032              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99041              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99089              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-102010        
+│                       │       │                  https://bugzilla.redhat.com/2478395                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:89830                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-98580.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-102010              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-102010              
+│                       │       ├ PublishedDate   : 2026-09-28T19:16:48.83Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T15:17:45.56Z 
+│                       ├ [9]   ╭ VulnerabilityID : CVE-2026-114690 
+│                       │       ├ PkgID           : gcc-16-base@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : gcc-16-base 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd6
+│                       │       │                  │       4&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 314f94fc9b2c39a8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:0aec3f4baf198eb4f6f7ab5195e560afab0d1fdf618809b4cc7c
+│                       │       │                   434ac0b72feb 
+│                       │       ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
+│                       │       │                   parallel `std 
+│                       │       ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
+│                       │       │                   vulnerability exists in the libstdc++ parallel search
+│                       │       │                   implementation due to an undersized internal buffer. A
+│                       │       │                   local attacker can exploit this flaw by providing crafted
+│                       │       │                   search data to an application compiled with parallel mode,
+│                       │       │                   causing the process to crash and leading to a Denial of
+│                       │       │                   Service (DoS). 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.2 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98115              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-114690        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-114690              
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.047Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T03:17:12.4Z 
+│                       ├ [10]  ╭ VulnerabilityID : CVE-2026-114691 
+│                       │       ├ PkgID           : gcc-16-base@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : gcc-16-base 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd6
+│                       │       │                  │       4&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 314f94fc9b2c39a8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:bf9cae0f132d20c692672c468056b2297ae700509dcbcb24b20d
+│                       │       │                   3ef4e2b850e9 
+│                       │       ├ Title           : gcc: Integer wrap in `std 
+│                       │       ├ Description     : A flaw was found in the libstdc++ component of GCC. An
+│                       │       │                   attacker who can provide an excessively large element count
+│                       │       │                    to a boolean vector (std::vector<bool>) constructor can
+│                       │       │                   trigger an integer wrap during internal memory
+│                       │       │                   calculations. This issue leaves the container in an
+│                       │       │                   inconsistent state, leading to out-of-bounds memory access
+│                       │       │                   and resulting in an application crash or a Denial of
+│                       │       │                   Service (DoS) during subsequent operations. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-190
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98115              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-114691        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-114691              
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.257Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T03:17:12.763Z 
+│                       ├ [11]  ╭ VulnerabilityID : CVE-2026-115455 
+│                       │       ├ PkgID           : gcc-16-base@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : gcc-16-base 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd6
+│                       │       │                  │       4&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 314f94fc9b2c39a8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:1b43fddc719d047ac7da3223e8963d186bbb5b27fa5f54beaeba
+│                       │       │                   a66a77440ec9 
+│                       │       ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
+│                       │       ├ Description     : A flaw was found in GCC libstdc++. When an application
+│                       │       │                   extracts data into a bitset from a wide-character stream,
+│                       │       │                   internal stack memory allocation fails to properly account
+│                       │       │                   for character size and alignment. An attacker capable of
+│                       │       │                   supplying crafted input to an affected application could
+│                       │       │                   trigger a stack-based buffer overflow leading denial of
+│                       │       │                   service (DoS). 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:94989            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632            
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-115455      
+│                       │       │                  https://bugzilla.redhat.com/2478508                         
+│                       │       │                  https://bugzilla.redhat.com/2478652                         
+│                       │       │                  https://bugzilla.redhat.com/2562933                         
+│                       │       │                  https://bugzilla.redhat.com/2563044                         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044         
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
+│                       │       │                  90                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
+│                       │       │                  91                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
+│                       │       │                  55                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
+│                       │       │                  56                                                          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
+│                       │       │                                                                              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
+│                       │       │                                                                              
+│                       │       │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da
+│                       │       │                  75f18736904885674219                                        
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-115455.html           
+│                       │       │                                                                              
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html        
+│                       │       │                                                                              
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115455            
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115455            
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.463Z 
+│                       │       ╰ LastModifiedDate: 2026-11-24T10:17:45.113Z 
+│                       ├ [12]  ╭ VulnerabilityID : CVE-2026-115456 
+│                       │       ├ PkgID           : gcc-16-base@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : gcc-16-base 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd6
+│                       │       │                  │       4&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 314f94fc9b2c39a8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:a6c78f1f85fdc837a9043ba98af07319b5c6147d676c6c0baa63
+│                       │       │                   cbfa09e9aa81 
+│                       │       ├ Title           : gcc: Out-of-bounds read in std::from_chars 
+│                       │       ├ Description     : A flaw was found in gcc. An attacker could cause a Denial
+│                       │       │                   of Service (DoS) by passing a string that is not
+│                       │       │                   null-terminated to the std::from_chars() function in the
+│                       │       │                   libstdc++ library. This issue triggers an out-of-bounds
+│                       │       │                   read beyond the allocated buffer, potentially leading to
+│                       │       │                   invalid data parsing or an application crash. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-125
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 1 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:L 
+│                       │       │                           ╰ V3Score : 3.7 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-115456        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115456              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115456              
+│                       │       ├ PublishedDate   : 2026-10-30T09:17:14.413Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T04:17:17.83Z 
+│                       ├ [13]  ╭ VulnerabilityID : CVE-2026-125709 
+│                       │       ├ PkgID           : gcc-16-base@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : gcc-16-base 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/gcc-16-base@16.2.0-3ubuntu1?arch=amd6
+│                       │       │                  │       4&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 314f94fc9b2c39a8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:ae48c4f4f08e4375a434a7e028908eab328ccbd2bdbe1c93db48
+│                       │       │                   614bbb85ec84 
+│                       │       ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
+│                       │       │                   on I/O error. 
+│                       │       ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
+│                       │       │                   operation fails during file stream processing, the library
+│                       │       │                   may still append data into the internal memory buffer. An
+│                       │       │                   attacker capable of inducing repeated write failures in an
+│                       │       │                   affected service can trigger a buffer overflow, potentially
+│                       │       │                    resulting in a Denial of Service (DoS) or memory
+│                       │       │                   corruption. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:
+│                       │       │                           │           L/A:L 
+│                       │       │                           ╰ V3Score : 4.2 
+│                       │       ├ References                                                             
+│                       │       │                  ──────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:100125     
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-125709
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2569390   
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-125709      
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-125709      
+│                       │       ├ PublishedDate   : 2026-11-10T12:17:18.407Z 
+│                       │       ╰ LastModifiedDate: 2026-11-24T12:17:19.36Z 
+│                       ├ [14]  ╭ VulnerabilityID : CVE-2026-107364 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -620,6 +1042,7 @@
 │                       │       │                   overrun, likely causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -723,7 +1146,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
-│                       ├ [9]   ╭ VulnerabilityID : CVE-2026-107708 
+│                       ├ [15]  ╭ VulnerabilityID : CVE-2026-107708 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -757,6 +1180,7 @@
 │                       │       │                  CWE-476
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -872,7 +1296,7 @@
 │                       │       │                  -kdc-null-pointer-dereference-via-s4u2proxy-pac             
 │                       │       ├ PublishedDate   : 2026-10-08T21:17:52.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T02:16:57.58Z 
-│                       ├ [10]  ╭ VulnerabilityID : CVE-2026-107884 
+│                       ├ [16]  ╭ VulnerabilityID : CVE-2026-107884 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1002,7 +1426,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
-│                       ├ [11]  ╭ VulnerabilityID : CVE-2026-111423 
+│                       ├ [17]  ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1131,7 +1555,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
-│                       ├ [12]  ╭ VulnerabilityID : CVE-2026-112314 
+│                       ├ [18]  ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1165,6 +1589,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -1250,7 +1675,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
 │                       │       ╰ LastModifiedDate: 2026-12-01T02:18:02.683Z 
-│                       ├ [13]  ╭ VulnerabilityID : CVE-2026-112315 
+│                       ├ [19]  ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1284,6 +1709,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -1369,7 +1795,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.77Z 
-│                       ├ [14]  ╭ VulnerabilityID : CVE-2026-112316 
+│                       ├ [20]  ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1402,6 +1828,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -1487,7 +1914,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.953Z 
-│                       ├ [15]  ╭ VulnerabilityID : CVE-2026-112317 
+│                       ├ [21]  ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1521,6 +1948,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -1606,7 +2034,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.143Z 
-│                       ├ [16]  ╭ VulnerabilityID : CVE-2026-112318 
+│                       ├ [22]  ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1641,6 +2069,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -1726,7 +2155,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.323Z 
-│                       ├ [17]  ╭ VulnerabilityID : CVE-2026-112319 
+│                       ├ [23]  ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1758,8 +2187,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -1845,7 +2276,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.507Z 
-│                       ├ [18]  ╭ VulnerabilityID : CVE-2026-112320 
+│                       ├ [24]  ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1878,8 +2309,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -1965,7 +2398,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.723Z 
-│                       ├ [19]  ╭ VulnerabilityID : CVE-2026-112321 
+│                       ├ [25]  ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -1997,8 +2430,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -2161,7 +2596,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.907Z 
-│                       ├ [20]  ╭ VulnerabilityID : CVE-2026-112322 
+│                       ├ [26]  ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -2193,8 +2628,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -2358,7 +2795,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.097Z 
-│                       ├ [21]  ╭ VulnerabilityID : CVE-2026-112323 
+│                       ├ [27]  ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -2392,8 +2829,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -2557,7 +2996,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.28Z 
-│                       ├ [22]  ╭ VulnerabilityID : CVE-2026-118380 
+│                       ├ [28]  ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -2687,7 +3126,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
-│                       ├ [23]  ╭ VulnerabilityID : CVE-2026-119079 
+│                       ├ [29]  ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -2720,8 +3159,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-408
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -2885,7 +3326,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.467Z 
-│                       ├ [24]  ╭ VulnerabilityID : CVE-2026-71199 
+│                       ├ [30]  ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -2912,6 +3353,7 @@
 │                       │       │                   unkeyed checksum in the CAMMAC authdata container. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -3015,7 +3457,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
-│                       ├ [25]  ╭ VulnerabilityID : CVE-2026-71200 
+│                       ├ [31]  ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : krb5-locales@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : krb5-locales 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/krb5-locales@1.22.1-3ubuntu2?arch=all
@@ -3041,6 +3483,7 @@
 │                       │       │                   dereference, causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -3144,7 +3587,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
-│                       ├ [26]  ╭ VulnerabilityID : CVE-2026-109518 
+│                       ├ [32]  ╭ VulnerabilityID : CVE-2026-109518 
 │                       │       ├ PkgID           : libapt-pkg7.0@3.3.3 
 │                       │       ├ PkgName         : libapt-pkg7.0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libapt-pkg7.0@3.3.3?arch=amd64&distro
@@ -3208,7 +3651,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-109518            
 │                       │       ├ PublishedDate   : 2026-11-04T16:17:33.01Z 
 │                       │       ╰ LastModifiedDate: 2026-11-12T20:04:52.377Z 
-│                       ├ [27]  ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [33]  ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : libblkid1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libblkid1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libblkid1@2.42.2-1ubuntu2?arch=amd64&
@@ -3328,7 +3771,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [28]  ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [34]  ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : libblkid1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libblkid1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libblkid1@2.42.2-1ubuntu2?arch=amd64&
@@ -3439,7 +3882,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [29]  ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [35]  ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : libblkid1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libblkid1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libblkid1@2.42.2-1ubuntu2?arch=amd64&
@@ -3492,7 +3935,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [30]  ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [36]  ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : libblkid1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libblkid1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libblkid1@2.42.2-1ubuntu2?arch=amd64&
@@ -3599,7 +4042,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [31]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [37]  ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : libc-bin@2.44-1ubuntu2 
 │                       │       ├ PkgName         : libc-bin 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2?arch=amd64&dis
@@ -3656,7 +4099,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.08Z 
-│                       ├ [32]  ╭ VulnerabilityID : CVE-2026-84243 
+│                       ├ [38]  ╭ VulnerabilityID : CVE-2026-84243 
 │                       │       ├ PkgID           : libc-bin@2.44-1ubuntu2 
 │                       │       ├ PkgName         : libc-bin 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-bin@2.44-1ubuntu2?arch=amd64&dis
@@ -3715,7 +4158,8 @@
 │                       │       ├ CweIDs                 
 │                       │       │                  ──────
 │                       │       │                  CWE-22
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ amazon: 3 
+│                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:
 │                       │       │                           │           H/A:H 
@@ -3736,7 +4180,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-84243             
 │                       │       ├ PublishedDate   : 2026-10-30T18:18:13.65Z 
 │                       │       ╰ LastModifiedDate: 2026-10-31T04:18:21.89Z 
-│                       ├ [33]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [39]  ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : libc-gconv-modules-extra@2.44-1ubuntu2 
 │                       │       ├ PkgName         : libc-gconv-modules-extra 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu
@@ -3793,7 +4237,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.08Z 
-│                       ├ [34]  ╭ VulnerabilityID : CVE-2026-84243 
+│                       ├ [40]  ╭ VulnerabilityID : CVE-2026-84243 
 │                       │       ├ PkgID           : libc-gconv-modules-extra@2.44-1ubuntu2 
 │                       │       ├ PkgName         : libc-gconv-modules-extra 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.44-1ubuntu
@@ -3852,7 +4296,8 @@
 │                       │       ├ CweIDs                 
 │                       │       │                  ──────
 │                       │       │                  CWE-22
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ amazon: 3 
+│                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:
 │                       │       │                           │           H/A:H 
@@ -3873,7 +4318,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-84243             
 │                       │       ├ PublishedDate   : 2026-10-30T18:18:13.65Z 
 │                       │       ╰ LastModifiedDate: 2026-10-31T04:18:21.89Z 
-│                       ├ [35]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [41]  ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : libc6@2.44-1ubuntu2 
 │                       │       ├ PkgName         : libc6 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2?arch=amd64&distro
@@ -3930,7 +4375,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.08Z 
-│                       ├ [36]  ╭ VulnerabilityID : CVE-2026-84243 
+│                       ├ [42]  ╭ VulnerabilityID : CVE-2026-84243 
 │                       │       ├ PkgID           : libc6@2.44-1ubuntu2 
 │                       │       ├ PkgName         : libc6 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libc6@2.44-1ubuntu2?arch=amd64&distro
@@ -3989,7 +4434,8 @@
 │                       │       ├ CweIDs                 
 │                       │       │                  ──────
 │                       │       │                  CWE-22
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ amazon: 3 
+│                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:
 │                       │       │                           │           H/A:H 
@@ -4010,7 +4456,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-84243             
 │                       │       ├ PublishedDate   : 2026-10-30T18:18:13.65Z 
 │                       │       ╰ LastModifiedDate: 2026-10-31T04:18:21.89Z 
-│                       ├ [37]  ╭ VulnerabilityID : CVE-2026-19617 
+│                       ├ [43]  ╭ VulnerabilityID : CVE-2026-19617 
 │                       │       ├ PkgID           : libdevmapper1.02.1@2:1.02.205-2ubuntu4 
 │                       │       ├ PkgName         : libdevmapper1.02.1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libdevmapper1.02.1@1.02.205-2ubuntu4?
@@ -4058,7 +4504,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-19617      
 │                       │       ├ PublishedDate   : 2026-08-14T06:17:14.41Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:17.687Z 
-│                       ├ [38]  ╭ VulnerabilityID : CVE-2025-66382 
+│                       ├ [44]  ╭ VulnerabilityID : CVE-2025-66382 
 │                       │       ├ PkgID           : libexpat1@2.8.3-1ubuntu1 
 │                       │       ├ PkgName         : libexpat1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libexpat1@2.8.3-1ubuntu1?arch=amd64&d
@@ -4115,7 +4561,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-66382             
 │                       │       ├ PublishedDate   : 2025-11-28T07:15:57.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-19T13:10:00.11Z 
-│                       ├ [39]  ╭ VulnerabilityID : CVE-2026-102633 
+│                       ├ [45]  ╭ VulnerabilityID : CVE-2026-102633 
 │                       │       ├ PkgID           : libexpat1@2.8.3-1ubuntu1 
 │                       │       ├ PkgName         : libexpat1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libexpat1@2.8.3-1ubuntu1?arch=amd64&d
@@ -4206,7 +4652,429 @@
 │                       │       │                  2.8.5-integer-overflow-in-expat-realloc                     
 │                       │       ├ PublishedDate   : 2026-09-29T17:17:06.98Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:18.873Z 
-│                       ├ [40]  ╭ VulnerabilityID : CVE-2026-107364 
+│                       ├ [46]  ╭ VulnerabilityID : CVE-2026-102010 
+│                       │       ├ PkgID           : libgcc-s1@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libgcc-s1 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&
+│                       │       │                  │       distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 8787e9148fde2a0d 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:0fbc31da69b35f9983288e9a7e8bbf2e532ce6fa9448dd6cd7cc
+│                       │       │                   2d5a63af892c 
+│                       │       ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
+│                       │       │                   Service via use-after-free in binary heap erase_if 
+│                       │       ├ Description     : A flaw was found in GCC. When an application calls the
+│                       │       │                   erase_if function on a binary heap priority queue in
+│                       │       │                   libstdc++, the library reallocates storage but fails to
+│                       │       │                   update its internal entry pointer. An attacker capable of
+│                       │       │                   triggering this operation can exploit this use-after-free
+│                       │       │                   condition, leading to a Denial of Service (DoS) via an
+│                       │       │                   application crash or potential memory corruption. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-825
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 7 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102895             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:73642              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:74569              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:89830              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:89891              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:90915              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98474              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98475              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98483              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98576              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98577              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98580              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99032              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99041              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99089              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-102010        
+│                       │       │                  https://bugzilla.redhat.com/2478395                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:89830                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-98580.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-102010              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-102010              
+│                       │       ├ PublishedDate   : 2026-09-28T19:16:48.83Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T15:17:45.56Z 
+│                       ├ [47]  ╭ VulnerabilityID : CVE-2026-114690 
+│                       │       ├ PkgID           : libgcc-s1@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libgcc-s1 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&
+│                       │       │                  │       distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 8787e9148fde2a0d 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:6e74302bb38ae085e3887088adc7b5f4bcc165626fe6edb11a39
+│                       │       │                   812fde5d233a 
+│                       │       ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
+│                       │       │                   parallel `std 
+│                       │       ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
+│                       │       │                   vulnerability exists in the libstdc++ parallel search
+│                       │       │                   implementation due to an undersized internal buffer. A
+│                       │       │                   local attacker can exploit this flaw by providing crafted
+│                       │       │                   search data to an application compiled with parallel mode,
+│                       │       │                   causing the process to crash and leading to a Denial of
+│                       │       │                   Service (DoS). 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.2 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98115              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-114690        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-114690              
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.047Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T03:17:12.4Z 
+│                       ├ [48]  ╭ VulnerabilityID : CVE-2026-114691 
+│                       │       ├ PkgID           : libgcc-s1@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libgcc-s1 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&
+│                       │       │                  │       distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 8787e9148fde2a0d 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:0a2c2c8af55a36795090e79a8afb87fb87dd440319543dbdb25c
+│                       │       │                   d7f0c4c1c401 
+│                       │       ├ Title           : gcc: Integer wrap in `std 
+│                       │       ├ Description     : A flaw was found in the libstdc++ component of GCC. An
+│                       │       │                   attacker who can provide an excessively large element count
+│                       │       │                    to a boolean vector (std::vector<bool>) constructor can
+│                       │       │                   trigger an integer wrap during internal memory
+│                       │       │                   calculations. This issue leaves the container in an
+│                       │       │                   inconsistent state, leading to out-of-bounds memory access
+│                       │       │                   and resulting in an application crash or a Denial of
+│                       │       │                   Service (DoS) during subsequent operations. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-190
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98115              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-114691        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-114691              
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.257Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T03:17:12.763Z 
+│                       ├ [49]  ╭ VulnerabilityID : CVE-2026-115455 
+│                       │       ├ PkgID           : libgcc-s1@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libgcc-s1 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&
+│                       │       │                  │       distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 8787e9148fde2a0d 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:61f34626cf761d548f162220929553c0ee6e2ef28b54c434e74d
+│                       │       │                   9d3588373f0c 
+│                       │       ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
+│                       │       ├ Description     : A flaw was found in GCC libstdc++. When an application
+│                       │       │                   extracts data into a bitset from a wide-character stream,
+│                       │       │                   internal stack memory allocation fails to properly account
+│                       │       │                   for character size and alignment. An attacker capable of
+│                       │       │                   supplying crafted input to an affected application could
+│                       │       │                   trigger a stack-based buffer overflow leading denial of
+│                       │       │                   service (DoS). 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:94989            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632            
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-115455      
+│                       │       │                  https://bugzilla.redhat.com/2478508                         
+│                       │       │                  https://bugzilla.redhat.com/2478652                         
+│                       │       │                  https://bugzilla.redhat.com/2562933                         
+│                       │       │                  https://bugzilla.redhat.com/2563044                         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044         
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
+│                       │       │                  90                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
+│                       │       │                  91                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
+│                       │       │                  55                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
+│                       │       │                  56                                                          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
+│                       │       │                                                                              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
+│                       │       │                                                                              
+│                       │       │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da
+│                       │       │                  75f18736904885674219                                        
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-115455.html           
+│                       │       │                                                                              
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html        
+│                       │       │                                                                              
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115455            
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115455            
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.463Z 
+│                       │       ╰ LastModifiedDate: 2026-11-24T10:17:45.113Z 
+│                       ├ [50]  ╭ VulnerabilityID : CVE-2026-115456 
+│                       │       ├ PkgID           : libgcc-s1@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libgcc-s1 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&
+│                       │       │                  │       distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 8787e9148fde2a0d 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:ef656a263ca275a200740753044bb42b6596fcd4327536c4ecd7
+│                       │       │                   356b2b01875f 
+│                       │       ├ Title           : gcc: Out-of-bounds read in std::from_chars 
+│                       │       ├ Description     : A flaw was found in gcc. An attacker could cause a Denial
+│                       │       │                   of Service (DoS) by passing a string that is not
+│                       │       │                   null-terminated to the std::from_chars() function in the
+│                       │       │                   libstdc++ library. This issue triggers an out-of-bounds
+│                       │       │                   read beyond the allocated buffer, potentially leading to
+│                       │       │                   invalid data parsing or an application crash. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-125
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 1 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:L 
+│                       │       │                           ╰ V3Score : 3.7 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-115456        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115456              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115456              
+│                       │       ├ PublishedDate   : 2026-10-30T09:17:14.413Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T04:17:17.83Z 
+│                       ├ [51]  ╭ VulnerabilityID : CVE-2026-125709 
+│                       │       ├ PkgID           : libgcc-s1@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libgcc-s1 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgcc-s1@16.2.0-3ubuntu1?arch=amd64&
+│                       │       │                  │       distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 8787e9148fde2a0d 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:5f8fe7d3f23ba5eb574657c8dc6328464e5e4802f617df722f1b
+│                       │       │                   c8e6afda190c 
+│                       │       ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
+│                       │       │                   on I/O error. 
+│                       │       ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
+│                       │       │                   operation fails during file stream processing, the library
+│                       │       │                   may still append data into the internal memory buffer. An
+│                       │       │                   attacker capable of inducing repeated write failures in an
+│                       │       │                   affected service can trigger a buffer overflow, potentially
+│                       │       │                    resulting in a Denial of Service (DoS) or memory
+│                       │       │                   corruption. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:
+│                       │       │                           │           L/A:L 
+│                       │       │                           ╰ V3Score : 4.2 
+│                       │       ├ References                                                             
+│                       │       │                  ──────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:100125     
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-125709
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2569390   
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-125709      
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-125709      
+│                       │       ├ PublishedDate   : 2026-11-10T12:17:18.407Z 
+│                       │       ╰ LastModifiedDate: 2026-11-24T12:17:19.36Z 
+│                       ├ [52]  ╭ VulnerabilityID : CVE-2026-107364 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -4232,6 +5100,7 @@
 │                       │       │                   overrun, likely causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -4335,7 +5204,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
-│                       ├ [41]  ╭ VulnerabilityID : CVE-2026-107708 
+│                       ├ [53]  ╭ VulnerabilityID : CVE-2026-107708 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -4369,6 +5238,7 @@
 │                       │       │                  CWE-476
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -4484,7 +5354,7 @@
 │                       │       │                  -kdc-null-pointer-dereference-via-s4u2proxy-pac             
 │                       │       ├ PublishedDate   : 2026-10-08T21:17:52.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T02:16:57.58Z 
-│                       ├ [42]  ╭ VulnerabilityID : CVE-2026-107884 
+│                       ├ [54]  ╭ VulnerabilityID : CVE-2026-107884 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -4614,7 +5484,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
-│                       ├ [43]  ╭ VulnerabilityID : CVE-2026-111423 
+│                       ├ [55]  ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -4743,7 +5613,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
-│                       ├ [44]  ╭ VulnerabilityID : CVE-2026-112314 
+│                       ├ [56]  ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -4777,6 +5647,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -4862,7 +5733,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
 │                       │       ╰ LastModifiedDate: 2026-12-01T02:18:02.683Z 
-│                       ├ [45]  ╭ VulnerabilityID : CVE-2026-112315 
+│                       ├ [57]  ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -4896,6 +5767,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -4981,7 +5853,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.77Z 
-│                       ├ [46]  ╭ VulnerabilityID : CVE-2026-112316 
+│                       ├ [58]  ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -5014,6 +5886,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -5099,7 +5972,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.953Z 
-│                       ├ [47]  ╭ VulnerabilityID : CVE-2026-112317 
+│                       ├ [59]  ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -5133,6 +6006,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -5218,7 +6092,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.143Z 
-│                       ├ [48]  ╭ VulnerabilityID : CVE-2026-112318 
+│                       ├ [60]  ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -5253,6 +6127,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -5338,7 +6213,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.323Z 
-│                       ├ [49]  ╭ VulnerabilityID : CVE-2026-112319 
+│                       ├ [61]  ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -5370,8 +6245,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -5457,7 +6334,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.507Z 
-│                       ├ [50]  ╭ VulnerabilityID : CVE-2026-112320 
+│                       ├ [62]  ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -5490,8 +6367,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -5577,7 +6456,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.723Z 
-│                       ├ [51]  ╭ VulnerabilityID : CVE-2026-112321 
+│                       ├ [63]  ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -5609,8 +6488,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -5773,7 +6654,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.907Z 
-│                       ├ [52]  ╭ VulnerabilityID : CVE-2026-112322 
+│                       ├ [64]  ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -5805,8 +6686,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -5970,7 +6853,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.097Z 
-│                       ├ [53]  ╭ VulnerabilityID : CVE-2026-112323 
+│                       ├ [65]  ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -6004,8 +6887,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -6169,7 +7054,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.28Z 
-│                       ├ [54]  ╭ VulnerabilityID : CVE-2026-118380 
+│                       ├ [66]  ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -6299,7 +7184,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
-│                       ├ [55]  ╭ VulnerabilityID : CVE-2026-119079 
+│                       ├ [67]  ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -6332,8 +7217,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-408
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -6497,7 +7384,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.467Z 
-│                       ├ [56]  ╭ VulnerabilityID : CVE-2026-71199 
+│                       ├ [68]  ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -6524,6 +7411,7 @@
 │                       │       │                   unkeyed checksum in the CAMMAC authdata container. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -6627,7 +7515,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
-│                       ├ [57]  ╭ VulnerabilityID : CVE-2026-71200 
+│                       ├ [69]  ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : libgssapi-krb5-2@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libgssapi-krb5-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libgssapi-krb5-2@1.22.1-3ubuntu2?arch
@@ -6653,6 +7541,7 @@
 │                       │       │                   dereference, causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -6756,7 +7645,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
-│                       ├ [58]  ╭ VulnerabilityID : CVE-2026-107364 
+│                       ├ [70]  ╭ VulnerabilityID : CVE-2026-107364 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -6782,6 +7671,7 @@
 │                       │       │                   overrun, likely causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -6885,7 +7775,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
-│                       ├ [59]  ╭ VulnerabilityID : CVE-2026-107708 
+│                       ├ [71]  ╭ VulnerabilityID : CVE-2026-107708 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -6919,6 +7809,7 @@
 │                       │       │                  CWE-476
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -7034,7 +7925,7 @@
 │                       │       │                  -kdc-null-pointer-dereference-via-s4u2proxy-pac             
 │                       │       ├ PublishedDate   : 2026-10-08T21:17:52.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T02:16:57.58Z 
-│                       ├ [60]  ╭ VulnerabilityID : CVE-2026-107884 
+│                       ├ [72]  ╭ VulnerabilityID : CVE-2026-107884 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -7164,7 +8055,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
-│                       ├ [61]  ╭ VulnerabilityID : CVE-2026-111423 
+│                       ├ [73]  ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -7293,7 +8184,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
-│                       ├ [62]  ╭ VulnerabilityID : CVE-2026-112314 
+│                       ├ [74]  ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -7327,6 +8218,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -7412,7 +8304,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
 │                       │       ╰ LastModifiedDate: 2026-12-01T02:18:02.683Z 
-│                       ├ [63]  ╭ VulnerabilityID : CVE-2026-112315 
+│                       ├ [75]  ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -7446,6 +8338,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -7531,7 +8424,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.77Z 
-│                       ├ [64]  ╭ VulnerabilityID : CVE-2026-112316 
+│                       ├ [76]  ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -7564,6 +8457,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -7649,7 +8543,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.953Z 
-│                       ├ [65]  ╭ VulnerabilityID : CVE-2026-112317 
+│                       ├ [77]  ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -7683,6 +8577,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -7768,7 +8663,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.143Z 
-│                       ├ [66]  ╭ VulnerabilityID : CVE-2026-112318 
+│                       ├ [78]  ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -7803,6 +8698,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -7888,7 +8784,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.323Z 
-│                       ├ [67]  ╭ VulnerabilityID : CVE-2026-112319 
+│                       ├ [79]  ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -7920,8 +8816,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -8007,7 +8905,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.507Z 
-│                       ├ [68]  ╭ VulnerabilityID : CVE-2026-112320 
+│                       ├ [80]  ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -8040,8 +8938,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -8127,7 +9027,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.723Z 
-│                       ├ [69]  ╭ VulnerabilityID : CVE-2026-112321 
+│                       ├ [81]  ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -8159,8 +9059,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -8323,7 +9225,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.907Z 
-│                       ├ [70]  ╭ VulnerabilityID : CVE-2026-112322 
+│                       ├ [82]  ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -8355,8 +9257,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -8520,7 +9424,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.097Z 
-│                       ├ [71]  ╭ VulnerabilityID : CVE-2026-112323 
+│                       ├ [83]  ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -8554,8 +9458,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -8719,7 +9625,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.28Z 
-│                       ├ [72]  ╭ VulnerabilityID : CVE-2026-118380 
+│                       ├ [84]  ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -8849,7 +9755,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
-│                       ├ [73]  ╭ VulnerabilityID : CVE-2026-119079 
+│                       ├ [85]  ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -8882,8 +9788,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-408
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -9047,7 +9955,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.467Z 
-│                       ├ [74]  ╭ VulnerabilityID : CVE-2026-71199 
+│                       ├ [86]  ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -9074,6 +9982,7 @@
 │                       │       │                   unkeyed checksum in the CAMMAC authdata container. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -9177,7 +10086,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
-│                       ├ [75]  ╭ VulnerabilityID : CVE-2026-71200 
+│                       ├ [87]  ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : libk5crypto3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libk5crypto3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libk5crypto3@1.22.1-3ubuntu2?arch=amd
@@ -9203,6 +10112,7 @@
 │                       │       │                   dereference, causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -9306,7 +10216,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
-│                       ├ [76]  ╭ VulnerabilityID : CVE-2026-107364 
+│                       ├ [88]  ╭ VulnerabilityID : CVE-2026-107364 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -9332,6 +10242,7 @@
 │                       │       │                   overrun, likely causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -9435,7 +10346,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
-│                       ├ [77]  ╭ VulnerabilityID : CVE-2026-107708 
+│                       ├ [89]  ╭ VulnerabilityID : CVE-2026-107708 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -9469,6 +10380,7 @@
 │                       │       │                  CWE-476
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -9584,7 +10496,7 @@
 │                       │       │                  -kdc-null-pointer-dereference-via-s4u2proxy-pac             
 │                       │       ├ PublishedDate   : 2026-10-08T21:17:52.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T02:16:57.58Z 
-│                       ├ [78]  ╭ VulnerabilityID : CVE-2026-107884 
+│                       ├ [90]  ╭ VulnerabilityID : CVE-2026-107884 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -9714,7 +10626,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
-│                       ├ [79]  ╭ VulnerabilityID : CVE-2026-111423 
+│                       ├ [91]  ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -9843,7 +10755,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
-│                       ├ [80]  ╭ VulnerabilityID : CVE-2026-112314 
+│                       ├ [92]  ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -9877,6 +10789,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -9962,7 +10875,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
 │                       │       ╰ LastModifiedDate: 2026-12-01T02:18:02.683Z 
-│                       ├ [81]  ╭ VulnerabilityID : CVE-2026-112315 
+│                       ├ [93]  ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -9996,6 +10909,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -10081,7 +10995,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.77Z 
-│                       ├ [82]  ╭ VulnerabilityID : CVE-2026-112316 
+│                       ├ [94]  ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -10114,6 +11028,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -10199,7 +11114,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.953Z 
-│                       ├ [83]  ╭ VulnerabilityID : CVE-2026-112317 
+│                       ├ [95]  ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -10233,6 +11148,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -10318,7 +11234,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.143Z 
-│                       ├ [84]  ╭ VulnerabilityID : CVE-2026-112318 
+│                       ├ [96]  ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -10353,6 +11269,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -10438,7 +11355,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.323Z 
-│                       ├ [85]  ╭ VulnerabilityID : CVE-2026-112319 
+│                       ├ [97]  ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -10470,8 +11387,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -10557,7 +11476,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.507Z 
-│                       ├ [86]  ╭ VulnerabilityID : CVE-2026-112320 
+│                       ├ [98]  ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -10590,8 +11509,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -10677,7 +11598,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.723Z 
-│                       ├ [87]  ╭ VulnerabilityID : CVE-2026-112321 
+│                       ├ [99]  ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -10709,8 +11630,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -10873,7 +11796,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.907Z 
-│                       ├ [88]  ╭ VulnerabilityID : CVE-2026-112322 
+│                       ├ [100] ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -10905,8 +11828,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -11070,7 +11995,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.097Z 
-│                       ├ [89]  ╭ VulnerabilityID : CVE-2026-112323 
+│                       ├ [101] ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -11104,8 +12029,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -11269,7 +12196,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.28Z 
-│                       ├ [90]  ╭ VulnerabilityID : CVE-2026-118380 
+│                       ├ [102] ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -11399,7 +12326,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
-│                       ├ [91]  ╭ VulnerabilityID : CVE-2026-119079 
+│                       ├ [103] ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -11432,8 +12359,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-408
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -11597,7 +12526,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.467Z 
-│                       ├ [92]  ╭ VulnerabilityID : CVE-2026-71199 
+│                       ├ [104] ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -11624,6 +12553,7 @@
 │                       │       │                   unkeyed checksum in the CAMMAC authdata container. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -11727,7 +12657,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
-│                       ├ [93]  ╭ VulnerabilityID : CVE-2026-71200 
+│                       ├ [105] ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : libkrb5-3@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5-3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5-3@1.22.1-3ubuntu2?arch=amd64&
@@ -11753,6 +12683,7 @@
 │                       │       │                   dereference, causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -11856,7 +12787,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
-│                       ├ [94]  ╭ VulnerabilityID : CVE-2026-107364 
+│                       ├ [106] ╭ VulnerabilityID : CVE-2026-107364 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -11882,6 +12813,7 @@
 │                       │       │                   overrun, likely causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -11985,7 +12917,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107364            
-│                       ├ [95]  ╭ VulnerabilityID : CVE-2026-107708 
+│                       ├ [107] ╭ VulnerabilityID : CVE-2026-107708 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -12019,6 +12951,7 @@
 │                       │       │                  CWE-476
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -12134,7 +13067,7 @@
 │                       │       │                  -kdc-null-pointer-dereference-via-s4u2proxy-pac             
 │                       │       ├ PublishedDate   : 2026-10-08T21:17:52.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T02:16:57.58Z 
-│                       ├ [96]  ╭ VulnerabilityID : CVE-2026-107884 
+│                       ├ [108] ╭ VulnerabilityID : CVE-2026-107884 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -12264,7 +13197,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-107884            
-│                       ├ [97]  ╭ VulnerabilityID : CVE-2026-111423 
+│                       ├ [109] ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -12393,7 +13326,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111423            
-│                       ├ [98]  ╭ VulnerabilityID : CVE-2026-112314 
+│                       ├ [110] ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -12427,6 +13360,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -12512,7 +13446,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112314              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
 │                       │       ╰ LastModifiedDate: 2026-12-01T02:18:02.683Z 
-│                       ├ [99]  ╭ VulnerabilityID : CVE-2026-112315 
+│                       ├ [111] ╭ VulnerabilityID : CVE-2026-112315 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -12546,6 +13480,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -12631,7 +13566,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112315              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.077Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.77Z 
-│                       ├ [100] ╭ VulnerabilityID : CVE-2026-112316 
+│                       ├ [112] ╭ VulnerabilityID : CVE-2026-112316 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -12664,6 +13599,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -12749,7 +13685,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112316              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.243Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:24.953Z 
-│                       ├ [101] ╭ VulnerabilityID : CVE-2026-112317 
+│                       ├ [113] ╭ VulnerabilityID : CVE-2026-112317 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -12783,6 +13719,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -12868,7 +13805,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112317              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.407Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.143Z 
-│                       ├ [102] ╭ VulnerabilityID : CVE-2026-112318 
+│                       ├ [114] ╭ VulnerabilityID : CVE-2026-112318 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -12903,6 +13840,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -12988,7 +13926,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112318              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.323Z 
-│                       ├ [103] ╭ VulnerabilityID : CVE-2026-112319 
+│                       ├ [115] ╭ VulnerabilityID : CVE-2026-112319 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -13020,8 +13958,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -13107,7 +14047,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112319              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.727Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.507Z 
-│                       ├ [104] ╭ VulnerabilityID : CVE-2026-112320 
+│                       ├ [116] ╭ VulnerabilityID : CVE-2026-112320 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -13140,8 +14080,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -13227,7 +14169,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-112320              
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:40.887Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.723Z 
-│                       ├ [105] ╭ VulnerabilityID : CVE-2026-112321 
+│                       ├ [117] ╭ VulnerabilityID : CVE-2026-112321 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -13259,8 +14201,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 3 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -13423,7 +14367,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112321         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.05Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:25.907Z 
-│                       ├ [106] ╭ VulnerabilityID : CVE-2026-112322 
+│                       ├ [118] ╭ VulnerabilityID : CVE-2026-112322 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -13455,8 +14399,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-770
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -13620,7 +14566,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112322         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.207Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.097Z 
-│                       ├ [107] ╭ VulnerabilityID : CVE-2026-112323 
+│                       ├ [119] ╭ VulnerabilityID : CVE-2026-112323 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -13654,8 +14600,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-772
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -13819,7 +14767,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-112323         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:41.36Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.28Z 
-│                       ├ [108] ╭ VulnerabilityID : CVE-2026-118380 
+│                       ├ [120] ╭ VulnerabilityID : CVE-2026-118380 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -13949,7 +14897,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-118380            
-│                       ├ [109] ╭ VulnerabilityID : CVE-2026-119079 
+│                       ├ [121] ╭ VulnerabilityID : CVE-2026-119079 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -13982,8 +14930,10 @@
 │                       │       │                  ───────
 │                       │       │                  CWE-408
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
@@ -14147,7 +15097,7 @@
 │                       │       │                  security-tracker.debian.org/tracker/cve-2026-119079         
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:43.023Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T22:17:26.467Z 
-│                       ├ [110] ╭ VulnerabilityID : CVE-2026-71199 
+│                       ├ [122] ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -14174,6 +15124,7 @@
 │                       │       │                   unkeyed checksum in the CAMMAC authdata container. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -14277,7 +15228,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71199             
-│                       ├ [111] ╭ VulnerabilityID : CVE-2026-71200 
+│                       ├ [123] ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : libkrb5support0@1.22.1-3ubuntu2 
 │                       │       ├ PkgName         : libkrb5support0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libkrb5support0@1.22.1-3ubuntu2?arch=
@@ -14303,6 +15254,7 @@
 │                       │       │                   dereference, causing the process to terminate. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ redhat     : 3 
 │                       │       │                  ├ rocky      : 3 
@@ -14406,7 +15358,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-9202-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-71200             
-│                       ├ [112] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [124] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : libmount1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libmount1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libmount1@2.42.2-1ubuntu2?arch=amd64&
@@ -14526,7 +15478,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [113] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [125] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : libmount1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libmount1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libmount1@2.42.2-1ubuntu2?arch=amd64&
@@ -14637,7 +15589,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [114] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [126] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : libmount1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libmount1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libmount1@2.42.2-1ubuntu2?arch=amd64&
@@ -14690,7 +15642,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [115] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [127] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : libmount1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libmount1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libmount1@2.42.2-1ubuntu2?arch=amd64&
@@ -14797,7 +15749,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [116] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [128] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : libnss-systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libnss-systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libnss-systemd@261.3-0ubuntu3?arch=am
@@ -14992,7 +15944,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [117] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [129] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libnss-systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libnss-systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libnss-systemd@261.3-0ubuntu3?arch=am
@@ -15039,7 +15991,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [118] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [130] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : libpam-systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libpam-systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpam-systemd@261.3-0ubuntu3?arch=am
@@ -15234,7 +16186,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [119] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [131] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libpam-systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libpam-systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpam-systemd@261.3-0ubuntu3?arch=am
@@ -15281,7 +16233,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [120] ╭ VulnerabilityID : CVE-2026-103111 
+│                       ├ [132] ╭ VulnerabilityID : CVE-2026-103111 
 │                       │       ├ PkgID           : libpcre2-8-0@10.46-1build1 
 │                       │       ├ PkgName         : libpcre2-8-0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpcre2-8-0@10.46-1build1?arch=amd64
@@ -15378,7 +16330,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-103111            
 │                       │       ├ PublishedDate   : 2026-09-30T05:16:45.863Z 
 │                       │       ╰ LastModifiedDate: 2026-10-04T00:16:35.563Z 
-│                       ├ [121] ╭ VulnerabilityID : CVE-2026-86145 
+│                       ├ [133] ╭ VulnerabilityID : CVE-2026-86145 
 │                       │       ├ PkgID           : libpcre2-8-0@10.46-1build1 
 │                       │       ├ PkgName         : libpcre2-8-0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpcre2-8-0@10.46-1build1?arch=amd64
@@ -15487,7 +16439,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-86145             
 │                       │       ├ PublishedDate   : 2026-09-05T06:17:10.37Z 
 │                       │       ╰ LastModifiedDate: 2026-09-09T16:04:24.933Z 
-│                       ├ [122] ╭ VulnerabilityID : CVE-2026-89156 
+│                       ├ [134] ╭ VulnerabilityID : CVE-2026-89156 
 │                       │       ├ PkgID           : libpcre2-8-0@10.46-1build1 
 │                       │       ├ PkgName         : libpcre2-8-0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpcre2-8-0@10.46-1build1?arch=amd64
@@ -15588,7 +16540,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-89156             
 │                       │       ├ PublishedDate   : 2026-09-11T04:18:03.23Z 
 │                       │       ╰ LastModifiedDate: 2026-09-16T19:27:01.327Z 
-│                       ├ [123] ╭ VulnerabilityID : CVE-2026-89157 
+│                       ├ [135] ╭ VulnerabilityID : CVE-2026-89157 
 │                       │       ├ PkgID           : libpcre2-8-0@10.46-1build1 
 │                       │       ├ PkgName         : libpcre2-8-0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpcre2-8-0@10.46-1build1?arch=amd64
@@ -15688,7 +16640,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-89157             
 │                       │       ├ PublishedDate   : 2026-09-11T04:18:03.753Z 
 │                       │       ╰ LastModifiedDate: 2026-09-16T19:25:08.88Z 
-│                       ├ [124] ╭ VulnerabilityID : CVE-2026-89158 
+│                       ├ [136] ╭ VulnerabilityID : CVE-2026-89158 
 │                       │       ├ PkgID           : libpcre2-8-0@10.46-1build1 
 │                       │       ├ PkgName         : libpcre2-8-0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpcre2-8-0@10.46-1build1?arch=amd64
@@ -15788,7 +16740,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-89158             
 │                       │       ├ PublishedDate   : 2026-09-11T04:18:03.97Z 
 │                       │       ╰ LastModifiedDate: 2026-09-16T19:23:41.45Z 
-│                       ├ [125] ╭ VulnerabilityID : CVE-2026-89160 
+│                       ├ [137] ╭ VulnerabilityID : CVE-2026-89160 
 │                       │       ├ PkgID           : libpcre2-8-0@10.46-1build1 
 │                       │       ├ PkgName         : libpcre2-8-0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpcre2-8-0@10.46-1build1?arch=amd64
@@ -15889,7 +16841,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-89160             
 │                       │       ├ PublishedDate   : 2026-09-11T04:18:04.343Z 
 │                       │       ╰ LastModifiedDate: 2026-09-16T19:15:29.443Z 
-│                       ├ [126] ╭ VulnerabilityID : CVE-2026-89161 
+│                       ├ [138] ╭ VulnerabilityID : CVE-2026-89161 
 │                       │       ├ PkgID           : libpcre2-8-0@10.46-1build1 
 │                       │       ├ PkgName         : libpcre2-8-0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpcre2-8-0@10.46-1build1?arch=amd64
@@ -15992,7 +16944,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-89161             
 │                       │       ├ PublishedDate   : 2026-09-11T04:18:04.47Z 
 │                       │       ╰ LastModifiedDate: 2026-09-16T19:10:47.78Z 
-│                       ├ [127] ╭ VulnerabilityID : CVE-2026-89162 
+│                       ├ [139] ╭ VulnerabilityID : CVE-2026-89162 
 │                       │       ├ PkgID           : libpcre2-8-0@10.46-1build1 
 │                       │       ├ PkgName         : libpcre2-8-0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libpcre2-8-0@10.46-1build1?arch=amd64
@@ -16053,7 +17005,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-89162             
 │                       │       ├ PublishedDate   : 2026-09-11T05:16:38.697Z 
 │                       │       ╰ LastModifiedDate: 2026-09-16T18:56:28.643Z 
-│                       ├ [128] ╭ VulnerabilityID : CVE-2026-107161 
+│                       ├ [140] ╭ VulnerabilityID : CVE-2026-107161 
 │                       │       ├ PkgID           : libsasl2-2@2.1.28+dfsg1-11ubuntu2 
 │                       │       ├ PkgName         : libsasl2-2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-2@2.1.28%2Bdfsg1-11ubuntu2?a
@@ -16114,7 +17066,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107161            
 │                       │       ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                       ├ [129] ╭ VulnerabilityID : CVE-2026-107161 
+│                       ├ [141] ╭ VulnerabilityID : CVE-2026-107161 
 │                       │       ├ PkgID           : libsasl2-modules@2.1.28+dfsg1-11ubuntu2 
 │                       │       ├ PkgName         : libsasl2-modules 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-modules@2.1.28%2Bdfsg1-11ubu
@@ -16175,7 +17127,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107161            
 │                       │       ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                       ├ [130] ╭ VulnerabilityID : CVE-2026-107161 
+│                       ├ [142] ╭ VulnerabilityID : CVE-2026-107161 
 │                       │       ├ PkgID           : libsasl2-modules-db@2.1.28+dfsg1-11ubuntu2 
 │                       │       ├ PkgName         : libsasl2-modules-db 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsasl2-modules-db@2.1.28%2Bdfsg1-11
@@ -16236,7 +17188,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107161            
 │                       │       ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                       ├ [131] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [143] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : libsmartcols1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libsmartcols1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsmartcols1@2.42.2-1ubuntu2?arch=am
@@ -16356,7 +17308,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [132] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [144] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : libsmartcols1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libsmartcols1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsmartcols1@2.42.2-1ubuntu2?arch=am
@@ -16467,7 +17419,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [133] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [145] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : libsmartcols1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libsmartcols1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsmartcols1@2.42.2-1ubuntu2?arch=am
@@ -16520,7 +17472,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [134] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [146] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : libsmartcols1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libsmartcols1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsmartcols1@2.42.2-1ubuntu2?arch=am
@@ -16627,7 +17579,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [135] ╭ VulnerabilityID : CVE-2026-120667 
+│                       ├ [147] ╭ VulnerabilityID : CVE-2026-120667 
 │                       │       ├ PkgID           : libssl4@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : libssl4 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl4@4.0.3-1ubuntu1?arch=amd64&dis
@@ -16719,7 +17671,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-120667            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:20.51Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [136] ╭ VulnerabilityID : CVE-2026-123780 
+│                       ├ [148] ╭ VulnerabilityID : CVE-2026-123780 
 │                       │       ├ PkgID           : libssl4@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : libssl4 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libssl4@4.0.3-1ubuntu1?arch=amd64&dis
@@ -16830,7 +17782,429 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-123780            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:22.563Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [137] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [149] ╭ VulnerabilityID : CVE-2026-102010 
+│                       │       ├ PkgID           : libstdc++6@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libstdc++6 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=a
+│                       │       │                  │       md64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : efab975a67e761c8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:0f943372fbd9ae760ba6cca0d749d2f1c719f8133a237f13383d
+│                       │       │                   ea7d7f90cba1 
+│                       │       ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
+│                       │       │                   Service via use-after-free in binary heap erase_if 
+│                       │       ├ Description     : A flaw was found in GCC. When an application calls the
+│                       │       │                   erase_if function on a binary heap priority queue in
+│                       │       │                   libstdc++, the library reallocates storage but fails to
+│                       │       │                   update its internal entry pointer. An attacker capable of
+│                       │       │                   triggering this operation can exploit this use-after-free
+│                       │       │                   condition, leading to a Denial of Service (DoS) via an
+│                       │       │                   application crash or potential memory corruption. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-825
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 7 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102895             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:73642              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:74569              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:89830              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:89891              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:90915              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98474              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98475              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98483              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98576              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98577              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98580              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99032              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99041              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99089              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-102010        
+│                       │       │                  https://bugzilla.redhat.com/2478395                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102010
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95619 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:89830                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-98580.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-102010              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-102010              
+│                       │       ├ PublishedDate   : 2026-09-28T19:16:48.83Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T15:17:45.56Z 
+│                       ├ [150] ╭ VulnerabilityID : CVE-2026-114690 
+│                       │       ├ PkgID           : libstdc++6@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libstdc++6 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=a
+│                       │       │                  │       md64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : efab975a67e761c8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:4b49333dd586448572e24d341203996888accfc647c229dd5f5a
+│                       │       │                   16612cdd4bab 
+│                       │       ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
+│                       │       │                   parallel `std 
+│                       │       ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
+│                       │       │                   vulnerability exists in the libstdc++ parallel search
+│                       │       │                   implementation due to an undersized internal buffer. A
+│                       │       │                   local attacker can exploit this flaw by providing crafted
+│                       │       │                   search data to an application compiled with parallel mode,
+│                       │       │                   causing the process to crash and leading to a Denial of
+│                       │       │                   Service (DoS). 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.2 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98115              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-114690        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-114690              
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.047Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T03:17:12.4Z 
+│                       ├ [151] ╭ VulnerabilityID : CVE-2026-114691 
+│                       │       ├ PkgID           : libstdc++6@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libstdc++6 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=a
+│                       │       │                  │       md64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : efab975a67e761c8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:047f89487088d329cad6a292577a3f70a4ddd1ceac519752a9e5
+│                       │       │                   4a51e84e26cf 
+│                       │       ├ Title           : gcc: Integer wrap in `std 
+│                       │       ├ Description     : A flaw was found in the libstdc++ component of GCC. An
+│                       │       │                   attacker who can provide an excessively large element count
+│                       │       │                    to a boolean vector (std::vector<bool>) constructor can
+│                       │       │                   trigger an integer wrap during internal memory
+│                       │       │                   calculations. This issue leaves the container in an
+│                       │       │                   inconsistent state, leading to out-of-bounds memory access
+│                       │       │                   and resulting in an application crash or a Denial of
+│                       │       │                   Service (DoS) during subsequent operations. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-190
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98115              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-114691        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-114691              
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.257Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T03:17:12.763Z 
+│                       ├ [152] ╭ VulnerabilityID : CVE-2026-115455 
+│                       │       ├ PkgID           : libstdc++6@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libstdc++6 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=a
+│                       │       │                  │       md64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : efab975a67e761c8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:6fb017ae7223bba94e998171279e3513c43ffdf09ad96974c48b
+│                       │       │                   13dc61e85085 
+│                       │       ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
+│                       │       ├ Description     : A flaw was found in GCC libstdc++. When an application
+│                       │       │                   extracts data into a bitset from a wide-character stream,
+│                       │       │                   internal stack memory allocation fails to properly account
+│                       │       │                   for character size and alignment. An attacker capable of
+│                       │       │                   supplying crafted input to an affected application could
+│                       │       │                   trigger a stack-based buffer overflow leading denial of
+│                       │       │                   service (DoS). 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:94989            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632            
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-115455      
+│                       │       │                  https://bugzilla.redhat.com/2478508                         
+│                       │       │                  https://bugzilla.redhat.com/2478652                         
+│                       │       │                  https://bugzilla.redhat.com/2562933                         
+│                       │       │                  https://bugzilla.redhat.com/2563044                         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044         
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
+│                       │       │                  90                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
+│                       │       │                  91                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
+│                       │       │                  55                                                          
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
+│                       │       │                  56                                                          
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
+│                       │       │                                                                              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
+│                       │       │                                                                              
+│                       │       │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da
+│                       │       │                  75f18736904885674219                                        
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-115455.html           
+│                       │       │                                                                              
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html        
+│                       │       │                                                                              
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115455            
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115455            
+│                       │       ├ PublishedDate   : 2026-10-30T08:16:55.463Z 
+│                       │       ╰ LastModifiedDate: 2026-11-24T10:17:45.113Z 
+│                       ├ [153] ╭ VulnerabilityID : CVE-2026-115456 
+│                       │       ├ PkgID           : libstdc++6@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libstdc++6 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=a
+│                       │       │                  │       md64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : efab975a67e761c8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:1129a0b79514404b6a5243317e92a69ae795473943ca4648764d
+│                       │       │                   9bf794196afc 
+│                       │       ├ Title           : gcc: Out-of-bounds read in std::from_chars 
+│                       │       ├ Description     : A flaw was found in gcc. An attacker could cause a Denial
+│                       │       │                   of Service (DoS) by passing a string that is not
+│                       │       │                   null-terminated to the std::from_chars() function in the
+│                       │       │                   libstdc++ library. This issue triggers an out-of-bounds
+│                       │       │                   read beyond the allocated buffer, potentially leading to
+│                       │       │                   invalid data parsing or an application crash. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-125
+│                       │       ├ VendorSeverity   ╭ alma       : 2 
+│                       │       │                  ├ oracle-oval: 2 
+│                       │       │                  ├ redhat     : 1 
+│                       │       │                  ├ rocky      : 2 
+│                       │       │                  ╰ ubuntu     : 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:L 
+│                       │       │                           ╰ V3Score : 3.7 
+│                       │       ├ References                                                                     
+│                       │       │                  ──────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:102947             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:104803             
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95581              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:95981              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98524              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98526              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98534              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98633              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98640              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98648              
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99632              
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-115456        
+│                       │       │                  https://bugzilla.redhat.com/2478508                           
+│                       │       │                  https://bugzilla.redhat.com/2478652                           
+│                       │       │                  https://bugzilla.redhat.com/2562933                           
+│                       │       │                  https://bugzilla.redhat.com/2563044                           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
+│                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html             
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115456              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115456              
+│                       │       ├ PublishedDate   : 2026-10-30T09:17:14.413Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T04:17:17.83Z 
+│                       ├ [154] ╭ VulnerabilityID : CVE-2026-125709 
+│                       │       ├ PkgID           : libstdc++6@16.2.0-3ubuntu1 
+│                       │       ├ PkgName         : libstdc++6 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16.2.0-3ubuntu1?arch=a
+│                       │       │                  │       md64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : efab975a67e761c8 
+│                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:13c433772ca27ee74bfa89a5a96dc947db3e9e68337
+│                       │       │                  │         d136d50e2b4b2028b0518 
+│                       │       │                  ╰ DiffID: sha256:af97ab1e7061c1ab6023b3373eeb41f991a54c9a49b
+│                       │       │                            2f14e7864d946fd2cfc14 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:6157ccf07e4b108798665e2223caf2664ae8f2252d21d2f9c006
+│                       │       │                   ed6176137b16 
+│                       │       ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
+│                       │       │                   on I/O error. 
+│                       │       ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
+│                       │       │                   operation fails during file stream processing, the library
+│                       │       │                   may still append data into the internal memory buffer. An
+│                       │       │                   attacker capable of inducing repeated write failures in an
+│                       │       │                   affected service can trigger a buffer overflow, potentially
+│                       │       │                    resulting in a Denial of Service (DoS) or memory
+│                       │       │                   corruption. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-787
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:
+│                       │       │                           │           L/A:L 
+│                       │       │                           ╰ V3Score : 4.2 
+│                       │       ├ References                                                             
+│                       │       │                  ──────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:100125     
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-125709
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2569390   
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-125709      
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-125709      
+│                       │       ├ PublishedDate   : 2026-11-10T12:17:18.407Z 
+│                       │       ╰ LastModifiedDate: 2026-11-24T12:17:19.36Z 
+│                       ├ [155] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : libsystemd-shared@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libsystemd-shared 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd-shared@261.3-0ubuntu3?arch
@@ -17025,7 +18399,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [138] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [156] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libsystemd-shared@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libsystemd-shared 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd-shared@261.3-0ubuntu3?arch
@@ -17072,7 +18446,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [139] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [157] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : libsystemd0@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libsystemd0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd0@261.3-0ubuntu3?arch=amd64
@@ -17267,7 +18641,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [140] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [158] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libsystemd0@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libsystemd0 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libsystemd0@261.3-0ubuntu3?arch=amd64
@@ -17314,7 +18688,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [141] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [159] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : libudev1@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libudev1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libudev1@261.3-0ubuntu3?arch=amd64&di
@@ -17509,7 +18883,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [142] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [160] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : libudev1@261.3-0ubuntu3 
 │                       │       ├ PkgName         : libudev1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libudev1@261.3-0ubuntu3?arch=amd64&di
@@ -17556,7 +18930,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [143] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [161] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : libuuid1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libuuid1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libuuid1@2.42.2-1ubuntu2?arch=amd64&d
@@ -17676,7 +19050,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [144] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [162] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : libuuid1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libuuid1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libuuid1@2.42.2-1ubuntu2?arch=amd64&d
@@ -17787,7 +19161,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [145] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [163] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : libuuid1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libuuid1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libuuid1@2.42.2-1ubuntu2?arch=amd64&d
@@ -17840,7 +19214,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [146] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [164] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : libuuid1@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : libuuid1 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/libuuid1@2.42.2-1ubuntu2?arch=amd64&d
@@ -17947,7 +19321,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [147] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [165] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : login@1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : login 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.42.2-1ubuntu
@@ -18067,7 +19441,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [148] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [166] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : login@1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : login 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.42.2-1ubuntu
@@ -18178,7 +19552,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [149] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [167] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : login@1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : login 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.42.2-1ubuntu
@@ -18231,7 +19605,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [150] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [168] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : login@1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : login 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login@4.16.0-2%2Breally2.42.2-1ubuntu
@@ -18338,7 +19712,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [151] ╭ VulnerabilityID : CVE-2024-56433 
+│                       ├ [169] ╭ VulnerabilityID : CVE-2024-56433 
 │                       │       ├ PkgID           : login.defs@1:4.19.3-2ubuntu2 
 │                       │       ├ PkgName         : login.defs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/login.defs@4.19.3-2ubuntu2?arch=all&d
@@ -18414,7 +19788,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-56433             
 │                       │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                       ├ [152] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [170] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : mount@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : mount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.42.2-1ubuntu2?arch=amd64&dist
@@ -18534,7 +19908,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [153] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [171] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : mount@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : mount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.42.2-1ubuntu2?arch=amd64&dist
@@ -18645,7 +20019,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [154] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [172] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : mount@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : mount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.42.2-1ubuntu2?arch=amd64&dist
@@ -18698,7 +20072,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [155] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [173] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : mount@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : mount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/mount@2.42.2-1ubuntu2?arch=amd64&dist
@@ -18805,7 +20179,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78410             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [156] ╭ VulnerabilityID : CVE-2026-120667 
+│                       ├ [174] ╭ VulnerabilityID : CVE-2026-120667 
 │                       │       ├ PkgID           : openssl@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@4.0.3-1ubuntu1?arch=amd64&dis
@@ -18897,7 +20271,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-120667            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:20.51Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [157] ╭ VulnerabilityID : CVE-2026-123780 
+│                       ├ [175] ╭ VulnerabilityID : CVE-2026-123780 
 │                       │       ├ PkgID           : openssl@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl@4.0.3-1ubuntu1?arch=amd64&dis
@@ -19008,7 +20382,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-123780            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:22.563Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [158] ╭ VulnerabilityID : CVE-2026-120667 
+│                       ├ [176] ╭ VulnerabilityID : CVE-2026-120667 
 │                       │       ├ PkgID           : openssl-provider-legacy@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : openssl-provider-legacy 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@4.0.3-1ubuntu
@@ -19100,7 +20474,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-120667            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:20.51Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [159] ╭ VulnerabilityID : CVE-2026-123780 
+│                       ├ [177] ╭ VulnerabilityID : CVE-2026-123780 
 │                       │       ├ PkgID           : openssl-provider-legacy@4.0.3-1ubuntu1 
 │                       │       ├ PkgName         : openssl-provider-legacy 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/openssl-provider-legacy@4.0.3-1ubuntu
@@ -19211,7 +20585,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-123780            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:22.563Z 
 │                       │       ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
-│                       ├ [160] ╭ VulnerabilityID : CVE-2024-56433 
+│                       ├ [178] ╭ VulnerabilityID : CVE-2024-56433 
 │                       │       ├ PkgID           : passwd@1:4.19.3-2ubuntu2 
 │                       │       ├ PkgName         : passwd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/passwd@4.19.3-2ubuntu2?arch=amd64&dis
@@ -19287,7 +20661,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-56433             
 │                       │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                       ├ [161] ╭ VulnerabilityID : CVE-2026-15534 
+│                       ├ [179] ╭ VulnerabilityID : CVE-2026-15534 
 │                       │       ├ PkgID           : perl-base@5.42.3-1 
 │                       │       ├ PkgName         : perl-base 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.42.3-1?arch=amd64&distro=
@@ -19357,7 +20731,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15534             
 │                       │       ├ PublishedDate   : 2026-08-09T18:16:42.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [162] ╭ VulnerabilityID : CVE-2026-82560 
+│                       ├ [180] ╭ VulnerabilityID : CVE-2026-82560 
 │                       │       ├ PkgID           : perl-base@5.42.3-1 
 │                       │       ├ PkgName         : perl-base 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/perl-base@5.42.3-1?arch=amd64&distro=
@@ -19416,7 +20790,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-82560             
 │                       │       ├ PublishedDate   : 2026-09-19T16:16:32.14Z 
 │                       │       ╰ LastModifiedDate: 2026-09-22T19:07:00.983Z 
-│                       ├ [163] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [181] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -19611,7 +20985,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [164] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [182] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -19658,7 +21032,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [165] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [183] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -19853,7 +21227,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [166] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [184] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -19900,7 +21274,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [167] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [185] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -20095,7 +21469,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [168] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [186] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -20142,7 +21516,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [169] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [187] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -20337,7 +21711,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [170] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [188] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -20384,7 +21758,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [171] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [189] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -20579,7 +21953,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [172] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [190] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -20626,7 +22000,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [173] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [191] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -20821,7 +22195,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-11-27T13:17:21.74Z 
-│                       ├ [174] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [192] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -20868,7 +22242,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [175] ╭ VulnerabilityID : CVE-2026-18477 
+│                       ├ [193] ╭ VulnerabilityID : CVE-2026-18477 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -20946,7 +22320,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18477              
 │                       │       ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.39Z 
-│                       ├ [176] ╭ VulnerabilityID : CVE-2026-18508 
+│                       ├ [194] ╭ VulnerabilityID : CVE-2026-18508 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -21019,7 +22393,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18508              
 │                       │       ├ PublishedDate   : 2026-08-03T16:16:28.387Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.95Z 
-│                       ├ [177] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [195] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -21139,7 +22513,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [178] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [196] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -21250,7 +22624,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [179] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [197] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -21303,7 +22677,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ╰ [180] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ╰ [198] ╭ VulnerabilityID : CVE-2026-78410 
 │                               ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                               ├ PkgName         : util-linux 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
