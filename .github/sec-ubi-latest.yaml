@@ -4508,6 +4508,46 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:45.85Z'
     LastModifiedDate: '2026-11-24T15:17:15.527Z'
+  - VulnerabilityID: CVE-2026-124024
+    PkgID: glibc@2.34-290.el9_9.x86_64
+    PkgName: glibc
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9?arch=x86_64&distro=redhat-9.9
+      UID: 9b8ae572f488141c
+    InstalledVersion: 2.34-290.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124024
+    Fingerprint: sha256:17949dad8977cbae3c2846c37a373ed294ea204786ecda788b6ba47e920e5180
+    Title: 'glibc: glibc: Denial of Service via buffer over-read during character conversion'
+    Description: |-
+      Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124024
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124024
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124024
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:46.107Z'
+    LastModifiedDate: '2026-12-03T22:17:28.257Z'
   - VulnerabilityID: CVE-2026-84243
     VendorIDs:
     - RHSA-2026:110819
@@ -4866,6 +4906,46 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:45.85Z'
     LastModifiedDate: '2026-11-24T15:17:15.527Z'
+  - VulnerabilityID: CVE-2026-124024
+    PkgID: glibc-common@2.34-290.el9_9.x86_64
+    PkgName: glibc-common
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9?arch=x86_64&distro=redhat-9.9
+      UID: 4559b281b766ce96
+    InstalledVersion: 2.34-290.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124024
+    Fingerprint: sha256:7c482f17c3347d8cb581a7d280a9ff04ecfa665c5ecb5a95e55165689d0d18ff
+    Title: 'glibc: glibc: Denial of Service via buffer over-read during character conversion'
+    Description: |-
+      Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124024
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124024
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124024
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:46.107Z'
+    LastModifiedDate: '2026-12-03T22:17:28.257Z'
   - VulnerabilityID: CVE-2026-84243
     VendorIDs:
     - RHSA-2026:110819
@@ -5224,6 +5304,46 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:45.85Z'
     LastModifiedDate: '2026-11-24T15:17:15.527Z'
+  - VulnerabilityID: CVE-2026-124024
+    PkgID: glibc-minimal-langpack@2.34-290.el9_9.x86_64
+    PkgName: glibc-minimal-langpack
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9?arch=x86_64&distro=redhat-9.9
+      UID: d856ff84772fed78
+    InstalledVersion: 2.34-290.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124024
+    Fingerprint: sha256:b2b2373067c20e980c658983d662ef5186bad05545a62f72d084c76edeeb9729
+    Title: 'glibc: glibc: Denial of Service via buffer over-read during character conversion'
+    Description: |-
+      Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
+
+      When converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124024
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124024
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
+    - https://ubuntu.com/security/notices/USN-9730-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124024
+    - https://www.openwall.com/lists/oss-security/2026/11/17/32
+    PublishedDate: '2026-11-17T23:17:46.107Z'
+    LastModifiedDate: '2026-12-03T22:17:28.257Z'
   - VulnerabilityID: CVE-2026-84243
     VendorIDs:
     - RHSA-2026:110819
