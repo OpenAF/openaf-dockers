@@ -11,14 +11,14 @@
 │                       │       │                  ╰ UID : 1e3e7ba41ff1da0 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-25068 
-│                       │       ├ Fingerprint     : sha256:3baa07147df0d0c7e74d3996c5da656b8385ecefde7596e634c1
-│                       │       │                   123c6a556f32 
+│                       │       ├ Fingerprint     : sha256:85bf080a1dc1a293007ffd30309ef02c66de01f9de730cd0b180
+│                       │       │                   a775d973bbc6 
 │                       │       ├ Title           : alsa-lib: alsa-lib Topology Decoder Heap-based Buffer
 │                       │       │                   Overflow 
 │                       │       ├ Description     : alsa-lib versions 1.2.2 up to and including 1.2.15.2, prior
@@ -70,14 +70,14 @@
 │                       │       │                  ╰ UID : 1e3e7ba41ff1da0 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56109 
-│                       │       ├ Fingerprint     : sha256:509fa75d42cc508c336997badc067645ae30d7a80a1174c3821a
-│                       │       │                   4a81187078f0 
+│                       │       ├ Fingerprint     : sha256:77400c9a694a5ef97f7113c908e3bad729a4bebd7637d824cdf7
+│                       │       │                   0027c8641891 
 │                       │       ├ Title           : alsa-lib: ALSA library: Double-free vulnerability leading
 │                       │       │                   to memory corruption 
 │                       │       ├ Description     : The Advanced Linux Sound Architecture (ALSA) library before
@@ -138,14 +138,14 @@
 │                       │       │                  ╰ UID : 1e3e7ba41ff1da0 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-90781 
-│                       │       ├ Fingerprint     : sha256:4fc740ea6b997e4b19e580fe80f299e838e80188533004b42e2b
-│                       │       │                   f0923963b1be 
+│                       │       ├ Fingerprint     : sha256:2dbe2ed46e2c6c80f610463c6e60db5548b78fc1149b1acea223
+│                       │       │                   afae014390bb 
 │                       │       ├ Title           : alsa-lib: alsa-lib: Denial of Service via off-by-one stack
 │                       │       │                   buffer overflow 
 │                       │       ├ Description     : alsa-lib through 1.2.16.1 contains a stack buffer overflow
@@ -192,14 +192,14 @@
 │                       │       │                  ╰ UID : 1e3e7ba41ff1da0 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-96674 
-│                       │       ├ Fingerprint     : sha256:9c18e9fe6267f56427e94a0659b3e5954b39d7b9d7e3eddb8108
-│                       │       │                   0a7c47fc4bb0 
+│                       │       ├ Fingerprint     : sha256:12cbe655df54d6c22ed472aea9408f54b8570b18f189537fc448
+│                       │       │                   3cc8ec17c5d5 
 │                       │       ├ Title           : alsa-lib: alsa-lib: Integer Overflow via Crafted Topology
 │                       │       │                   Files 
 │                       │       ├ Description     : alsa-lib through 1.2.16.1 computes combined topology
@@ -247,14 +247,14 @@
 │                       │       │                  ╰ UID : 1e3e7ba41ff1da0 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-96675 
-│                       │       ├ Fingerprint     : sha256:6221f03baa2f8573c7a0f241abcd478a7c2dbb6739f5c95315a5
-│                       │       │                   dfd90e3f0fb4 
+│                       │       ├ Fingerprint     : sha256:58a816cbc8b8a63d58f235349fea76754bc25c1117c82fe6e4b8
+│                       │       │                   ca4944851f0d 
 │                       │       ├ Title           : alsa-lib: alsa-lib: Denial of Service via malicious ALSA
 │                       │       │                   configuration file 
 │                       │       ├ Description     : alsa-lib through 1.2.16.1 contains a denial of service
@@ -298,17 +298,17 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 71a9e5102926ea19 
+│                       │       │                  ╰ UID : a14d5cf71ab3397b 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-59529 
-│                       │       ├ Fingerprint     : sha256:84f9945cda9860cdf688dd3432960a1980cba31ec0f1657e16b4
-│                       │       │                   da1c5956dfec 
+│                       │       ├ Fingerprint     : sha256:fcb4752b3c1c399bfd7f77d5fd06be259ab29e135cf89fc51972
+│                       │       │                   b8aa539cbc28 
 │                       │       ├ Title           : avahi: simple clients denial-of-service 
 │                       │       ├ Description     : Avahi is a system which facilitates service discovery on a
 │                       │       │                   local network via the mDNS/DNS-SD protocol suite. In
@@ -372,17 +372,17 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 71a9e5102926ea19 
+│                       │       │                  ╰ UID : a14d5cf71ab3397b 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-68276 
-│                       │       ├ Fingerprint     : sha256:11235ef7853924984d08bfbe8ed544a7d70aa6d45cfd1725e54f
-│                       │       │                   7d89cc94984d 
+│                       │       ├ Fingerprint     : sha256:11c70ebe86a853329d03fa846af8efd18d86a902ddf97ff61be4
+│                       │       │                   6022175fbb18 
 │                       │       ├ Title           : avahi: Avahi: Denial of Service via D-Bus record browsers
 │                       │       │                   with AVAHI_LOOKUP_USE_WIDE_AREA flag 
 │                       │       ├ Description     : Avahi is a system which facilitates service discovery on a
@@ -426,17 +426,17 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 71a9e5102926ea19 
+│                       │       │                  ╰ UID : a14d5cf71ab3397b 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-68468 
-│                       │       ├ Fingerprint     : sha256:1fd39860513636681c4e71987152d8f7cd803e5fb5e08b225ef8
-│                       │       │                   fa5f4517e2b4 
+│                       │       ├ Fingerprint     : sha256:41e8a399867c1dd339bbb8780b80b7945b2bb2982c2f413d7096
+│                       │       │                   1b0774a0c3d7 
 │                       │       ├ Title           : avahi: Avahi: Denial of Service via crafted mDNS/DNS-SD
 │                       │       │                   announcements 
 │                       │       ├ Description     : Avahi is a system which facilitates service discovery on a
@@ -477,17 +477,17 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 71a9e5102926ea19 
+│                       │       │                  ╰ UID : a14d5cf71ab3397b 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-68471 
-│                       │       ├ Fingerprint     : sha256:2877f6679eb26ca783da0a91bbb0fec3db5fab68cdbad899f376
-│                       │       │                   40489d0c907e 
+│                       │       ├ Fingerprint     : sha256:fe8a8801fa94f7546f43e76326e04eb9419c9e4e20c621a2800b
+│                       │       │                   1069ba08ba61 
 │                       │       ├ Title           : avahi: Avahi: Denial of Service via unsolicited CNAME
 │                       │       │                   announcements 
 │                       │       ├ Description     : Avahi is a system which facilitates service discovery on a
@@ -527,17 +527,17 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 71a9e5102926ea19 
+│                       │       │                  ╰ UID : a14d5cf71ab3397b 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-24401 
-│                       │       ├ Fingerprint     : sha256:dafe8ba92dcb258b83fa4b2c553da58df7acbe98273a09c6cac5
-│                       │       │                   7388e6589f66 
+│                       │       ├ Fingerprint     : sha256:e5869aae686839f2c2949818c330fb72adb5e686907e4fd9e6ba
+│                       │       │                   92b634e778b2 
 │                       │       ├ Title           : avahi: Avahi: Denial of Service via recursive CNAME record
 │                       │       │                   in mDNS response 
 │                       │       ├ Description     : Avahi is a system which facilitates service discovery on a
@@ -590,17 +590,17 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 71a9e5102926ea19 
+│                       │       │                  ╰ UID : a14d5cf71ab3397b 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-34933 
-│                       │       ├ Fingerprint     : sha256:c5c5d03b7e7488fe49a3b0fcfe0821059a378e37052e67609c2f
-│                       │       │                   a554b9d0dd2a 
+│                       │       ├ Fingerprint     : sha256:246d7d202d77603548b83ada850cf0cb2d822ac85d852302bd5e
+│                       │       │                   b165eacd2524 
 │                       │       ├ Title           : avahi: avahi-daemon: Avahi: Denial of Service via D-Bus
 │                       │       │                   method call 
 │                       │       ├ Description     : Avahi is a system which facilitates service discovery on a
@@ -641,17 +641,17 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 71a9e5102926ea19 
+│                       │       │                  ╰ UID : a14d5cf71ab3397b 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2017-6519 
-│                       │       ├ Fingerprint     : sha256:a1a0966a4e9e2ff7a16c33c8343f886cbcf19c7aeb2770e7583c
-│                       │       │                   d35b4900d018 
+│                       │       ├ Fingerprint     : sha256:0e0b9e868dab870e7618c8f2725470100eab18e0085b648aaf36
+│                       │       │                   f64692ec42e9 
 │                       │       ├ Title           : avahi: Multicast DNS responds to unicast queries outside of
 │                       │       │                    local network 
 │                       │       ├ Description     : avahi-daemon in Avahi through 0.6.32 and 0.7 inadvertently
@@ -718,14 +718,14 @@
 │                       │       │                  ╰ UID : 678af8ca8030d45b 
 │                       │       ├ InstalledVersion: 1.0.8-11.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-42250 
-│                       │       ├ Fingerprint     : sha256:f95dc36fc8c0af5fec216363c4cc702c00d7bba399227d4cfb8e
-│                       │       │                   f053b6f1fb0e 
+│                       │       ├ Fingerprint     : sha256:bc27fb57689cad1ff2560297dc7e0304c3443fd9b5285221288f
+│                       │       │                   b47a2b1f9126 
 │                       │       ├ Title           : bzip2: bzip2: Denial of Service in bzip2recover via a
 │                       │       │                   specially crafted file 
 │                       │       ├ Description     : bzip2 contains an off‑by‑one error in the bzip2recover
@@ -771,14 +771,14 @@
 │                       │       │                  ╰ UID : 888647ce6c5b345d 
 │                       │       ├ InstalledVersion: 8.32-43.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56391 
-│                       │       ├ Fingerprint     : sha256:b3175f085d0178fabf06856f3b02ddfc3ad04fca2a061f751d62
-│                       │       │                   d3259d6df8b4 
+│                       │       ├ Fingerprint     : sha256:f94c20a9252dd3ee31d0ebb15324c2ece4b5bd579b4986ab181f
+│                       │       │                   ce7e8aeedcba 
 │                       │       ├ Title           : coreutils: GNU coreutils uniq: Denial of Service and
 │                       │       │                   information disclosure via out-of-bounds read with
 │                       │       │                   multibyte input 
@@ -867,14 +867,14 @@
 │                       │       │                  ╰ UID : ba81650f44c4d538 
 │                       │       ├ InstalledVersion: 2.9.6-28.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-43954 
-│                       │       ├ Fingerprint     : sha256:0bd784c2d3ac3b241df828c10a650f3d446e70e29406d717445d
-│                       │       │                   fc15b6bc03a8 
+│                       │       ├ Fingerprint     : sha256:bd8e3cfebbca3650ac49ec58ee988860f64a914125a4fbdb2132
+│                       │       │                   42668e05434d 
 │                       │       ├ Title           : cracklib: Stack-based buffer overflow in cracklib Mangle()
 │                       │       │                   function allows local privilege escalation via oversized
 │                       │       │                   user or GECOS strings 
@@ -915,14 +915,14 @@
 │                       │       │                  ╰ UID : d9004525d88d81e4 
 │                       │       ├ InstalledVersion: 2.9.6-28.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-43954 
-│                       │       ├ Fingerprint     : sha256:88494e6ddf2a8567ed7eec27b784a92a347cdfefcfc5e8cbc02f
-│                       │       │                   6993c27d6d25 
+│                       │       ├ Fingerprint     : sha256:fbf828a5d3c9d35afd81998bd621b7061d6c0c6010707074f1b2
+│                       │       │                   ce3e93f56b4c 
 │                       │       ├ Title           : cracklib: Stack-based buffer overflow in cracklib Mangle()
 │                       │       │                   function allows local privilege escalation via oversized
 │                       │       │                   user or GECOS strings 
@@ -963,14 +963,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-34990 
-│                       │       ├ Fingerprint     : sha256:a91febe625178e30cc1c67579667aac73a20262b161e1130d374
-│                       │       │                   65afb1a03540 
+│                       │       ├ Fingerprint     : sha256:26e45e494efc91923487e2afbad4dd8cb3bc706a1004b12fe0c3
+│                       │       │                   35499eb7f0a0 
 │                       │       ├ Title           : cups: OpenPrinting CUPS: Privilege escalation via arbitrary
 │                       │       │                    file overwrite due to coerced authentication 
 │                       │       ├ Description     : OpenPrinting CUPS is an open source printing system for
@@ -1019,14 +1019,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-4504 
-│                       │       ├ Fingerprint     : sha256:2f78ff0955b4823a6f56e12720bce143e79e8d7dd7732338e0e8
-│                       │       │                   5198e85490de 
+│                       │       ├ Fingerprint     : sha256:b2416e5782561e490e7dc03507bad86f384919e1a74bd9545d9e
+│                       │       │                   a1cee09bdcf6 
 │                       │       ├ Title           : libppd: Postscript Parsing Heap Overflow 
 │                       │       ├ Description     : Due to failure in validating the length provided by an
 │                       │       │                   attacker-crafted PPD PostScript document, CUPS and libppd
@@ -1094,14 +1094,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107655 
-│                       │       ├ Fingerprint     : sha256:ba1944dbee2de393bae4748a0136d2039c059f66e9feaadb2cdb
-│                       │       │                   7ce92d45f38f 
+│                       │       ├ Fingerprint     : sha256:30019dd1951ce5d4a969d2f20bfc26492e78d265de511dd57734
+│                       │       │                   e20a3a6676fe 
 │                       │       ├ Title           : cups: NULL pointer dereference via embedded job ticket
 │                       │       │                   comments allows remote denial of service 
 │                       │       ├ Description     : A flaw was found in CUPS. When processing embedded job
@@ -1147,14 +1147,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107888 
-│                       │       ├ Fingerprint     : sha256:f667ffa2e4126e6809794bbff78ba746e992d4a417afb0e650bc
-│                       │       │                   16d5ecb6c5ff 
+│                       │       ├ Fingerprint     : sha256:9203e85b8c3669fae85c0e7743884a06f812615a26bb30c2859c
+│                       │       │                   52f5034f80b7 
 │                       │       ├ Title           : cups: CUPS: Denial of Service via deleted temporary printer 
 │                       │       ├ Description     : OpenPrinting CUPS before 2.4.20 contains a NULL pointer
 │                       │       │                   dereference in cupsdCheckJobs() when a job marked
@@ -1201,14 +1201,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-27447 
-│                       │       ├ Fingerprint     : sha256:4d4141b6da33b0dc69134864786dc428217b3eb267c6356a2252
-│                       │       │                   0bb0cff8f7bb 
+│                       │       ├ Fingerprint     : sha256:f37409e08b5d0507d5ce887b8ef0e616cb353ebb83e64fb7939f
+│                       │       │                   73f2496e4a96 
 │                       │       ├ Title           : cups: OpenPrinting CUPS: Authorization bypass via
 │                       │       │                   case-insensitive username comparison 
 │                       │       ├ Description     : OpenPrinting CUPS is an open source printing system for
@@ -1261,14 +1261,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-34978 
-│                       │       ├ Fingerprint     : sha256:acfd273b0a6b1005d151287bfd81cb884c7a1c67dec7b4c31270
-│                       │       │                   a58897ec0e1c 
+│                       │       ├ Fingerprint     : sha256:b552f5d197e0ccb98cf3374664e5fe574704d1a6aa18cfeadaca
+│                       │       │                   25544bfca6e5 
 │                       │       ├ Title           : cups: OpenPrinting CUPS: Denial of Service via path
 │                       │       │                   traversal in RSS notifier 
 │                       │       ├ Description     : OpenPrinting CUPS is an open source printing system for
@@ -1318,14 +1318,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-34979 
-│                       │       ├ Fingerprint     : sha256:03a71f0a40380ce262aceede988cd59b192bbc2477d63b722885
-│                       │       │                   981268c59de8 
+│                       │       ├ Fingerprint     : sha256:730e6dde30e23b70ac3cf5074f4d8682ca26da48ef9a0ca9c549
+│                       │       │                   a1d779c63e28 
 │                       │       ├ Title           : cups: OpenPrinting CUPS: Denial of Service via heap-based
 │                       │       │                   buffer overflow in job attribute processing 
 │                       │       ├ Description     : OpenPrinting CUPS is an open source printing system for
@@ -1368,14 +1368,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-39314 
-│                       │       ├ Fingerprint     : sha256:4f4f03571b36a9f1711d977817620b3e07b38191f9aea6460ebf
-│                       │       │                   f0d4ecd7f404 
+│                       │       ├ Fingerprint     : sha256:7a92ac2bf47bc773ace7fb3ba7462947b4aa4bc9e8a40fa1104b
+│                       │       │                   d64820b9e1ca 
 │                       │       ├ Title           : cups: CUPS: Denial of Service via integer underflow in IPP
 │                       │       │                   attribute handling 
 │                       │       ├ Description     : OpenPrinting CUPS is an open source printing system for
@@ -1429,14 +1429,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-39316 
-│                       │       ├ Fingerprint     : sha256:dcb4b181f6f7882eb5d54c388d684df853600fb87edff8c9a956
-│                       │       │                   54a17998683a 
+│                       │       ├ Fingerprint     : sha256:171b54b152a4ccf451f47569094f1aa27591eb5059ef81c41294
+│                       │       │                   06a6354e76e3 
 │                       │       ├ Title           : cups: CUPS: Denial of Service and potential arbitrary code
 │                       │       │                   execution via use-after-free vulnerability when deleting
 │                       │       │                   temporary printers. 
@@ -1490,14 +1490,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-55480 
-│                       │       ├ Fingerprint     : sha256:a4042476ec97493de879010e3aaf3d9a5bc848019fdd886e89dc
-│                       │       │                   c6caa448da15 
+│                       │       ├ Fingerprint     : sha256:e6b2f679a3480b6dacaffa87ee6574b4554d1436ce8093e84ca4
+│                       │       │                   90b5601022cb 
 │                       │       ├ Title           : cups: cups: Arbitrary file overwrite via insecure temporary
 │                       │       │                    file handling 
 │                       │       ├ Description     : OpenPrinting CUPS is an open source printing system for
@@ -1557,14 +1557,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87875 
-│                       │       ├ Fingerprint     : sha256:8d5b05af4430e5f7aa3df60002876a2ce4c837605b886a10c516
-│                       │       │                   f6b23866ad18 
+│                       │       ├ Fingerprint     : sha256:2ba2ed66d00426f1d6b2a639b415189ef5e978ec1fbfaede4d35
+│                       │       │                   590dd9297f14 
 │                       │       ├ Title           : cups: OpenPrinting CUPS: Heap out-of-bounds read in
 │                       │       │                   cupsUTF32ToUTF8() via missing source-length bound 
 │                       │       ├ Description     : The cupsUTF32ToUTF8() function in CUPS's cups/transcode.c
@@ -1611,14 +1611,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2021-25317 
-│                       │       ├ Fingerprint     : sha256:8885ff2945cff61f287960036b409507f4d43a9364a2dee2fa4b
-│                       │       │                   51c5114fe8b4 
+│                       │       ├ Fingerprint     : sha256:4412233be2aae2b3121ceedfb56ebcaecbb6b6847e8d99c4bf11
+│                       │       │                   aedea590262a 
 │                       │       ├ Title           : cups: insecure permissions of /var/log/cups allows for
 │                       │       │                   symlink attacks 
 │                       │       ├ Description     : A Incorrect Default Permissions vulnerability in the
@@ -1672,14 +1672,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-105326 
-│                       │       ├ Fingerprint     : sha256:26b505e3e335e9d4697ad70836450b2054335c344fd13c6c7a71
-│                       │       │                   76901571360c 
+│                       │       ├ Fingerprint     : sha256:0b51535996592c51fa79145d28993cb4ba747c330b724e2acbfb
+│                       │       │                   ca7124c9d71d 
 │                       │       ├ Title           : cups: cups: argument injection in mailto notifier via
 │                       │       │                   notify-recipient-uri 
 │                       │       ├ Description     : An argument injection flaw was found in CUPS. When email
@@ -1730,14 +1730,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107885 
-│                       │       ├ Fingerprint     : sha256:3df16874cbb91b73b80afc2514bae5a142e0f8adaeef48e71da4
-│                       │       │                   ae37dd8c8ec9 
+│                       │       ├ Fingerprint     : sha256:aad8e5a52866f9f35e265b25cbdd26ef68fa3eeb2c7a26e4fca0
+│                       │       │                   74537d34622a 
 │                       │       ├ Title           : cups: cups: Denial of Service via improper job submission
 │                       │       │                   timeout handling 
 │                       │       ├ Description     : OpenPrinting CUPS through 2.4.20 contains a
@@ -1789,14 +1789,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107886 
-│                       │       ├ Fingerprint     : sha256:d5808ed417974819c0109d29ec58cc51180e484ee88946852650
-│                       │       │                   b55646496096 
+│                       │       ├ Fingerprint     : sha256:97c00c9fe789865c796571286ac849ace2d5ff3fea0761c187c1
+│                       │       │                   572b056c8b9b 
 │                       │       ├ Title           : cups: cups: Denial of Service via double-free in printer
 │                       │       │                   class management 
 │                       │       ├ Description     : OpenPrinting CUPS before 2.4.20 contains a double-free in
@@ -1844,14 +1844,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107890 
-│                       │       ├ Fingerprint     : sha256:4d6f619194f11af9176063878a1df09d33ca4fd268a328e63e05
-│                       │       │                   3b3d179e6c3f 
+│                       │       ├ Fingerprint     : sha256:df8ac890dde449a2d201ef2cfc99a9c07726a26c8f51a72455d7
+│                       │       │                   4df021553316 
 │                       │       ├ Title           : cups: cups: Denial of Service via repeated IPP group tags 
 │                       │       ├ Description     : OpenPrinting CUPS before 2.4.20 contains a NULL pointer
 │                       │       │                   dereference caused by repeated IPP group tags in
@@ -1901,14 +1901,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-41079 
-│                       │       ├ Fingerprint     : sha256:35c1a777d201a46e7c467ede490df5a9d17835a06cad52167c11
-│                       │       │                   0e5e32f923b8 
+│                       │       ├ Fingerprint     : sha256:65eec991a9b135328b93d3dec4c3cc45feb6ee7355a5cdc25ebf
+│                       │       │                   4ec5077bd525 
 │                       │       ├ Title           : cups: CUPS: Information disclosure via crafted SNMP response 
 │                       │       ├ Description     : OpenPrinting CUPS is an open source printing system for
 │                       │       │                   Linux and other Unix-like operating systems. Prior to
@@ -1963,14 +1963,14 @@
 │                       │       │                  ╰ UID : 59c0e04b1f35aecf 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-42.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87876 
-│                       │       ├ Fingerprint     : sha256:5fe76237bda728f1c1f09a4ad83a146c9ed6775f331a99e6ee5c
-│                       │       │                   6c4cde0b947f 
+│                       │       ├ Fingerprint     : sha256:e36a7c7441792315076b11754153173b5c4a7edc8f97f5f8e389
+│                       │       │                   e7e5918175ce 
 │                       │       ├ Title           : cups: OpenPrinting CUPS: Remaining case-insensitive
 │                       │       │                   username matching in scheduler side paths (CVE-2026-27447
 │                       │       │                   follow-up) 
@@ -2014,14 +2014,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-13034 
-│                       │       ├ Fingerprint     : sha256:0cacfbe8d1d1c33977a5fb6decbc2c20ca610d2d15564cc9b07e
-│                       │       │                   32cebe96987d 
+│                       │       ├ Fingerprint     : sha256:f862244b77764a1820686a82743cfa4238368c43c8a59a5b7dab
+│                       │       │                   ad10b10c6e94 
 │                       │       ├ Title           : curl: Public key pinning bypass via QUIC and GnuTLS allows
 │                       │       │                   server impersonation 
 │                       │       ├ Description     : When using `CURLOPT_PINNEDPUBLICKEY` option with libcurl or
@@ -2073,14 +2073,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-14017 
-│                       │       ├ Fingerprint     : sha256:e7c31de21e215a9fe314e11ce06f4d5cf78952f69bf5efa482da
-│                       │       │                   8a4e62b8c046 
+│                       │       ├ Fingerprint     : sha256:35664cda97d58e14c5d8635b764ef4a49cd21a0adb4abdb6307c
+│                       │       │                   da287ab50795 
 │                       │       ├ Title           : curl: curl: Security bypass due to global TLS option
 │                       │       │                   changes in multi-threaded LDAPS transfers 
 │                       │       ├ Description     : When doing multi-threaded LDAPS transfers (LDAP over TLS)
@@ -2142,7 +2142,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-14017              
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:45.667Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:23.753Z 
-│                       ├ [36]  ╭ VulnerabilityID : CVE-2026-19931 
+│                       ├ [36]  ╭ VulnerabilityID : CVE-2026-111480 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2150,14 +2150,238 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111480 
+│                       │       ├ Fingerprint     : sha256:598f5fc8566fc1c991de34454347d866710ee9f37773db0e9f78
+│                       │       │                   906a4ae17238 
+│                       │       ├ Title           : curl: curl_easy_pause UAF from within callback - #653 
+│                       │       ├ Description     : A flaw was found in curl. Calling the curl_easy_pause
+│                       │       │                   function from within an application callback triggers a
+│                       │       │                   use-after-free (UAF) condition, where the system attempts
+│                       │       │                   to access memory that has already been released. An
+│                       │       │                   attacker capable of influencing application callback
+│                       │       │                   execution could exploit this issue to crash the
+│                       │       │                   application, causing a denial of service. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 6.2 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-111480
+│                       │                          https://curl.se/docs/CVE-2026-111480.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-111480      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111480      
+│                       ├ [37]  ╭ VulnerabilityID : CVE-2026-111483 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111483 
+│                       │       ├ Fingerprint     : sha256:adcf2df34ba882dca995dc74b35962ce242c14d3bfcf8c54a14c
+│                       │       │                   97cc78268afe 
+│                       │       ├ Title           : curl: GnuTLS accepts non-successful OCSP staples 
+│                       │       ├ Description     : A flaw was found in curl when built with the GnuTLS library
+│                       │       │                    backend. When certificate status checking is enabled, a
+│                       │       │                   malicious server presenting a revoked certificate can
+│                       │       │                   staple an invalid Online Certificate Status Protocol (OCSP)
+│                       │       │                    response. Because curl fails to verify the status inside
+│                       │       │                   the response, it accepts the revoked certificate and
+│                       │       │                   completes the data transfer. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-111483
+│                       │                          https://curl.se/docs/CVE-2026-111483.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-111483      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111483      
+│                       ├ [38]  ╭ VulnerabilityID : CVE-2026-111484 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111484 
+│                       │       ├ Fingerprint     : sha256:bb58d197f4aa528374da9d9ac6d65ef451940d6c9d74a4a5be1f
+│                       │       │                   a55e05ab69eb 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ╰ VendorSeverity   ─ redhat: 2 
+│                       ├ [39]  ╭ VulnerabilityID : CVE-2026-111878 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111878 
+│                       │       ├ Fingerprint     : sha256:cf13a956889e620d4e9d35410240d9c9291d1f42f847561958d1
+│                       │       │                   22f25325bef7 
+│                       │       ├ Title           : OpenSSL provider UAF on TLS shutdown 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111878.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111878
+│                       ├ [40]  ╭ VulnerabilityID : CVE-2026-111952 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111952 
+│                       │       ├ Fingerprint     : sha256:3f321c865899d9ba1e401e4d2ebffd9897ed265550981c68e42f
+│                       │       │                   4f42d2707cd6 
+│                       │       ├ Title           : OpenSSL provider use-after-free again 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111952.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111952
+│                       ├ [41]  ╭ VulnerabilityID : CVE-2026-111954 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111954 
+│                       │       ├ Fingerprint     : sha256:479b3f4b4e5772ce437cedec43b85d37338418fccfcc9be4d32c
+│                       │       │                   5c21934fad17 
+│                       │       ├ Title           : upload reader failed redirect UAF 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111954.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111954
+│                       ├ [42]  ╭ VulnerabilityID : CVE-2026-115528 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115528 
+│                       │       ├ Fingerprint     : sha256:343ad12f1ff9263378e28772d15380f77b0ec75d6ac0fbfb3adc
+│                       │       │                   4377e8b7eeea 
+│                       │       ├ Title           : curl: wolfSSL TLS connect without cert 
+│                       │       ├ Description     : A flaw was found in curl. When built against the wolfSSL
+│                       │       │                   library, curl incorrectly completes Transport Layer
+│                       │       │                   Security (TLS) handshakes with servers that present no
+│                       │       │                   digital certificate. A remote attacker conducting a
+│                       │       │                   man-in-the-middle attack could exploit this vulnerability
+│                       │       │                   to intercept or tamper with encrypted network traffic
+│                       │       │                   without triggering security warnings. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-115528
+│                       │                          https://curl.se/docs/CVE-2026-115528.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-115528      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-115528      
+│                       ├ [43]  ╭ VulnerabilityID : CVE-2026-125700 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125700 
+│                       │       ├ Fingerprint     : sha256:23bff7ccbd37ad2b5ce5def7dd40bfea0d8031bc5e73add100bd
+│                       │       │                   87636f307b18 
+│                       │       ├ Title           : borrowed header list duphandle UAF 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-125700.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-125700
+│                       ├ [44]  ╭ VulnerabilityID : CVE-2026-19931 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19931 
-│                       │       ├ Fingerprint     : sha256:afa5e33195fdd5ecfd75fb50846674fa7afd0a6ece18cf3f99e3
-│                       │       │                   525870623e3f 
+│                       │       ├ Fingerprint     : sha256:2c5a6a5bf7d3cef84323a3854371e0a66bb14b2a69527fb0c2ac
+│                       │       │                   b90077ceaff1 
 │                       │       ├ Title           : curl: libcurl: Information disclosure via incorrect
 │                       │       │                   connection reuse with Negotiate authentication 
 │                       │       ├ Description     : A flaw in libcurl makes it wrongly reuse an HTTP connection
@@ -2193,7 +2417,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-19931      
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:20.733Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:27.29Z 
-│                       ├ [37]  ╭ VulnerabilityID : CVE-2026-4873 
+│                       ├ [45]  ╭ VulnerabilityID : CVE-2026-4873 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2201,14 +2425,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4873 
-│                       │       ├ Fingerprint     : sha256:a394c04cc65bb9476ebc313d487c55294eeeb85fb3091eba820d
-│                       │       │                   2acd4c141a3e 
+│                       │       ├ Fingerprint     : sha256:031530c22db1a7d5bb49110004bb569535d624e82f780d2d414a
+│                       │       │                   eb1da8928a13 
 │                       │       ├ Title           : curl: curl: Information disclosure due to incorrect TLS
 │                       │       │                   connection reuse 
 │                       │       ├ Description     : A vulnerability exists where a connection requiring TLS
@@ -2249,7 +2473,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4873         
 │                       │       ├ PublishedDate   : 2026-05-13T13:01:55.893Z 
 │                       │       ╰ LastModifiedDate: 2026-11-11T20:10:00.273Z 
-│                       ├ [38]  ╭ VulnerabilityID : CVE-2026-5773 
+│                       ├ [46]  ╭ VulnerabilityID : CVE-2026-5773 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2257,14 +2481,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-5773 
-│                       │       ├ Fingerprint     : sha256:5366a77d547b4dcf399b09e83d8081d7c7464b8411d2cbb3537e
-│                       │       │                   2c6d795eb8a3 
+│                       │       ├ Fingerprint     : sha256:3f832ce430263a68e7142bade7d7d3dc9d5cd7a853059e8f8a04
+│                       │       │                   dbef465b8058 
 │                       │       ├ Title           : curl: libcurl: Wrong file transfer due to incorrect SMB
 │                       │       │                   connection reuse 
 │                       │       ├ Description     : libcurl might in some circumstances reuse the wrong
@@ -2321,7 +2545,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-5773         
 │                       │       ├ PublishedDate   : 2026-05-13T13:01:56.307Z 
 │                       │       ╰ LastModifiedDate: 2026-11-11T20:10:00.273Z 
-│                       ├ [39]  ╭ VulnerabilityID : CVE-2026-92388 
+│                       ├ [47]  ╭ VulnerabilityID : CVE-2026-92388 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2329,14 +2553,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-92388 
-│                       │       ├ Fingerprint     : sha256:34a23c32d913cdd08b22e6de376b10b02a49e460e9212d988f8e
-│                       │       │                   7c5fc1341ac7 
+│                       │       ├ Fingerprint     : sha256:171444f13e9d7e81475a17831f77570cefa2f59dcf31d8384020
+│                       │       │                   7d60fcde4ff7 
 │                       │       ├ Title           : curl: curl: FTP wildcard write callback mixup 
 │                       │       ├ Description     : When an FTP wildcard `LIST` operation fails, libcurl omits
 │                       │       │                   the restoration
@@ -2390,7 +2614,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-92388      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T13:20:53.227Z 
-│                       ├ [40]  ╭ VulnerabilityID : CVE-2024-11053 
+│                       ├ [48]  ╭ VulnerabilityID : CVE-2024-11053 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2398,14 +2622,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-11053 
-│                       │       ├ Fingerprint     : sha256:175f3d8274b35bb05436a8f7790de5f7717be4f48541a7ad7eab
-│                       │       │                   3878277dc694 
+│                       │       ├ Fingerprint     : sha256:2a99ee669a9ba1a1d408b5066621b0c8f8c529a523049f9a2ec7
+│                       │       │                   7535ed00af3e 
 │                       │       ├ Title           : curl: curl netrc password leak 
 │                       │       ├ Description     : When asked to both use a `.netrc` file for credentials and
 │                       │       │                   to follow HTTP
@@ -2684,7 +2908,7 @@
 │                       │       │                  dixMSQL                                                     
 │                       │       ├ PublishedDate   : 2024-12-11T08:15:05.307Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:17:18.513Z 
-│                       ├ [41]  ╭ VulnerabilityID : CVE-2024-9681 
+│                       ├ [49]  ╭ VulnerabilityID : CVE-2024-9681 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2692,14 +2916,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-9681 
-│                       │       ├ Fingerprint     : sha256:a76a6ad493864c43d936dfa580ab6a0be8ebe5d252bfcec397c1
-│                       │       │                   02c96dfb9f9e 
+│                       │       ├ Fingerprint     : sha256:d5f1acd6c43ab49e500989269f74cfc798cfd3e0432607561cda
+│                       │       │                   6a1d3c84146d 
 │                       │       ├ Title           : curl: HSTS subdomain overwrites parent cache entry 
 │                       │       ├ Description     : When curl is asked to use HSTS, the expiry time for a
 │                       │       │                   subdomain might
@@ -2781,7 +3005,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-9681          
 │                       │       ├ PublishedDate   : 2024-11-06T08:15:03.74Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:25:03.177Z 
-│                       ├ [42]  ╭ VulnerabilityID : CVE-2025-14524 
+│                       ├ [50]  ╭ VulnerabilityID : CVE-2025-14524 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2789,14 +3013,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-14524 
-│                       │       ├ Fingerprint     : sha256:d56ba2d5564061b24ea55ab8f4cd9681a853c9bdd179bca5e3bc
-│                       │       │                   b7f4d0ff31d2 
+│                       │       ├ Fingerprint     : sha256:84b79a884c0d782cc7b0e5580c45efee40ce99587f4b82095cf6
+│                       │       │                   425924759310 
 │                       │       ├ Title           : curl: Information disclosure via cross-protocol redirect
 │                       │       │                   with OAuth2 bearer token 
 │                       │       ├ Description     : When an OAuth2 bearer token is used for an HTTP(S)
@@ -2837,7 +3061,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-14524        
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:46.607Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:24.02Z 
-│                       ├ [43]  ╭ VulnerabilityID : CVE-2025-15079 
+│                       ├ [51]  ╭ VulnerabilityID : CVE-2025-15079 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2845,14 +3069,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-15079 
-│                       │       ├ Fingerprint     : sha256:782799601d55a4adf9130187d671dd9f25789648e31d0d0f5988
-│                       │       │                   d573ff57daf2 
+│                       │       ├ Fingerprint     : sha256:5b63b53b74c2951073bdaa514f8404154bf2b858660a53da8ec9
+│                       │       │                   4901c303f12a 
 │                       │       ├ Title           : curl: Host verification bypass during SSH transfers 
 │                       │       ├ Description     : When doing SSH-based transfers using either SCP or SFTP,
 │                       │       │                   and setting the
@@ -2890,7 +3114,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-15079        
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:47.1Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T16:10:00.25Z 
-│                       ├ [44]  ╭ VulnerabilityID : CVE-2025-15224 
+│                       ├ [52]  ╭ VulnerabilityID : CVE-2025-15224 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2898,14 +3122,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-15224 
-│                       │       ├ Fingerprint     : sha256:91252870b057b0a48b758468441578efe361d15ea029de768f00
-│                       │       │                   23947df35d0e 
+│                       │       ├ Fingerprint     : sha256:6d5b18c35f2676f45b704d91016653b8b1db6e2fb1e3108d0976
+│                       │       │                   d4472ff30618 
 │                       │       ├ Title           : curl: libssh key passphrase bypass without agent set 
 │                       │       ├ Description     : When doing SSH-based transfers using either SCP or SFTP,
 │                       │       │                   and asked to do
@@ -2941,7 +3165,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-15224        
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:47.207Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T19:10:00.297Z 
-│                       ├ [45]  ╭ VulnerabilityID : CVE-2026-18924 
+│                       ├ [53]  ╭ VulnerabilityID : CVE-2026-111481 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -2949,14 +3173,270 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111481 
+│                       │       ├ Fingerprint     : sha256:94fbc3b8338f2a1dd320718d6936d489125ce860e277d7f612fb
+│                       │       │                   74681ef5a070 
+│                       │       ├ Title           : curl: server-set cookie still aborts cookie jar load - #654 
+│                       │       ├ Description     : A flaw was found in curl. A remote HTTP (Hypertext Transfer
+│                       │       │                    Protocol) server can supply an excessively long cookie
+│                       │       │                   name and value, causing curl to save a record in its cookie
+│                       │       │                    storage file that exceeds line-length parsing limits.
+│                       │       │                   Consequently, subsequent curl operations reading from that
+│                       │       │                   cookie storage file prematurely stop parsing and ignore all
+│                       │       │                    remaining valid cookies. This can result in unexpected
+│                       │       │                   session or authentication failures for applications that
+│                       │       │                   rely on saved cookies. 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-111481
+│                       │                          https://curl.se/docs/CVE-2026-111481.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-111481      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111481      
+│                       ├ [54]  ╭ VulnerabilityID : CVE-2026-111482 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111482 
+│                       │       ├ Fingerprint     : sha256:616f799da6e2cbf1ec518c13c9b146289bf5be8eaae4cdce7f1b
+│                       │       │                   f4ccbac2c7e6 
+│                       │       ├ Title           : curl: libssh2 known hosts prefix match 
+│                       │       ├ Description     : A flaw was found in curl when compiled with libssh2. When
+│                       │       │                   performing transfers using Secure File Transfer Protocol
+│                       │       │                   (SFTP) or Secure Copy Protocol (SCP), the host verification
+│                       │       │                    logic compares target host names against trusted entries
+│                       │       │                   using prefix matching rather than an exact match. This
+│                       │       │                   issue allows a remote attacker to impersonate a trusted
+│                       │       │                   server and trick curl into accepting unauthorized
+│                       │       │                   connections. 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-111482
+│                       │                          https://curl.se/docs/CVE-2026-111482.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-111482      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111482      
+│                       ├ [55]  ╭ VulnerabilityID : CVE-2026-111950 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111950 
+│                       │       ├ Fingerprint     : sha256:f3dd5b4645a59ad5819c6386e12b1ac84e069a85da98c1adf2f7
+│                       │       │                   bafe3933bc08 
+│                       │       ├ Title           : TLS session cache diff scheme reuse 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111950.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111950
+│                       ├ [56]  ╭ VulnerabilityID : CVE-2026-111951 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111951 
+│                       │       ├ Fingerprint     : sha256:f82736890fb914c444f0cb99f99a55b39109950e9a81cf38f8c4
+│                       │       │                   3526db1c70ce 
+│                       │       ├ Title           : curl -OJ truncate without filename 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111951.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111951
+│                       ├ [57]  ╭ VulnerabilityID : CVE-2026-111953 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111953 
+│                       │       ├ Fingerprint     : sha256:4ced617833db86729ee09e1e7e3a4e9bbeaea0dc1c4c2f610d1b
+│                       │       │                   d63fb02c93fa 
+│                       │       ├ Severity        : LOW 
+│                       │       ╰ VendorSeverity   ─ redhat: 1 
+│                       ├ [58]  ╭ VulnerabilityID : CVE-2026-115529 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115529 
+│                       │       ├ Fingerprint     : sha256:02b0faa2725fc65fe602fecdc1d16c6f5b31a9cac7a644092615
+│                       │       │                   b32863dacf3a 
+│                       │       ├ Severity        : LOW 
+│                       │       ╰ VendorSeverity   ─ redhat: 1 
+│                       ├ [59]  ╭ VulnerabilityID : CVE-2026-124333 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124333 
+│                       │       ├ Fingerprint     : sha256:515813537221b2d05339ea7567ea9200fbc19fad52953853ea77
+│                       │       │                   207a2b5093a8 
+│                       │       ├ Title           : pinning bypass with TLS early data 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-124333.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-124333
+│                       ├ [60]  ╭ VulnerabilityID : CVE-2026-124334 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124334 
+│                       │       ├ Fingerprint     : sha256:c88321f4c6d9e6abf9610aca97fce87084f1e18a73493cba7828
+│                       │       │                   6ec8bc7c94c5 
+│                       │       ├ Title           : SCP upload failure ignored 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-124334.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-124334
+│                       ├ [61]  ╭ VulnerabilityID : CVE-2026-124335 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124335 
+│                       │       ├ Fingerprint     : sha256:1dbf307023f511ec58658cb5289cee863bb1cdfd37d465a21d1b
+│                       │       │                   9248ac263ffc 
+│                       │       ├ Title           : schannel refcount UAF 
+│                       │       ├ Description     : In Schannel builds of libcurl, multi-threaded applications
+│                       │       │                   that share the TLS session cache between threads can hit a
+│                       │       │                   heap use-after-free, and later a double free. 
+│                       │       ├ Severity        : LOW 
+│                       │       ╰ VendorSeverity   ─ redhat: 1 
+│                       ├ [62]  ╭ VulnerabilityID : CVE-2026-125701 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125701 
+│                       │       ├ Fingerprint     : sha256:7ecfefdee80f418e871328c421a50da2f161151090fb7587a415
+│                       │       │                   9359b0c0f004 
+│                       │       ├ Title           : HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin 
+│                       │       ├ Description     : A malicious HTTPS origin can unexpectedly receive the
+│                       │       │                   username and password a curl user has configured for their
+│                       │       │                   HTTPS proxy. This only happens when curl reaches that
+│                       │       │                   origin over HTTP/3 through an HTTP/2 proxy. 
+│                       │       ├ Severity        : LOW 
+│                       │       ╰ VendorSeverity   ─ redhat: 1 
+│                       ├ [63]  ╭ VulnerabilityID : CVE-2026-18924 
+│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : curl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
+│                       │       │                  │       86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : ff010748597e8ea9 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18924 
-│                       │       ├ Fingerprint     : sha256:e9dc9d2d4b7d0adf5175c0b56deb7bf47a11ab0bba1a2d1c5030
-│                       │       │                   f30c86c61b55 
+│                       │       ├ Fingerprint     : sha256:96160beb61f5dcae63ecb461a27219cc7295ede6f580aadd1399
+│                       │       │                   e765f454d1ed 
 │                       │       ├ Title           : curl: libcurl: Use-after-free in HTTP/2 Server Push with
 │                       │       │                   shared connections 
 │                       │       ├ Description     : A flaw in libcurl's handling of HTTP/2 Server Push streams,
@@ -3023,7 +3503,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18924             
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:20.553Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:27.063Z 
-│                       ├ [46]  ╭ VulnerabilityID : CVE-2026-6276 
+│                       ├ [64]  ╭ VulnerabilityID : CVE-2026-6276 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3031,14 +3511,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-6276 
-│                       │       ├ Fingerprint     : sha256:55f4b70f672006925bd83c30dd89f4f767cc2a6d6f0658a2326f
-│                       │       │                   a00ca71db9ab 
+│                       │       ├ Fingerprint     : sha256:d258f1cc60423b9bab6ce540dceff4d7c662e126143133549ed6
+│                       │       │                   d78bcda047ce 
 │                       │       ├ Title           : curl: libcurl: Information disclosure due to cookie leak
 │                       │       │                   when reusing connections with custom Host headers 
 │                       │       ├ Description     : Using libcurl, when a custom `Host:` header is first set
@@ -3083,7 +3563,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-6276          
 │                       │       ├ PublishedDate   : 2026-05-13T13:01:56.8Z 
 │                       │       ╰ LastModifiedDate: 2026-11-11T20:10:00.273Z 
-│                       ├ [47]  ╭ VulnerabilityID : CVE-2026-80230 
+│                       ├ [65]  ╭ VulnerabilityID : CVE-2026-80230 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3091,14 +3571,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-80230 
-│                       │       ├ Fingerprint     : sha256:14f6032b23ce124171f76d3cd67ecd3173bc42e78c774d29777c
-│                       │       │                   a5e1025f1682 
+│                       │       ├ Fingerprint     : sha256:2c0e34005f796023843e1e0b4a2778af313afa3731bd93147771
+│                       │       │                   b4ce82911a53 
 │                       │       ├ Title           : curl: curl: Public key pinning bypass allows
 │                       │       │                   unauthenticated connections 
 │                       │       ├ Description     : When `CURLOPT_PINNEDPUBLICKEY` is configured alongside
@@ -3160,7 +3640,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-80230              
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:22.327Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:30.337Z 
-│                       ├ [48]  ╭ VulnerabilityID : CVE-2026-82209 
+│                       ├ [66]  ╭ VulnerabilityID : CVE-2026-82209 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3168,14 +3648,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-82209 
-│                       │       ├ Fingerprint     : sha256:fab130bc317931797648dcd6a1a1da946c33945a5c49bf960f28
-│                       │       │                   52b0b3c1c41e 
+│                       │       ├ Fingerprint     : sha256:a8dbcad7ad8d633b2eb180b829f7fecca85821c0286332f4064c
+│                       │       │                   ffa7a89b8f8f 
 │                       │       ├ Title           : curl: libcurl: Information disclosure via improper Public
 │                       │       │                   Suffix List boundary check 
 │                       │       ├ Description     : When libpsl support is enabled, libcurl fails to enforce
@@ -3222,7 +3702,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-82209             
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:22.847Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:31.233Z 
-│                       ├ [49]  ╭ VulnerabilityID : CVE-2026-86409 
+│                       ├ [67]  ╭ VulnerabilityID : CVE-2026-86409 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3230,14 +3710,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-86409 
-│                       │       ├ Fingerprint     : sha256:d5024d40a6dbfab31e112f3f2ecb00e3244799956a8f73275e9c
-│                       │       │                   28bef5c7b79e 
+│                       │       ├ Fingerprint     : sha256:65c7e61009ea18867f998bdeac0715d3d3581c2916b18d1a5e6d
+│                       │       │                   ffcfd242dbcf 
 │                       │       ├ Title           : curl: curl: stale SigV4 headers sent unintended 
 │                       │       ├ Description     : Setting `CURLOPT_AWS_SIGV4` to NULL but does not disable
 │                       │       │                   SigV4 authentication,
@@ -3274,7 +3754,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-86409      
 │                       │       ├ PublishedDate   : 2026-10-20T20:17:25.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-29T19:17:27.08Z 
-│                       ├ [50]  ╭ VulnerabilityID : CVE-2026-86414 
+│                       ├ [68]  ╭ VulnerabilityID : CVE-2026-86414 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3282,14 +3762,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-86414 
-│                       │       ├ Fingerprint     : sha256:d1ca2902230d32c64d0654ece65adfa236d6bd0dfa6229480ee7
-│                       │       │                   6855e8e5d9d1 
+│                       │       ├ Fingerprint     : sha256:2fa6e4133e19740152d0c4ea98bf9cd8898be94b9d5957d662cc
+│                       │       │                   ddf7b6239fc3 
 │                       │       ├ Title           : curl: curl: leaking host credentials to HTTP proxy 
 │                       │       ├ Description     : An HTTP proxy can trick libcurl into sending the origin's
 │                       │       │                   credentials (Basic
@@ -3327,7 +3807,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-86414      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:19.947Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T12:16:45.243Z 
-│                       ├ [51]  ╭ VulnerabilityID : CVE-2026-87864 
+│                       ├ [69]  ╭ VulnerabilityID : CVE-2026-87864 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3335,14 +3815,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87864 
-│                       │       ├ Fingerprint     : sha256:51ecdd813176a88aaa403f4f127a4663f4656fe62506075df304
-│                       │       │                   60e4b1f30ce2 
+│                       │       ├ Fingerprint     : sha256:bcfadbd54ed3ab9d05f17c499160a3fa9040ad1804357f765092
+│                       │       │                   f4f1ec5c5122 
 │                       │       ├ Title           : curl: IMAP APPEND plus CRLF conversion command injection 
 │                       │       ├ Description     : Enabling `CURLOPT_CRLF` causes curl to advertise the raw
 │                       │       │                   input byte count in
@@ -3381,7 +3861,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-87864      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:20.497Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T12:16:46.137Z 
-│                       ├ [52]  ╭ VulnerabilityID : CVE-2026-92389 
+│                       ├ [70]  ╭ VulnerabilityID : CVE-2026-92389 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3389,14 +3869,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-92389 
-│                       │       ├ Fingerprint     : sha256:36ed4efb53efdf25a26dd41b750bbfd87605a0fa219112d56025
-│                       │       │                   1130026c34e9 
+│                       │       ├ Fingerprint     : sha256:ecae794e52e7103ef5e8549a6564fe43f1fa62629bfb094ee953
+│                       │       │                   6c0f14f27541 
 │                       │       ├ Title           : curl: curl: TFTP direction confusion 
 │                       │       ├ Description     : libcurl's TFTP state machine fails to validate state
 │                       │       │                   transitions against the
@@ -3441,7 +3921,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-92389      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.457Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T13:20:53.97Z 
-│                       ├ [53]  ╭ VulnerabilityID : CVE-2026-92390 
+│                       ├ [71]  ╭ VulnerabilityID : CVE-2026-92390 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3449,14 +3929,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-92390 
-│                       │       ├ Fingerprint     : sha256:ba4a6d824e4b72f77de0ce5c8de965c61fe4d4fc99fe6ae57c4f
-│                       │       │                   4410495dffb3 
+│                       │       ├ Fingerprint     : sha256:e2876d0614a516a94ee890cbd2fea9ef174eaea5fa7683591237
+│                       │       │                   159edad49e76 
 │                       │       ├ Title           : curl: curl: -J no-clobber guarantee bypassed with 103 early
 │                       │       │                    hints 
 │                       │       ├ Description     : When invoked with `--remote-header-name` (`-J`), curl fails
@@ -3500,7 +3980,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-92390      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.703Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.07Z 
-│                       ├ [54]  ╭ VulnerabilityID : CVE-2026-92391 
+│                       ├ [72]  ╭ VulnerabilityID : CVE-2026-92391 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3508,14 +3988,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-92391 
-│                       │       ├ Fingerprint     : sha256:dfd139929a9a7c40f8d7a71bb062a08fc7ca5b40a3cd480b18fd
-│                       │       │                   cbe4a0d3f73e 
+│                       │       ├ Fingerprint     : sha256:f020e96a788a9a3f5d429f592f8d67793a679ed4e560720400e2
+│                       │       │                   7330f6daec4b 
 │                       │       ├ Title           : curl: curl: curl_mime_free stack overflow by recursion 
 │                       │       ├ Description     : A deeply nested multipart MIME structure constructed via
 │                       │       │                   the public API causes
@@ -3554,7 +4034,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-92391      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.92Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.32Z 
-│                       ├ [55]  ╭ VulnerabilityID : CVE-2026-94266 
+│                       ├ [73]  ╭ VulnerabilityID : CVE-2026-94266 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
@@ -3562,14 +4042,14 @@
 │                       │       │                  ╰ UID : ff010748597e8ea9 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-94266 
-│                       │       ├ Fingerprint     : sha256:217e3b851f55848dba1353ce1d2372601edd39a948fa3cfba81e
-│                       │       │                   65ca0cae357e 
+│                       │       ├ Fingerprint     : sha256:d26d7fcf5bbc484272f1f7dfc50f7418ad3f40ced834c40a851b
+│                       │       │                   f1a2c6d6c2eb 
 │                       │       ├ Title           : curl: curl: password leak in CURLINFO_EFFECTIVE_URL 
 │                       │       ├ Description     : libcurl could accidentally return a URL for
 │                       │       │                   `curl_easy_getinfo()`'s
@@ -3605,7 +4085,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-94266      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:22.29Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.937Z 
-│                       ├ [56]  ╭ VulnerabilityID : CVE-2026-107161 
+│                       ├ [74]  ╭ VulnerabilityID : CVE-2026-107161 
 │                       │       ├ PkgID           : cyrus-sasl-lib@2.1.27-22.el9.x86_64 
 │                       │       ├ PkgName         : cyrus-sasl-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cyrus-sasl-lib@2.1.27-22.el9?arch=x86
@@ -3613,14 +4093,14 @@
 │                       │       │                  ╰ UID : 1d42169e48d6aa91 
 │                       │       ├ InstalledVersion: 2.1.27-22.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107161 
-│                       │       ├ Fingerprint     : sha256:15752d1598b3c578ffd7953500fc2e0a3380dd5f3bc26bbdb465
-│                       │       │                   11c6d6f512cf 
+│                       │       ├ Fingerprint     : sha256:2a7f4549eb9d1a251ad2386ccfc3d2cf16ffd2e88de5c4befdb8
+│                       │       │                   0f0647999b25 
 │                       │       ├ Title           : cyrus-sasl: Heap buffer overflow in cyrus-sasl
 │                       │       │                   add_to_challenge() allows malicious server to crash or
 │                       │       │                   compromise DIGEST-MD5 clients 
@@ -3665,7 +4145,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-107161            
 │                       │       ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                       │       ╰ LastModifiedDate: 2026-12-08T13:18:55.797Z 
-│                       ├ [57]  ╭ VulnerabilityID : CVE-2026-132138 
+│                       ├ [75]  ╭ VulnerabilityID : CVE-2026-132138 
 │                       │       ├ PkgID           : cyrus-sasl-lib@2.1.27-22.el9.x86_64 
 │                       │       ├ PkgName         : cyrus-sasl-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cyrus-sasl-lib@2.1.27-22.el9?arch=x86
@@ -3673,14 +4153,14 @@
 │                       │       │                  ╰ UID : 1d42169e48d6aa91 
 │                       │       ├ InstalledVersion: 2.1.27-22.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-132138 
-│                       │       ├ Fingerprint     : sha256:35465bacd70f4571691a8ea5d90602a7eb0763cbbe6a29da086c
-│                       │       │                   101d2ad21354 
+│                       │       ├ Fingerprint     : sha256:b748738816186b71b9406ebac9500cac0f6526036c209d84fc5b
+│                       │       │                   38e5cc6ec03a 
 │                       │       ├ Title           : cyrus-sasl: SCRAM channel-binding NULL dereference allows
 │                       │       │                   remote denial of service 
 │                       │       ├ Description     : A flaw was found in cyrus-sasl. When processing
@@ -3712,22 +4192,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-132138            
 │                       │       ├ PublishedDate   : 2026-11-18T14:17:44.33Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:10.09Z 
-│                       ├ [58]  ╭ VulnerabilityID : CVE-2026-143951 
-│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9.x86_64 
+│                       ├ [76]  ╭ VulnerabilityID : CVE-2026-143951 
+│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9_9.1.x86_64 
 │                       │       ├ PkgName         : dbus-libs 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9?arch=x86_64&
-│                       │       │                  │       distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 7c30a47ad3a07c07 
-│                       │       ├ InstalledVersion: 1:1.12.20-10.el9 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9_9.1?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9&epoch=1 
+│                       │       │                  ╰ UID : 8661c51380728f64 
+│                       │       ├ InstalledVersion: 1:1.12.20-10.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-143951 
-│                       │       ├ Fingerprint     : sha256:18180a49f14328a064493c7d2d5474b4a3cbd68d8e24e6cb23cb
-│                       │       │                   91c0dac9e0c7 
+│                       │       ├ Fingerprint     : sha256:9acfbad8389569dd25d6efcb5ed21da6363363d69b0913b78f13
+│                       │       │                   7e6576dc7b1d 
 │                       │       ├ Title           : dbus: dbus: privilege escalation via forged replies in
 │                       │       │                   libdbus 
 │                       │       ├ Description     : A flaw was found in libdbus. When a system service uses
@@ -3743,9 +4223,11 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-345
-│                       │       ├ VendorSeverity   ╭ amazon: 3 
-│                       │       │                  ├ redhat: 3 
-│                       │       │                  ╰ ubuntu: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 3 
+│                       │       │                  ╰ ubuntu     : 3 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:
 │                       │       │                           │           H/A:H 
 │                       │       │                           ╰ V3Score : 8.8 
@@ -3753,31 +4235,36 @@
 │                       │       │                  ─────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:111889        
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:112763        
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:113916        
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-143951   
+│                       │       │                  https://bugzilla.redhat.com/2592478                      
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2592478      
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-113916.html     
 │                       │       │                  https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-143951.html        
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-113918.html    
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-143951         
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-1           
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-2           
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-143951         
 │                       │       ├ PublishedDate   : 2026-12-09T16:16:45.053Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T10:18:31.13Z 
-│                       ├ [59]  ╭ VulnerabilityID : CVE-2026-120749 
-│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9.x86_64 
+│                       ├ [77]  ╭ VulnerabilityID : CVE-2026-120749 
+│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9_9.1.x86_64 
 │                       │       ├ PkgName         : dbus-libs 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9?arch=x86_64&
-│                       │       │                  │       distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 7c30a47ad3a07c07 
-│                       │       ├ InstalledVersion: 1:1.12.20-10.el9 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9_9.1?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9&epoch=1 
+│                       │       │                  ╰ UID : 8661c51380728f64 
+│                       │       ├ InstalledVersion: 1:1.12.20-10.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120749 
-│                       │       ├ Fingerprint     : sha256:ef6962d605e720d2d0b51a28f17964494324915823c48893f906
-│                       │       │                   b0a6427449d1 
+│                       │       ├ Fingerprint     : sha256:a104c272b7231a90300b4875036c6812f425e90c33c49ac48b7f
+│                       │       │                   d4f5ce1ad6c7 
 │                       │       ├ Title           : dbus: dbus-daemon: dbus-daemon aborts (reply_serial != 0)
 │                       │       │                   when a broadcast from the driver cannot be delivered to a
 │                       │       │                   monitored bus 
@@ -3816,22 +4303,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-120749             
 │                       │       ├ PublishedDate   : 2026-11-06T07:17:06.153Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:06.917Z 
-│                       ├ [60]  ╭ VulnerabilityID : CVE-2026-128885 
-│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9.x86_64 
+│                       ├ [78]  ╭ VulnerabilityID : CVE-2026-128885 
+│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9_9.1.x86_64 
 │                       │       ├ PkgName         : dbus-libs 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9?arch=x86_64&
-│                       │       │                  │       distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 7c30a47ad3a07c07 
-│                       │       ├ InstalledVersion: 1:1.12.20-10.el9 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9_9.1?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9&epoch=1 
+│                       │       │                  ╰ UID : 8661c51380728f64 
+│                       │       ├ InstalledVersion: 1:1.12.20-10.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-128885 
-│                       │       ├ Fingerprint     : sha256:f25608112895969f0594dab8673e3609a7f2a730e35f899f2add
-│                       │       │                   d3f7e1c65ba6 
+│                       │       ├ Fingerprint     : sha256:8f7fb7429d0dd95ec9fd2f478cc250230974d5a489a2226569ae
+│                       │       │                   ca0ea59141b5 
 │                       │       ├ Title           : dbus: Stack out-of-bounds write in dbus _dbus_poll()
 │                       │       │                   select() fallback when file descriptor exceeds FD_SETSIZE[
 │                       │       │                   m 
@@ -3861,22 +4348,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-128885         
 │                       │       ├ PublishedDate   : 2026-11-13T21:17:45.827Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T03:20:20.983Z 
-│                       ├ [61]  ╭ VulnerabilityID : CVE-2026-128886 
-│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9.x86_64 
+│                       ├ [79]  ╭ VulnerabilityID : CVE-2026-128886 
+│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9_9.1.x86_64 
 │                       │       ├ PkgName         : dbus-libs 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9?arch=x86_64&
-│                       │       │                  │       distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 7c30a47ad3a07c07 
-│                       │       ├ InstalledVersion: 1:1.12.20-10.el9 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9_9.1?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9&epoch=1 
+│                       │       │                  ╰ UID : 8661c51380728f64 
+│                       │       ├ InstalledVersion: 1:1.12.20-10.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-128886 
-│                       │       ├ Fingerprint     : sha256:4a33a8cb2c362766e11c1ec64e45df5f0067565cfd1ec44abeaf
-│                       │       │                   80ab8785ae3a 
+│                       │       ├ Fingerprint     : sha256:1158c74ae6da4c115d8164101b81b99eb56c02b87806f27d0c7e
+│                       │       │                   ce2f6754f6fa 
 │                       │       ├ Title           : dbus: Server accept watch can be stalled by blocking
 │                       │       │                   nonce-tcp accept_with_noncefile path 
 │                       │       ├ Description     : A flaw was found in dbus when configured with the nonce-tcp
@@ -3909,22 +4396,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-128886         
 │                       │       ├ PublishedDate   : 2026-11-13T22:17:23.657Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T03:20:21.2Z 
-│                       ├ [62]  ╭ VulnerabilityID : CVE-2026-128987 
-│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9.x86_64 
+│                       ├ [80]  ╭ VulnerabilityID : CVE-2026-128987 
+│                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9_9.1.x86_64 
 │                       │       ├ PkgName         : dbus-libs 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9?arch=x86_64&
-│                       │       │                  │       distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 7c30a47ad3a07c07 
-│                       │       ├ InstalledVersion: 1:1.12.20-10.el9 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9_9.1?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9&epoch=1 
+│                       │       │                  ╰ UID : 8661c51380728f64 
+│                       │       ├ InstalledVersion: 1:1.12.20-10.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-128987 
-│                       │       ├ Fingerprint     : sha256:11a977ea5effdf5dc9a35dc9ccf421d349553c1a37f2ec6daf5c
-│                       │       │                   c4ec522d128a 
+│                       │       ├ Fingerprint     : sha256:7380f3bc0355348b436fcd3b330c9af683e94bdcc6dbdee5414a
+│                       │       │                   2517764027ae 
 │                       │       ├ Title           : dbus: Infinite CPU-spin loop in libdbus socket transport
 │                       │       │                   when EPIPE is received during write operations 
 │                       │       ├ Description     : A flaw was found in dbus. A local attacker can exploit this
@@ -3957,7 +4444,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-128987         
 │                       │       ├ PublishedDate   : 2026-11-13T21:17:45.977Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T03:20:21.39Z 
-│                       ├ [63]  ╭ VulnerabilityID : CVE-2026-137992 
+│                       ├ [81]  ╭ VulnerabilityID : CVE-2026-137992 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -3965,14 +4452,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-137992 
-│                       │       ├ Fingerprint     : sha256:007f229d0a14f8c2b58f1796ea339bc4805e5deaa32283e15602
-│                       │       │                   b2cf378cee3c 
+│                       │       ├ Fingerprint     : sha256:f5e1f999de9b7b3c81fd079933729c10d1da27d15b0b034cda79
+│                       │       │                   769d784ca142 
 │                       │       ├ Title           : expat: expat: Denial of Service via duplicate XML attribute
 │                       │       │                    declarations 
 │                       │       ├ Description     : libexpat through 2.11.0 contains a denial of service
@@ -4010,7 +4497,7 @@
 │                       │       │                  denial-of-service-via-defineattribute-duplicate-declarations 
 │                       │       ├ PublishedDate   : 2026-11-27T17:17:58.203Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T17:18:48.45Z 
-│                       ├ [64]  ╭ VulnerabilityID : CVE-2026-76641 
+│                       ├ [82]  ╭ VulnerabilityID : CVE-2026-76641 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4018,14 +4505,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76641 
-│                       │       ├ Fingerprint     : sha256:557dd1722d808dcfc61ac3e17538d725c8ad57ea59511f15596f
-│                       │       │                   da746844ca56 
+│                       │       ├ Fingerprint     : sha256:cfbcdd7c006059e2eafd1fc70921fc3f86641e726047a2e5aea2
+│                       │       │                   77e67d0e4454 
 │                       │       ├ Title           : expat: Expat: Denial of Service via XML external entity
 │                       │       │                   parsing 
 │                       │       ├ Description     : Expat through 2.8.3 contains an out-of-bounds read
@@ -4080,7 +4567,7 @@
 │                       │       │                  d-via-dtdcopy                                               
 │                       │       ├ PublishedDate   : 2026-08-20T18:16:51.887Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T10:10:00.14Z 
-│                       ├ [65]  ╭ VulnerabilityID : CVE-2026-128241 
+│                       ├ [83]  ╭ VulnerabilityID : CVE-2026-128241 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4088,14 +4575,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-128241 
-│                       │       ├ Fingerprint     : sha256:4b6209976b0f4ed0ee746d45ccd6608417e626bb27be153417b9
-│                       │       │                   b6bbc3444ba4 
+│                       │       ├ Fingerprint     : sha256:eb1a7b12aaf7cc8e55b323ea18ff9af349190ddfd9d141127a06
+│                       │       │                   d9cc22d41d4a 
 │                       │       ├ Title           : expat: libexpat xmlwf through 2.10.0 Symlink Following via
 │                       │       │                   -d Output Directory 
 │                       │       ├ Description     : The xmlwf tool in libexpat through 2.10.0 contains a
@@ -4135,7 +4622,7 @@
 │                       │       │                  2.10.0-symlink-following-via-d-output-directory             
 │                       │       ├ PublishedDate   : 2026-11-13T10:18:12.01Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T14:17:38.427Z 
-│                       ├ [66]  ╭ VulnerabilityID : CVE-2026-32776 
+│                       ├ [84]  ╭ VulnerabilityID : CVE-2026-32776 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4143,14 +4630,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-32776 
-│                       │       ├ Fingerprint     : sha256:3894a7b9b8661852ab98fde6933f133d31cae98b7954f32807da
-│                       │       │                   b3708bd54ae5 
+│                       │       ├ Fingerprint     : sha256:288672560b430a6d152f72793b934a7f66f70b867abb161e9bd5
+│                       │       │                   6a26f9af9755 
 │                       │       ├ Title           : libexpat: libexpat: Denial of Service due to NULL pointer
 │                       │       │                   dereference 
 │                       │       ├ Description     : libexpat before 2.7.5 allows a NULL pointer dereference
@@ -4193,7 +4680,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-32776             
 │                       │       ├ PublishedDate   : 2026-03-16T14:19:44.6Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.153Z 
-│                       ├ [67]  ╭ VulnerabilityID : CVE-2026-32777 
+│                       ├ [85]  ╭ VulnerabilityID : CVE-2026-32777 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4201,14 +4688,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-32777 
-│                       │       ├ Fingerprint     : sha256:bd6e8dd3c6b2271c98d1b7b9d370b25162656d92b92b8cd2b554
-│                       │       │                   a2904388cd5b 
+│                       │       ├ Fingerprint     : sha256:2a79a6ee5f20f6989d5fc8eca2a03a1e95abdf72ef5c24cd4d0c
+│                       │       │                   1403c4321025 
 │                       │       ├ Title           : libexpat: libexpat: Denial of Service via infinite loop in
 │                       │       │                   DTD content parsing 
 │                       │       ├ Description     : libexpat before 2.7.5 allows an infinite loop while parsing
@@ -4255,7 +4742,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-32777             
 │                       │       ├ PublishedDate   : 2026-03-16T14:19:44.78Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.373Z 
-│                       ├ [68]  ╭ VulnerabilityID : CVE-2026-32778 
+│                       ├ [86]  ╭ VulnerabilityID : CVE-2026-32778 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4263,14 +4750,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-32778 
-│                       │       ├ Fingerprint     : sha256:5388fa883b6792434f51f188b39629083c75b9a98db226932130
-│                       │       │                   bd6f2c9535ba 
+│                       │       ├ Fingerprint     : sha256:f603c545694fb7efb11fbe5a155f5af79fc1121dec526b6dc9d6
+│                       │       │                   e9af7d15e9d0 
 │                       │       ├ Title           : libexpat: libexpat: Denial of Service via NULL pointer
 │                       │       │                   dereference after out-of-memory condition 
 │                       │       ├ Description     : libexpat before 2.7.5 allows a NULL pointer dereference in
@@ -4314,7 +4801,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-32778             
 │                       │       ├ PublishedDate   : 2026-03-16T14:19:44.97Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.543Z 
-│                       ├ [69]  ╭ VulnerabilityID : CVE-2026-56131 
+│                       ├ [87]  ╭ VulnerabilityID : CVE-2026-56131 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4322,14 +4809,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56131 
-│                       │       ├ Fingerprint     : sha256:b47c88dba1cff6b80cf2be8df4f3a2186ac0f240e67b9106eb2d
-│                       │       │                   7ceae700860e 
+│                       │       ├ Fingerprint     : sha256:e05851a4ba3922c10409852be791dd55a77e47e1248c06734ac9
+│                       │       │                   5fdbd15aeaa3 
 │                       │       ├ Title           : libexpat: libexpat: Use-after-free vulnerability due to
 │                       │       │                   insufficient handler call depth tracking 
 │                       │       ├ Description     : libexpat before 2.8.2 lacks handler call depth tracking for
@@ -4366,7 +4853,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-56131             
 │                       │       ├ PublishedDate   : 2026-06-19T06:17:10.107Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:26.447Z 
-│                       ├ [70]  ╭ VulnerabilityID : CVE-2026-56403 
+│                       ├ [88]  ╭ VulnerabilityID : CVE-2026-56403 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4374,14 +4861,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56403 
-│                       │       ├ Fingerprint     : sha256:a393afb440c952cd78d22c3efb8f6dddb62757c14f6e6c94447c
-│                       │       │                   9c2fb5a58a00 
+│                       │       ├ Fingerprint     : sha256:997caa5f6e6dbb9aa9d4c7503cbbb6b23d041aba7a9c9f8fba1a
+│                       │       │                   a6d5ebb7dd2a 
 │                       │       ├ Title           : libexpat: libexpat: Arbitrary code execution due to integer
 │                       │       │                    overflow in storeAtts 
 │                       │       ├ Description     : libexpat before 2.8.2 has an integer overflow in storeAtts. 
@@ -4419,7 +4906,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-56403             
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:26.59Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:26.787Z 
-│                       ├ [71]  ╭ VulnerabilityID : CVE-2026-56404 
+│                       ├ [89]  ╭ VulnerabilityID : CVE-2026-56404 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4427,14 +4914,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56404 
-│                       │       ├ Fingerprint     : sha256:ca53a1284ffaa45a703881b4ae356a91510c9ead892609f38242
-│                       │       │                   c2ce33b20b70 
+│                       │       ├ Fingerprint     : sha256:392cdc53d3ad8c0106ca38c2a1cce6bb4e5eb174a588bb47c86d
+│                       │       │                   21dbd7eb9196 
 │                       │       ├ Title           : libexpat: libexpat: Arbitrary Code Execution via integer
 │                       │       │                   overflow in addBinding 
 │                       │       ├ Description     : libexpat before 2.8.2 has an integer overflow in addBinding. 
@@ -4474,7 +4961,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-56404             
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:27.62Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:26.96Z 
-│                       ├ [72]  ╭ VulnerabilityID : CVE-2026-56405 
+│                       ├ [90]  ╭ VulnerabilityID : CVE-2026-56405 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4482,14 +4969,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56405 
-│                       │       ├ Fingerprint     : sha256:a1ea597f4d5a2fa21f86e5ef5a1cdb2297fc7ff59a628d17158c
-│                       │       │                   914e91d4f757 
+│                       │       ├ Fingerprint     : sha256:ac77cb8d39198010198cb0b3a1b3bfcceaf58924b5bbe3df60e5
+│                       │       │                   30b2a0623c1e 
 │                       │       ├ Title           : libexpat: libexpat: Information disclosure and arbitrary
 │                       │       │                   code execution via integer overflow 
 │                       │       ├ Description     : libexpat before 2.8.2 has an integer overflow in
@@ -4530,7 +5017,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-56405             
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:27.74Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:27.123Z 
-│                       ├ [73]  ╭ VulnerabilityID : CVE-2026-56406 
+│                       ├ [91]  ╭ VulnerabilityID : CVE-2026-56406 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4538,14 +5025,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56406 
-│                       │       ├ Fingerprint     : sha256:bbb330d518c2ee0ffbdfcd72cbec59692bbd2c86c41fcf84802c
-│                       │       │                   1d185eed61e5 
+│                       │       ├ Fingerprint     : sha256:f3d66b2a1fb496f6b4b99800807b1d64ec9565102727d10dabaf
+│                       │       │                   cfdc4bd9d9d8 
 │                       │       ├ Title           : libexpat: libexpat: Arbitrary code execution via integer
 │                       │       │                   overflow in XML_ParseBuffer 
 │                       │       ├ Description     : libexpat before 2.8.2 has an integer overflow in
@@ -4581,7 +5068,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-56406             
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:27.87Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:27.28Z 
-│                       ├ [74]  ╭ VulnerabilityID : CVE-2026-56407 
+│                       ├ [92]  ╭ VulnerabilityID : CVE-2026-56407 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4589,14 +5076,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56407 
-│                       │       ├ Fingerprint     : sha256:e02c617fda55d15ffa8ef4d1d70fb5b3e8b2e3607dc712c2ab5f
-│                       │       │                   3ba891091e37 
+│                       │       ├ Fingerprint     : sha256:0c1ba49240445450b077809e856b48a78af7fa9fd60d54d8729b
+│                       │       │                   15e22fe29063 
 │                       │       ├ Title           : libexpat: libexpat: Arbitrary code execution due to integer
 │                       │       │                    overflow 
 │                       │       ├ Description     : libexpat before 2.8.2 has an integer overflow in doProlog
@@ -4631,7 +5118,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-56407             
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:27.987Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:27.43Z 
-│                       ├ [75]  ╭ VulnerabilityID : CVE-2026-56412 
+│                       ├ [93]  ╭ VulnerabilityID : CVE-2026-56412 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4639,14 +5126,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56412 
-│                       │       ├ Fingerprint     : sha256:7a19c2ee6e7c4ff5e09b22b610d72cdb039820b5c107f6f50b2a
-│                       │       │                   bb4299a1e2eb 
+│                       │       ├ Fingerprint     : sha256:d2e1c3fbaab44bb0b32e66d6f68b41972c90fe705369c010e8fe
+│                       │       │                   1bdf1fa8f088 
 │                       │       ├ Title           : libexpat: libexpat: Use-after-free vulnerability due to
 │                       │       │                   improper handling of XML CDATA sections 
 │                       │       ├ Description     : libexpat before 2.8.2 does not consider XML_TOK_DATA_CHARS
@@ -4689,7 +5176,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-56412             
 │                       │       ├ PublishedDate   : 2026-06-21T17:16:44.657Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:28.347Z 
-│                       ├ [76]  ╭ VulnerabilityID : CVE-2026-76957 
+│                       ├ [94]  ╭ VulnerabilityID : CVE-2026-76957 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4697,14 +5184,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76957 
-│                       │       ├ Fingerprint     : sha256:046a70b52439370e073fcb5d51cb9185d8f88672210aab56c69f
-│                       │       │                   3eec626dba77 
+│                       │       ├ Fingerprint     : sha256:16a19bb6442f1e2321ee0499c9dee186f316f3fa78d09116904b
+│                       │       │                   e9a34955f4ab 
 │                       │       ├ Title           : libexpat: libexpat: Memory corruption vulnerability allows
 │                       │       │                   arbitrary code execution or denial of service 
 │                       │       ├ Description     : libexpat before 2.8.4 lacks handler call depth tracking
@@ -4747,7 +5234,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-76957             
 │                       │       ├ PublishedDate   : 2026-08-20T05:16:29.747Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:39.67Z 
-│                       ├ [77]  ╭ VulnerabilityID : CVE-2025-66382 
+│                       ├ [95]  ╭ VulnerabilityID : CVE-2025-66382 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4755,14 +5242,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-66382 
-│                       │       ├ Fingerprint     : sha256:dbe203f196754a453d91808d28af48f511e7ca25c25374ec5e77
-│                       │       │                   e0229e678310 
+│                       │       ├ Fingerprint     : sha256:134cf5a3bdfbc2125afd109ef9c758ad8336003f6a314c7a6494
+│                       │       │                   97e21753f19a 
 │                       │       ├ Title           : libexpat: libexpat: Denial of service via crafted file
 │                       │       │                   processing 
 │                       │       ├ Description     : In libexpat through 2.7.3, a crafted file with an
@@ -4801,7 +5288,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-66382             
 │                       │       ├ PublishedDate   : 2025-11-28T07:15:57.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-19T13:10:00.11Z 
-│                       ├ [78]  ╭ VulnerabilityID : CVE-2026-24515 
+│                       ├ [96]  ╭ VulnerabilityID : CVE-2026-24515 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4809,14 +5296,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-24515 
-│                       │       ├ Fingerprint     : sha256:41fd9324bd775eda5e665518c56aec52a8b381a762a234d3bc27
-│                       │       │                   5ecb3d41422b 
+│                       │       ├ Fingerprint     : sha256:ee74697af3a67820699810aabd1b87ea4520963718419f7e732d
+│                       │       │                   09e572ae6098 
 │                       │       ├ Title           : libexpat: libexpat null pointer dereference 
 │                       │       ├ Description     : In libexpat before 2.7.4, XML_ExternalEntityParserCreate
 │                       │       │                   does not copy unknown encoding handler user data. 
@@ -4860,7 +5347,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-24515             
 │                       │       ├ PublishedDate   : 2026-01-23T08:16:01.49Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:49.29Z 
-│                       ├ [79]  ╭ VulnerabilityID : CVE-2026-41080 
+│                       ├ [97]  ╭ VulnerabilityID : CVE-2026-41080 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
@@ -4868,14 +5355,14 @@
 │                       │       │                  ╰ UID : b8397815ec4c521c 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-41080 
-│                       │       ├ Fingerprint     : sha256:8786df178f33ae73addc1c97ba83e45b98b273dbe1843dbadb03
-│                       │       │                   d13266ac5704 
+│                       │       ├ Fingerprint     : sha256:9f298a1c7a7f57338f1f05093839bbaa07de1308d94e2f32b1e2
+│                       │       │                   7f7f6ac219cb 
 │                       │       ├ Title           : libexpat: expat: libexpat: Denial of Service via hash
 │                       │       │                   flooding with crafted XML 
 │                       │       ├ Description     : libexpat before 2.8.0 uses insufficient entropy, and thus
@@ -4920,7 +5407,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/26/1    
 │                       │       ├ PublishedDate   : 2026-04-16T17:16:54.917Z 
 │                       │       ╰ LastModifiedDate: 2026-07-14T13:18:51.257Z 
-│                       ├ [80]  ╭ VulnerabilityID : CVE-2023-4156 
+│                       ├ [98]  ╭ VulnerabilityID : CVE-2023-4156 
 │                       │       ├ PkgID           : gawk@5.1.0-7.el9.x86_64 
 │                       │       ├ PkgName         : gawk 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gawk@5.1.0-7.el9?arch=x86_64&distro=r
@@ -4928,14 +5415,14 @@
 │                       │       │                  ╰ UID : 2115e92b52900b3f 
 │                       │       ├ InstalledVersion: 5.1.0-7.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-4156 
-│                       │       ├ Fingerprint     : sha256:31b8a12120a627e7d947e88d32ef4090680c129f133eb933da2d
-│                       │       │                   59b74a748e23 
+│                       │       ├ Fingerprint     : sha256:83dffb146924da6a0a30f3032336ba106bb5ca4b931b463a2a75
+│                       │       │                   2f8307782d26 
 │                       │       ├ Title           : gawk: heap out of bound read in builtin.c 
 │                       │       ├ Description     : A heap out-of-bounds read flaw was found in builtin.c in
 │                       │       │                   the gawk package. This issue may lead to a crash and could
@@ -4973,7 +5460,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-4156              
 │                       │       ├ PublishedDate   : 2023-09-25T18:15:11.013Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T06:37:11.89Z 
-│                       ├ [81]  ╭ VulnerabilityID : CVE-2026-139844 
+│                       ├ [99]  ╭ VulnerabilityID : CVE-2026-139844 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -4981,14 +5468,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-139844 
-│                       │       ├ Fingerprint     : sha256:08913f963618fc845afbe89edf338ff31435fd83cca56b7642d2
-│                       │       │                   73f279a5edd2 
+│                       │       ├ Fingerprint     : sha256:18714326a7e7654f2b72c9ddbfc07d8ee0e8c145e1c039d4f19a
+│                       │       │                   d993dc1f7ccc 
 │                       │       ├ Title           : glib2: glib2: Denial of Service via file descriptor
 │                       │       │                   exhaustion in GDBus 
 │                       │       ├ Description     : A flaw was found in glib2. A local attacker can cause a
@@ -5023,7 +5510,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-139844            
 │                       │       ├ PublishedDate   : 2026-12-01T00:17:14Z 
 │                       │       ╰ LastModifiedDate: 2026-12-01T14:18:15.613Z 
-│                       ├ [82]  ╭ VulnerabilityID : CVE-2026-140063 
+│                       ├ [100] ╭ VulnerabilityID : CVE-2026-140063 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5031,14 +5518,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-140063 
-│                       │       ├ Fingerprint     : sha256:e3046346a969e6e789ef30bb99bf9a54c2e7c1fd57974a571b8e
-│                       │       │                   07af0f53fc0b 
+│                       │       ├ Fingerprint     : sha256:0347b3a9b83eb86d7a266ac8a14cf3a0224108c3bd7888339d72
+│                       │       │                   c10d74726904 
 │                       │       ├ Title           : glib2: Authenticated DoS via pre-emptive 128MiB read-buffer
 │                       │       │                    allocation in GDBusWorker 
 │                       │       ├ Description     : A flaw was found in glib2. An authenticated remote attacker
@@ -5068,7 +5555,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-140063      
 │                       │       ├ PublishedDate   : 2026-12-01T03:17:14.817Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T17:17:53.463Z 
-│                       ├ [83]  ╭ VulnerabilityID : CVE-2026-140124 
+│                       ├ [101] ╭ VulnerabilityID : CVE-2026-140124 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5076,14 +5563,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-140124 
-│                       │       ├ Fingerprint     : sha256:473ee0c41f5a9b0b7aa655d0d9ec5c4f2f16a40ac61ef506fb13
-│                       │       │                   6e063115cf73 
+│                       │       ├ Fingerprint     : sha256:c93367057a94be0bd5cbf8bc4c3b2be4a2f2688b29b5bbb168c1
+│                       │       │                   e50f406bd7b3 
 │                       │       ├ Title           : glib2: Unbounded authentication line read in GDBus client
 │                       │       │                   enables memory exhaustion denial of service 
 │                       │       ├ Description     : A flaw was found in glib2. When an application initiates a
@@ -5113,7 +5600,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-140124         
 │                       │       ├ PublishedDate   : 2026-12-01T03:17:14.987Z 
 │                       │       ╰ LastModifiedDate: 2026-12-01T15:17:55.087Z 
-│                       ├ [84]  ╭ VulnerabilityID : CVE-2026-1484 
+│                       ├ [102] ╭ VulnerabilityID : CVE-2026-1484 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5121,14 +5608,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-1484 
-│                       │       ├ Fingerprint     : sha256:e3f1895bfbf0acaf1d8a68b14eec9a21b1327a855cf1779a205f
-│                       │       │                   5c6f1485d076 
+│                       │       ├ Fingerprint     : sha256:ebf5afeca10324706f6fa52241bbc7a3863d8b8cbb378b5073ae
+│                       │       │                   6f1fd3ce2472 
 │                       │       ├ Title           : Glib: Integer Overflow Leading to Buffer Underflow and
 │                       │       │                   Out-of-Bounds Write in GLib g_base64_encode() 
 │                       │       ├ Description     : A flaw was found in the GLib Base64 encoding routine when
@@ -5170,7 +5657,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-1484              
 │                       │       ├ PublishedDate   : 2026-01-27T14:15:56.05Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:18.383Z 
-│                       ├ [85]  ╭ VulnerabilityID : CVE-2026-1489 
+│                       ├ [103] ╭ VulnerabilityID : CVE-2026-1489 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5178,14 +5665,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-1489 
-│                       │       ├ Fingerprint     : sha256:3d82641087e036671555ffa63c5998c8cf4c880bcdaf1b77063d
-│                       │       │                   531fc796e0ec 
+│                       │       ├ Fingerprint     : sha256:f4722d3212e250fadf8bd1dda7be0b7ee87ddcc62f914d86dcb1
+│                       │       │                   ca6b34234ba9 
 │                       │       ├ Title           : Glib: GLib: Memory corruption via integer overflow in
 │                       │       │                   Unicode case conversion 
 │                       │       ├ Description     : A flaw was found in GLib. An integer overflow vulnerability
@@ -5227,7 +5714,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-1489              
 │                       │       ├ PublishedDate   : 2026-01-27T15:15:57.37Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:18.617Z 
-│                       ├ [86]  ╭ VulnerabilityID : CVE-2023-32636 
+│                       ├ [104] ╭ VulnerabilityID : CVE-2023-32636 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5235,14 +5722,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-32636 
-│                       │       ├ Fingerprint     : sha256:e94feffd200ed68aeab3baf6a4f96385324874824684af12163b
-│                       │       │                   d6d24588f18f 
+│                       │       ├ Fingerprint     : sha256:7cba45b0e7bf535689f57cdc6c09300c5e09974777917fcea53c
+│                       │       │                   c5a68f65c94e 
 │                       │       ├ Title           : glib: Timeout in fuzz_variant_text 
 │                       │       ├ Description     : A flaw was found in glib, where the gvariant
 │                       │       │                   deserialization code is vulnerable to a denial of service
@@ -5308,7 +5795,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-32636             
 │                       │       ├ PublishedDate   : 2023-09-14T20:15:09.653Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T00:16:32.51Z 
-│                       ├ [87]  ╭ VulnerabilityID : CVE-2025-3360 
+│                       ├ [105] ╭ VulnerabilityID : CVE-2025-3360 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5316,14 +5803,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-3360 
-│                       │       ├ Fingerprint     : sha256:4135bc8ea78d75a96f9d2387410e862ac53b9479c9707813e48b
-│                       │       │                   9eaee84a0d8d 
+│                       │       ├ Fingerprint     : sha256:bf5b5bc4bb3032e3a1a591bf9002484cd522225f0a0005aba9f0
+│                       │       │                   0f3b50795fc9 
 │                       │       ├ Title           : glibc: GLib prior to 2.82.5 is vulnerable to integer 
 │                       │       │                   overflow and buffer under-read when parsing a very long
 │                       │       │                   invalid ISO  8601 timestamp with
@@ -5368,7 +5855,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-3360              
 │                       │       ├ PublishedDate   : 2025-04-07T13:15:43.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T15:17:36.477Z 
-│                       ├ [88]  ╭ VulnerabilityID : CVE-2025-7039 
+│                       ├ [106] ╭ VulnerabilityID : CVE-2025-7039 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5376,14 +5863,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-7039 
-│                       │       ├ Fingerprint     : sha256:3d0a391f20e312a0000d1d0d320ee53f4cbefaa766862d7f8493
-│                       │       │                   0532f9ba5d8a 
+│                       │       ├ Fingerprint     : sha256:0452ad6776e4c18550400c497ebc2ada34b4b24a89d71f40333c
+│                       │       │                   9c30abfd948e 
 │                       │       ├ Title           : glib: Buffer Under-read on GLib through glib/gfileutils.c
 │                       │       │                   via get_tmp_file() 
 │                       │       ├ Description     : A flaw was found in glib. An integer overflow during
@@ -5422,7 +5909,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-7039              
 │                       │       ├ PublishedDate   : 2025-09-03T02:15:38.12Z 
 │                       │       ╰ LastModifiedDate: 2026-10-18T21:10:00.12Z 
-│                       ├ [89]  ╭ VulnerabilityID : CVE-2026-0988 
+│                       ├ [107] ╭ VulnerabilityID : CVE-2026-0988 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5430,14 +5917,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0988 
-│                       │       ├ Fingerprint     : sha256:b557826d187ac4c838f6fef8884536671395158d0dc98167af3a
-│                       │       │                   f1ea6165cf81 
+│                       │       ├ Fingerprint     : sha256:8db49d2d4c8f021f47a5c009470df9a3ecc780e259ed37490cec
+│                       │       │                   ca3e06ee66ce 
 │                       │       ├ Title           : glib: GLib: Denial of Service via Integer Overflow in
 │                       │       │                   g_buffered_input_stream_peek() 
 │                       │       ├ Description     : A flaw was found in glib. Missing validation of offset and
@@ -5471,7 +5958,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0988      
 │                       │       ├ PublishedDate   : 2026-01-21T12:15:55.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:32.41Z 
-│                       ├ [90]  ╭ VulnerabilityID : CVE-2026-1485 
+│                       ├ [108] ╭ VulnerabilityID : CVE-2026-1485 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.2?arch=x86_64&d
@@ -5479,14 +5966,14 @@
 │                       │       │                  ╰ UID : 154dfd4b33f6c760 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-1485 
-│                       │       ├ Fingerprint     : sha256:c58ebb00cc93f634f7f8bb5810983638a382258f728f19e8a6d5
-│                       │       │                   e281ad0adac4 
+│                       │       ├ Fingerprint     : sha256:fa5b6cd9ba005bbbf0260485532e17d303585ae0df6788a17f79
+│                       │       │                   beab750bf201 
 │                       │       ├ Title           : Glib: Glib: Local denial of service via buffer underflow in
 │                       │       │                    content type parsing 
 │                       │       ├ Description     : A flaw was found in Glib's content type parsing logic. This
@@ -5526,7 +6013,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-1485              
 │                       │       ├ PublishedDate   : 2026-01-27T14:15:56.223Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:50.93Z 
-│                       ├ [91]  ╭ VulnerabilityID : CVE-2026-115819 
+│                       ├ [109] ╭ VulnerabilityID : CVE-2026-115819 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9.2?arch=x86_64&di
@@ -5534,14 +6021,14 @@
 │                       │       │                  ╰ UID : bb17cedd781d04fa 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115819 
-│                       │       ├ Fingerprint     : sha256:5da0b818c2574620efebee7b5c2aa95995a42334b7d1c1d3464a
-│                       │       │                   ab148637f5e0 
+│                       │       ├ Fingerprint     : sha256:61f6d3c3b1ed80ee1c055eba6deaba0680a45c825a40a3100699
+│                       │       │                   1720df87515c 
 │                       │       ├ Title           : glibc: glibc: Memory corruption via out-of-bounds write in
 │                       │       │                   wide scanf functions 
 │                       │       ├ Description     : Calling the wide scanf family of functions (swscanf,
@@ -5591,7 +6078,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115819            
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
-│                       ├ [92]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [110] ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9.2?arch=x86_64&di
@@ -5599,14 +6086,14 @@
 │                       │       │                  ╰ UID : bb17cedd781d04fa 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
-│                       │       ├ Fingerprint     : sha256:cd07c1a2b0d29fbd6b95c6fc77adbf33a375c9aa209a7ed56ff5
-│                       │       │                   76f409419a95 
+│                       │       ├ Fingerprint     : sha256:5d1b91465ebdd396f0b99625f24ea27d01580f474811da41dfa9
+│                       │       │                   b573141293ab 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   CP949 character conversion 
 │                       │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -5645,7 +6132,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.08Z 
-│                       ├ [93]  ╭ VulnerabilityID : CVE-2026-121758 
+│                       ├ [111] ╭ VulnerabilityID : CVE-2026-121758 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9.2?arch=x86_64&di
@@ -5653,14 +6140,14 @@
 │                       │       │                  ╰ UID : bb17cedd781d04fa 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121758 
-│                       │       ├ Fingerprint     : sha256:d1284f9eef5eadec0bbc583bed8c5dd2b4113aca44796a6c1344
-│                       │       │                   3a0df51fa739 
+│                       │       ├ Fingerprint     : sha256:4dac152993358137b59ac7935e3f86e582cb5462dfb69cb2a24b
+│                       │       │                   d9447ce0aa91 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   ISO-2022-CN-EXT decoder 
 │                       │       ├ Description     : Converting crafted ISO-2022-CN-EXT input in the GNU C
@@ -5700,7 +6187,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.85Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T15:17:15.527Z 
-│                       ├ [94]  ╭ VulnerabilityID : CVE-2026-100290 
+│                       ├ [112] ╭ VulnerabilityID : CVE-2026-124024 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9.2?arch=x86_64&di
@@ -5708,14 +6195,123 @@
 │                       │       │                  ╰ UID : bb17cedd781d04fa 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124024 
+│                       │       ├ Fingerprint     : sha256:eeb9a68e295c70a2ab957627c8fdb5dc2dd56bfabe3231a507e6
+│                       │       │                   8749b33bd680 
+│                       │       ├ Title           : glibc: glibc: Denial of Service via buffer over-read during
+│                       │       │                    character conversion 
+│                       │       ├ Description     : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                       │       │                   character encoding, in the GNU C Library version 2.3.3 and
+│                       │       │                   later may result in the converter reading past the end of
+│                       │       │                   the input buffer, causing the calling application to
+│                       │       │                   crash.
+│                       │       │                   
+│                       │       │                   When converting from UCS-4, these encoders may encounter a
+│                       │       │                   combining base such as U+00E6 and jump ahead by 4 bytes to
+│                       │       │                   check the next UCS-4 code point.  The check for end of
+│                       │       │                   buffer however does not account for this, which may result
+│                       │       │                   in a buffer overread if the following code point has less
+│                       │       │                   than 4 bytes remaining.  Exploitation of this bug not only
+│                       │       │                   requires attacker control of input and encoding, but also
+│                       │       │                   strict control over layout of the input in memory. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-126
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-124024      
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124024            
+│                       │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34914       
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-00231                                   
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-0031                                    
+│                       │       │                  https://ubuntu.com/security/notices/USN-9730-1              
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124024            
+│                       │       │                                                                              
+│                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
+│                       │       ├ PublishedDate   : 2026-11-17T23:17:46.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.257Z 
+│                       ├ [113] ╭ VulnerabilityID : CVE-2026-148716 
+│                       │       ├ PkgID           : glibc@2.34-290.el9_9.2.x86_64 
+│                       │       ├ PkgName         : glibc 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9.2?arch=x86_64&di
+│                       │       │                  │       stro=redhat-9.9 
+│                       │       │                  ╰ UID : bb17cedd781d04fa 
+│                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-148716 
+│                       │       ├ Fingerprint     : sha256:398e57e6aa3b8b3a4e5a187d9e13d4d1d2d12b3e363e7a5be1e0
+│                       │       │                   8e9671bb6d57 
+│                       │       ├ Title           : glibc: glibc: Denial of Service via malformed DNS response
+│                       │       │                   handling 
+│                       │       ├ Description     : An application processing a crafted response from a
+│                       │       │                   compromised DNS server with RES_NOAAAA set in the GNU C
+│                       │       │                   Library versions 2.36 or later may potentially crash due to
+│                       │       │                    a read beyond buffer bounds.
+│                       │       │                   
+│                       │       │                   The __res_noaaaa internal function assumes a well formed
+│                       │       │                   DNS response and when it does not receive one, it fails to
+│                       │       │                   set its input `result` length variable, leaving it
+│                       │       │                   uninitialized.  Subsequently, result processing internal
+│                       │       │                   routines may assume an incorrect response buffer length due
+│                       │       │                    to that variable being either uninitialized or stale and
+│                       │       │                   potentially read beyond the response buffer.  Information
+│                       │       │                   from these reads is not user-available, so the worst case
+│                       │       │                   impact is an application crash. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-126
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                           │           N/A:L 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/12/12/4     
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-148716      
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-148716            
+│                       │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148
+│                       │       │                  716                                                         
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-0037;hb=HEAD                            
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-148716            
+│                       │       ├ PublishedDate   : 2026-12-11T22:18:18.61Z 
+│                       │       ╰ LastModifiedDate: 2026-12-12T07:17:42.817Z 
+│                       ├ [114] ╭ VulnerabilityID : CVE-2026-100290 
+│                       │       ├ PkgID           : glibc@2.34-290.el9_9.2.x86_64 
+│                       │       ├ PkgName         : glibc 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9.2?arch=x86_64&di
+│                       │       │                  │       stro=redhat-9.9 
+│                       │       │                  ╰ UID : bb17cedd781d04fa 
+│                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-100290 
-│                       │       ├ Fingerprint     : sha256:02f5972310e0ac2c8a5324babe7f1e2c9e915d2a1f4cab42a213
-│                       │       │                   deb118ded139 
+│                       │       ├ Fingerprint     : sha256:7deceb6948ebe8a3ab2b62be9a0428e14d100ee204bb497eba63
+│                       │       │                   08343b02f42c 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via memory allocation
 │                       │       │                   failure during regular expression processing 
 │                       │       ├ Description     : The regcomp and regexec functions in the GNU C Library
@@ -5763,7 +6359,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-100290            
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
-│                       ├ [95]  ╭ VulnerabilityID : CVE-2026-126765 
+│                       ├ [115] ╭ VulnerabilityID : CVE-2026-126765 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9.2?arch=x86_64&di
@@ -5771,14 +6367,14 @@
 │                       │       │                  ╰ UID : bb17cedd781d04fa 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-126765 
-│                       │       ├ Fingerprint     : sha256:bc8661d794d0c97344513406bd36f597385e018333526ec5c2d0
-│                       │       │                   0aeee866017e 
+│                       │       ├ Fingerprint     : sha256:1a0a0853860c74e5d9e94390812b7c6ae79b9466b9bcf0232709
+│                       │       │                   a4fbec079a4e 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via double free in glob
 │                       │       │                   functions 
 │                       │       ├ Description     : The glob functions in the GNU C Library versions 2.44 and
@@ -5824,7 +6420,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/19/9    
 │                       │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [96]  ╭ VulnerabilityID : CVE-2026-97399 
+│                       ├ [116] ╭ VulnerabilityID : CVE-2026-97399 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9.2?arch=x86_64&di
@@ -5832,14 +6428,14 @@
 │                       │       │                  ╰ UID : bb17cedd781d04fa 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97399 
-│                       │       ├ Fingerprint     : sha256:0bb1336c3a3dcd7e5f0738003b55199984167b1f5b90b468e900
-│                       │       │                   d26fc088a3b7 
+│                       │       ├ Fingerprint     : sha256:9feb0cf78ed700c16935af693a6f874d73418eba2df91ea3d734
+│                       │       │                   c0f727289363 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   strncasecmp 
 │                       │       ├ Description     : The strncasecmp function in the GNU C Library 2.24 and
@@ -5876,7 +6472,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-97399             
 │                       │       ├ PublishedDate   : 2026-09-28T16:17:18.55Z 
 │                       │       ╰ LastModifiedDate: 2026-09-29T21:36:39.547Z 
-│                       ├ [97]  ╭ VulnerabilityID : CVE-2026-115819 
+│                       ├ [117] ╭ VulnerabilityID : CVE-2026-115819 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9.2?arch=x8
@@ -5884,14 +6480,14 @@
 │                       │       │                  ╰ UID : 4bc50ae3895815ef 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115819 
-│                       │       ├ Fingerprint     : sha256:78b74d5d0dbe54c8a81c8351b968250b92f4e4894456a49210e8
-│                       │       │                   b48ab7c1fd5b 
+│                       │       ├ Fingerprint     : sha256:cdb9397c17ecb923d6677adf86b00d2619e1866f950ab2e931d8
+│                       │       │                   c8054b1b671b 
 │                       │       ├ Title           : glibc: glibc: Memory corruption via out-of-bounds write in
 │                       │       │                   wide scanf functions 
 │                       │       ├ Description     : Calling the wide scanf family of functions (swscanf,
@@ -5941,7 +6537,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115819            
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
-│                       ├ [98]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [118] ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9.2?arch=x8
@@ -5949,14 +6545,14 @@
 │                       │       │                  ╰ UID : 4bc50ae3895815ef 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
-│                       │       ├ Fingerprint     : sha256:2df6a5e795bd8fea51c9b968672c9410faf28953b8c962ae6501
-│                       │       │                   cd6025bf464a 
+│                       │       ├ Fingerprint     : sha256:de40b4b40156d01203ce0293eee20a7d8b8b4108d7212c6cec57
+│                       │       │                   a57846e6876c 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   CP949 character conversion 
 │                       │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -5995,7 +6591,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.08Z 
-│                       ├ [99]  ╭ VulnerabilityID : CVE-2026-121758 
+│                       ├ [119] ╭ VulnerabilityID : CVE-2026-121758 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9.2?arch=x8
@@ -6003,14 +6599,14 @@
 │                       │       │                  ╰ UID : 4bc50ae3895815ef 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121758 
-│                       │       ├ Fingerprint     : sha256:f947cbbc24d582001ebfe9142c09e8044d149da4cd4abf73c60e
-│                       │       │                   6c83c322f613 
+│                       │       ├ Fingerprint     : sha256:e95ea58184f76f03c21bffa6221a9faba3f163e75f2f227dda0e
+│                       │       │                   bb9e1b5df0d8 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   ISO-2022-CN-EXT decoder 
 │                       │       ├ Description     : Converting crafted ISO-2022-CN-EXT input in the GNU C
@@ -6050,7 +6646,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.85Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T15:17:15.527Z 
-│                       ├ [100] ╭ VulnerabilityID : CVE-2026-100290 
+│                       ├ [120] ╭ VulnerabilityID : CVE-2026-124024 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9.2?arch=x8
@@ -6058,14 +6654,123 @@
 │                       │       │                  ╰ UID : 4bc50ae3895815ef 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124024 
+│                       │       ├ Fingerprint     : sha256:4c1656be96f4f42a59b77610cc0d7abaecfdfd6cb49486aa6c70
+│                       │       │                   38387c477dca 
+│                       │       ├ Title           : glibc: glibc: Denial of Service via buffer over-read during
+│                       │       │                    character conversion 
+│                       │       ├ Description     : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                       │       │                   character encoding, in the GNU C Library version 2.3.3 and
+│                       │       │                   later may result in the converter reading past the end of
+│                       │       │                   the input buffer, causing the calling application to
+│                       │       │                   crash.
+│                       │       │                   
+│                       │       │                   When converting from UCS-4, these encoders may encounter a
+│                       │       │                   combining base such as U+00E6 and jump ahead by 4 bytes to
+│                       │       │                   check the next UCS-4 code point.  The check for end of
+│                       │       │                   buffer however does not account for this, which may result
+│                       │       │                   in a buffer overread if the following code point has less
+│                       │       │                   than 4 bytes remaining.  Exploitation of this bug not only
+│                       │       │                   requires attacker control of input and encoding, but also
+│                       │       │                   strict control over layout of the input in memory. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-126
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-124024      
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124024            
+│                       │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34914       
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-00231                                   
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-0031                                    
+│                       │       │                  https://ubuntu.com/security/notices/USN-9730-1              
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124024            
+│                       │       │                                                                              
+│                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
+│                       │       ├ PublishedDate   : 2026-11-17T23:17:46.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.257Z 
+│                       ├ [121] ╭ VulnerabilityID : CVE-2026-148716 
+│                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.2.x86_64 
+│                       │       ├ PkgName         : glibc-common 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9.2?arch=x8
+│                       │       │                  │       6_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 4bc50ae3895815ef 
+│                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-148716 
+│                       │       ├ Fingerprint     : sha256:220935d272125a1050b4f4118a10a239c27fc2171fe586ca5954
+│                       │       │                   3072076be0bd 
+│                       │       ├ Title           : glibc: glibc: Denial of Service via malformed DNS response
+│                       │       │                   handling 
+│                       │       ├ Description     : An application processing a crafted response from a
+│                       │       │                   compromised DNS server with RES_NOAAAA set in the GNU C
+│                       │       │                   Library versions 2.36 or later may potentially crash due to
+│                       │       │                    a read beyond buffer bounds.
+│                       │       │                   
+│                       │       │                   The __res_noaaaa internal function assumes a well formed
+│                       │       │                   DNS response and when it does not receive one, it fails to
+│                       │       │                   set its input `result` length variable, leaving it
+│                       │       │                   uninitialized.  Subsequently, result processing internal
+│                       │       │                   routines may assume an incorrect response buffer length due
+│                       │       │                    to that variable being either uninitialized or stale and
+│                       │       │                   potentially read beyond the response buffer.  Information
+│                       │       │                   from these reads is not user-available, so the worst case
+│                       │       │                   impact is an application crash. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-126
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                           │           N/A:L 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/12/12/4     
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-148716      
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-148716            
+│                       │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148
+│                       │       │                  716                                                         
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-0037;hb=HEAD                            
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-148716            
+│                       │       ├ PublishedDate   : 2026-12-11T22:18:18.61Z 
+│                       │       ╰ LastModifiedDate: 2026-12-12T07:17:42.817Z 
+│                       ├ [122] ╭ VulnerabilityID : CVE-2026-100290 
+│                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.2.x86_64 
+│                       │       ├ PkgName         : glibc-common 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9.2?arch=x8
+│                       │       │                  │       6_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 4bc50ae3895815ef 
+│                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-100290 
-│                       │       ├ Fingerprint     : sha256:6ba9c53231976a911169d7cb660c58e3623b401892de0a47b2e3
-│                       │       │                   739f84441080 
+│                       │       ├ Fingerprint     : sha256:b34d60b0add3cb3e55bc49973e18b9ee8258587e47bf281d6712
+│                       │       │                   0256553544df 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via memory allocation
 │                       │       │                   failure during regular expression processing 
 │                       │       ├ Description     : The regcomp and regexec functions in the GNU C Library
@@ -6113,7 +6818,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-100290            
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
-│                       ├ [101] ╭ VulnerabilityID : CVE-2026-126765 
+│                       ├ [123] ╭ VulnerabilityID : CVE-2026-126765 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9.2?arch=x8
@@ -6121,14 +6826,14 @@
 │                       │       │                  ╰ UID : 4bc50ae3895815ef 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-126765 
-│                       │       ├ Fingerprint     : sha256:50a619fcabc7b49bd1b95629d143283e25bdd67b796a2bf73317
-│                       │       │                   6ee332bc624f 
+│                       │       ├ Fingerprint     : sha256:ae53f1c9d22c5b9655e3225f42abcafb70650fb8dc361d595bdf
+│                       │       │                   19616f964cb0 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via double free in glob
 │                       │       │                   functions 
 │                       │       ├ Description     : The glob functions in the GNU C Library versions 2.44 and
@@ -6174,7 +6879,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/19/9    
 │                       │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [102] ╭ VulnerabilityID : CVE-2026-97399 
+│                       ├ [124] ╭ VulnerabilityID : CVE-2026-97399 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9.2?arch=x8
@@ -6182,14 +6887,14 @@
 │                       │       │                  ╰ UID : 4bc50ae3895815ef 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97399 
-│                       │       ├ Fingerprint     : sha256:791db84e0db4ce8264f0b337972f51b1f3f6b6d1b952ef01ed1c
-│                       │       │                   74f799b3a77b 
+│                       │       ├ Fingerprint     : sha256:220b3a32b58dd843fd5e5c02ccf9ff3ed9b6a7483ecf23e9ba1c
+│                       │       │                   17096bc6c378 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   strncasecmp 
 │                       │       ├ Description     : The strncasecmp function in the GNU C Library 2.24 and
@@ -6226,7 +6931,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-97399             
 │                       │       ├ PublishedDate   : 2026-09-28T16:17:18.55Z 
 │                       │       ╰ LastModifiedDate: 2026-09-29T21:36:39.547Z 
-│                       ├ [103] ╭ VulnerabilityID : CVE-2026-115819 
+│                       ├ [125] ╭ VulnerabilityID : CVE-2026-115819 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
@@ -6234,14 +6939,14 @@
 │                       │       │                  ╰ UID : 7b09d65da4bcbc63 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115819 
-│                       │       ├ Fingerprint     : sha256:a324e7924ab84208276491374e299cf21b712629473df0f001f7
-│                       │       │                   83a6f4055868 
+│                       │       ├ Fingerprint     : sha256:48163ddb00503d300e121a3bbc337b9ec138e7db16488755d7fe
+│                       │       │                   e706a2dc1f5e 
 │                       │       ├ Title           : glibc: glibc: Memory corruption via out-of-bounds write in
 │                       │       │                   wide scanf functions 
 │                       │       ├ Description     : Calling the wide scanf family of functions (swscanf,
@@ -6291,7 +6996,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115819            
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
-│                       ├ [104] ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [126] ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
@@ -6299,14 +7004,14 @@
 │                       │       │                  ╰ UID : 7b09d65da4bcbc63 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
-│                       │       ├ Fingerprint     : sha256:3965c05e9502ce353634a1f00f0dff8998b0edc2068017fc13c5
-│                       │       │                   e370b4dad7d7 
+│                       │       ├ Fingerprint     : sha256:dcb29d2e536a7eb7bc46c7bb13a36b93eb138e806eced08dc901
+│                       │       │                   c35dd2c862fc 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   CP949 character conversion 
 │                       │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -6345,7 +7050,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.08Z 
-│                       ├ [105] ╭ VulnerabilityID : CVE-2026-121758 
+│                       ├ [127] ╭ VulnerabilityID : CVE-2026-121758 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
@@ -6353,14 +7058,14 @@
 │                       │       │                  ╰ UID : 7b09d65da4bcbc63 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121758 
-│                       │       ├ Fingerprint     : sha256:e5e3333046f62817224d1d0fa2b56f052ad57562a00e9ee0da15
-│                       │       │                   ee5bb30df41b 
+│                       │       ├ Fingerprint     : sha256:8009cfe8eea7042f5b72bebf396cf7fe6a7437d2c46a197a0ab4
+│                       │       │                   4ce19d407728 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   ISO-2022-CN-EXT decoder 
 │                       │       ├ Description     : Converting crafted ISO-2022-CN-EXT input in the GNU C
@@ -6400,7 +7105,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.85Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T15:17:15.527Z 
-│                       ├ [106] ╭ VulnerabilityID : CVE-2026-100290 
+│                       ├ [128] ╭ VulnerabilityID : CVE-2026-124024 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
@@ -6408,14 +7113,123 @@
 │                       │       │                  ╰ UID : 7b09d65da4bcbc63 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124024 
+│                       │       ├ Fingerprint     : sha256:9bc4d505764d52fe4f3dea753ed48f4d9887ecb5fbee4c47b6c7
+│                       │       │                   1f866ddad6f7 
+│                       │       ├ Title           : glibc: glibc: Denial of Service via buffer over-read during
+│                       │       │                    character conversion 
+│                       │       ├ Description     : Converting crafted input from UCS-4 to IBM1390 or IBM1399
+│                       │       │                   character encoding, in the GNU C Library version 2.3.3 and
+│                       │       │                   later may result in the converter reading past the end of
+│                       │       │                   the input buffer, causing the calling application to
+│                       │       │                   crash.
+│                       │       │                   
+│                       │       │                   When converting from UCS-4, these encoders may encounter a
+│                       │       │                   combining base such as U+00E6 and jump ahead by 4 bytes to
+│                       │       │                   check the next UCS-4 code point.  The check for end of
+│                       │       │                   buffer however does not account for this, which may result
+│                       │       │                   in a buffer overread if the following code point has less
+│                       │       │                   than 4 bytes remaining.  Exploitation of this bug not only
+│                       │       │                   requires attacker control of input and encoding, but also
+│                       │       │                   strict control over layout of the input in memory. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-126
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-124024      
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-124024            
+│                       │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34914       
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-00231                                   
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-0031                                    
+│                       │       │                  https://ubuntu.com/security/notices/USN-9730-1              
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124024            
+│                       │       │                                                                              
+│                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/17/32   
+│                       │       ├ PublishedDate   : 2026-11-17T23:17:46.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-03T22:17:28.257Z 
+│                       ├ [129] ╭ VulnerabilityID : CVE-2026-148716 
+│                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.2.x86_64 
+│                       │       ├ PkgName         : glibc-minimal-langpack 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
+│                       │       │                  │       .2?arch=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 7b09d65da4bcbc63 
+│                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-148716 
+│                       │       ├ Fingerprint     : sha256:f25cbb263346d1a1557dfbb328a32767bea4fc0dc08782dcbf49
+│                       │       │                   67983d21c095 
+│                       │       ├ Title           : glibc: glibc: Denial of Service via malformed DNS response
+│                       │       │                   handling 
+│                       │       ├ Description     : An application processing a crafted response from a
+│                       │       │                   compromised DNS server with RES_NOAAAA set in the GNU C
+│                       │       │                   Library versions 2.36 or later may potentially crash due to
+│                       │       │                    a read beyond buffer bounds.
+│                       │       │                   
+│                       │       │                   The __res_noaaaa internal function assumes a well formed
+│                       │       │                   DNS response and when it does not receive one, it fails to
+│                       │       │                   set its input `result` length variable, leaving it
+│                       │       │                   uninitialized.  Subsequently, result processing internal
+│                       │       │                   routines may assume an incorrect response buffer length due
+│                       │       │                    to that variable being either uninitialized or stale and
+│                       │       │                   potentially read beyond the response buffer.  Information
+│                       │       │                   from these reads is not user-available, so the worst case
+│                       │       │                   impact is an application crash. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-126
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                           │           N/A:L 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/12/12/4     
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-148716      
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-148716            
+│                       │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148
+│                       │       │                  716                                                         
+│                       │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advis
+│                       │       │                  ories/GLIBC-SA-2026-0037;hb=HEAD                            
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-148716            
+│                       │       ├ PublishedDate   : 2026-12-11T22:18:18.61Z 
+│                       │       ╰ LastModifiedDate: 2026-12-12T07:17:42.817Z 
+│                       ├ [130] ╭ VulnerabilityID : CVE-2026-100290 
+│                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.2.x86_64 
+│                       │       ├ PkgName         : glibc-minimal-langpack 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
+│                       │       │                  │       .2?arch=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 7b09d65da4bcbc63 
+│                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-100290 
-│                       │       ├ Fingerprint     : sha256:daafdb6a5455e3da5f3f3d835649a1a118ba0ef11a1d99cea1f6
-│                       │       │                   d4b2d68add67 
+│                       │       ├ Fingerprint     : sha256:f6b2a72f34ccf5178560b6e0f1e7ba45ab18780d73f59c9ecefe
+│                       │       │                   3359e76e2b96 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via memory allocation
 │                       │       │                   failure during regular expression processing 
 │                       │       ├ Description     : The regcomp and regexec functions in the GNU C Library
@@ -6463,7 +7277,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-100290            
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
-│                       ├ [107] ╭ VulnerabilityID : CVE-2026-126765 
+│                       ├ [131] ╭ VulnerabilityID : CVE-2026-126765 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
@@ -6471,14 +7285,14 @@
 │                       │       │                  ╰ UID : 7b09d65da4bcbc63 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-126765 
-│                       │       ├ Fingerprint     : sha256:6cb867c29f2519106b1136f7ac471405c837f59102089a755c0a
-│                       │       │                   10001cd9fe92 
+│                       │       ├ Fingerprint     : sha256:867f0020cd2e7909479351aae7cbeb23483978fbee532beaed44
+│                       │       │                   137dd6175be3 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via double free in glob
 │                       │       │                   functions 
 │                       │       ├ Description     : The glob functions in the GNU C Library versions 2.44 and
@@ -6524,7 +7338,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/11/19/9    
 │                       │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [108] ╭ VulnerabilityID : CVE-2026-97399 
+│                       ├ [132] ╭ VulnerabilityID : CVE-2026-97399 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.2.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
@@ -6532,14 +7346,14 @@
 │                       │       │                  ╰ UID : 7b09d65da4bcbc63 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97399 
-│                       │       ├ Fingerprint     : sha256:7f4ab712d89d8936775bbb5cba4a7af5c03cc289de9bb9e7e527
-│                       │       │                   f353b6c28942 
+│                       │       ├ Fingerprint     : sha256:b59730cae22eba936ba00bdc8d5379e1ac2d48acd1d3b9637f9c
+│                       │       │                   d1080a5181b6 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   strncasecmp 
 │                       │       ├ Description     : The strncasecmp function in the GNU C Library 2.24 and
@@ -6576,22 +7390,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-97399             
 │                       │       ├ PublishedDate   : 2026-09-28T16:17:18.55Z 
 │                       │       ╰ LastModifiedDate: 2026-09-29T21:36:39.547Z 
-│                       ├ [109] ╭ VulnerabilityID : CVE-2025-68972 
-│                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
+│                       ├ [133] ╭ VulnerabilityID : CVE-2025-68972 
+│                       │       ├ PkgID           : gnupg2@2.3.3-6.el9_9.x86_64 
 │                       │       ├ PkgName         : gnupg2 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-6.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : cf7a2a6bbda4c449 
-│                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
+│                       │       │                  ╰ UID : 1dd6515f74255960 
+│                       │       ├ InstalledVersion: 2.3.3-6.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-68972 
-│                       │       ├ Fingerprint     : sha256:cbcd71b21af2badf550652c00eab03b6d7c36281234c4e48c29e
-│                       │       │                   c1ee3357bb3a 
+│                       │       ├ Fingerprint     : sha256:ed25c6dc5cd40a8ab8c1e642ec01e844e61199107ce9414f71c4
+│                       │       │                   b3ed782aec3e 
 │                       │       ├ Title           : gnupg: GnuPG: Signature bypass via form feed character in
 │                       │       │                   signed messages 
 │                       │       ├ Description     : In GnuPG through 2.4.8, if a signed message has \f at the
@@ -6633,22 +7447,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-68972             
 │                       │       ├ PublishedDate   : 2025-12-27T23:15:40.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-13T09:10:00.323Z 
-│                       ├ [110] ╭ VulnerabilityID : CVE-2022-3219 
-│                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
+│                       ├ [134] ╭ VulnerabilityID : CVE-2022-3219 
+│                       │       ├ PkgID           : gnupg2@2.3.3-6.el9_9.x86_64 
 │                       │       ├ PkgName         : gnupg2 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-6.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : cf7a2a6bbda4c449 
-│                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
+│                       │       │                  ╰ UID : 1dd6515f74255960 
+│                       │       ├ InstalledVersion: 2.3.3-6.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2022-3219 
-│                       │       ├ Fingerprint     : sha256:f9327911a8ae16153d445e033dff9b3393f7d874b384d3479786
-│                       │       │                   9ac9f30cfc9f 
+│                       │       ├ Fingerprint     : sha256:bef2d12ffe4aac3b5acaa5f29235892b9ef0715c18466acc6bf0
+│                       │       │                   3cdfe8e68380 
 │                       │       ├ Title           : gnupg: denial of service issue (resource consumption) using
 │                       │       │                    compressed packets 
 │                       │       ├ Description     : GnuPG can be made to spin on a relatively small input by
@@ -6678,22 +7492,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2022-3219          
 │                       │       ├ PublishedDate   : 2023-02-23T20:15:12.393Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T04:59:05.937Z 
-│                       ├ [111] ╭ VulnerabilityID : CVE-2025-30258 
-│                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
+│                       ├ [135] ╭ VulnerabilityID : CVE-2025-30258 
+│                       │       ├ PkgID           : gnupg2@2.3.3-6.el9_9.x86_64 
 │                       │       ├ PkgName         : gnupg2 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-6.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : cf7a2a6bbda4c449 
-│                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
+│                       │       │                  ╰ UID : 1dd6515f74255960 
+│                       │       ├ InstalledVersion: 2.3.3-6.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-30258 
-│                       │       ├ Fingerprint     : sha256:d5c31f6ab24d59a6e2493d6447f41ada2c0968b86e6cfdfa58a9
-│                       │       │                   e527db0ed5c4 
+│                       │       ├ Fingerprint     : sha256:2c6d69af5a428b2c568a05069bacb35c963b4a3b1eebeec0bf97
+│                       │       │                   ba58012b5676 
 │                       │       ├ Title           : gnupg: verification DoS due to a malicious subkey in the
 │                       │       │                   keyring 
 │                       │       ├ Description     : In GnuPG before 2.5.5, if a user chooses to import a
@@ -6737,22 +7551,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-30258             
 │                       │       ├ PublishedDate   : 2025-03-19T20:15:20.14Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T09:08:24.79Z 
-│                       ├ [112] ╭ VulnerabilityID : CVE-2026-105712 
-│                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
+│                       ├ [136] ╭ VulnerabilityID : CVE-2026-105712 
+│                       │       ├ PkgID           : gnupg2@2.3.3-6.el9_9.x86_64 
 │                       │       ├ PkgName         : gnupg2 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-6.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : cf7a2a6bbda4c449 
-│                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
+│                       │       │                  ╰ UID : 1dd6515f74255960 
+│                       │       ├ InstalledVersion: 2.3.3-6.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-105712 
-│                       │       ├ Fingerprint     : sha256:e9d2c5205136c25418c66fef373ac0a61aff8b27e62df70c57a4
-│                       │       │                   bb4c13b4461f 
+│                       │       ├ Fingerprint     : sha256:efe3d104cfe51614dfef607bf667a0223f189f79ef2e64c8855c
+│                       │       │                   fb84cae7eea6 
 │                       │       ├ Title           : gnupg2: gnupg: Arbitrary file overwrite via symlink
 │                       │       │                   traversal in gpgtar 
 │                       │       ├ Description     : gpgtar in GnuPG before 2.5.19 can allow file overwrite via
@@ -6792,22 +7606,22 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-105712            
 │                       │       ├ PublishedDate   : 2026-10-05T19:17:19.527Z 
 │                       │       ╰ LastModifiedDate: 2026-10-06T16:00:36.547Z 
-│                       ├ [113] ╭ VulnerabilityID : CVE-2026-24883 
-│                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
+│                       ├ [137] ╭ VulnerabilityID : CVE-2026-24883 
+│                       │       ├ PkgID           : gnupg2@2.3.3-6.el9_9.x86_64 
 │                       │       ├ PkgName         : gnupg2 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-6.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : cf7a2a6bbda4c449 
-│                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
+│                       │       │                  ╰ UID : 1dd6515f74255960 
+│                       │       ├ InstalledVersion: 2.3.3-6.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-24883 
-│                       │       ├ Fingerprint     : sha256:c9e02fa5aaaca8623be31e671b3c467fbe4ebaa012dbb0834dd2
-│                       │       │                   6e659b481185 
+│                       │       ├ Fingerprint     : sha256:ceebeeb634e1ec24a1e70a09c2ce6418395e501c6999b280b885
+│                       │       │                   c93ba52166a8 
 │                       │       ├ Title           : GnuPG: GnuPG: Denial of service due to specially crafted
 │                       │       │                   signature packet 
 │                       │       ├ Description     : In GnuPG before 2.5.17, a long signature packet length
@@ -6840,22 +7654,22 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/01/27/8
 │                       │       ├ PublishedDate   : 2026-01-27T19:16:16.823Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:23:44.71Z 
-│                       ├ [114] ╭ VulnerabilityID : CVE-2026-57062 
-│                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
+│                       ├ [138] ╭ VulnerabilityID : CVE-2026-57062 
+│                       │       ├ PkgID           : gnupg2@2.3.3-6.el9_9.x86_64 
 │                       │       ├ PkgName         : gnupg2 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-6.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : cf7a2a6bbda4c449 
-│                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
+│                       │       │                  ╰ UID : 1dd6515f74255960 
+│                       │       ├ InstalledVersion: 2.3.3-6.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-57062 
-│                       │       ├ Fingerprint     : sha256:68d42a4c91ef07591d21c562ea31e8e8030758652640a5ff5349
-│                       │       │                   f782ee68c433 
+│                       │       ├ Fingerprint     : sha256:d6f177228d5ef6f256d33fbfdfe934ffec0039539d5b1aea4075
+│                       │       │                   c5c24556a723 
 │                       │       ├ Title           : GnuPG: Incorrect cryptographic message parsing 
 │                       │       ├ Description     : CMS (Cryptographic Message Syntax) parsing in gpgsm in
 │                       │       │                   GnuPG through 2.5.20 mishandles the CMS format for AES-GCM
@@ -6889,7 +7703,7 @@
 │                       │       │                  https://www.gnupg.org/download/                      
 │                       │       ├ PublishedDate   : 2026-06-23T18:18:10.973Z 
 │                       │       ╰ LastModifiedDate: 2026-06-25T20:16:05.473Z 
-│                       ├ [115] ╭ VulnerabilityID : CVE-2026-88647 
+│                       ├ [139] ╭ VulnerabilityID : CVE-2026-88647 
 │                       │       ├ PkgID           : gnutls@3.8.10-9.el9_8.x86_64 
 │                       │       ├ PkgName         : gnutls 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnutls@3.8.10-9.el9_8?arch=x86_64&dis
@@ -6897,14 +7711,14 @@
 │                       │       │                  ╰ UID : 2c93ba56154c0c37 
 │                       │       ├ InstalledVersion: 3.8.10-9.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88647 
-│                       │       ├ Fingerprint     : sha256:f06db524b467e7fba826a5e4697ac2e4b3e82dfa68e06ff45209
-│                       │       │                   e606e4a3eddc 
+│                       │       ├ Fingerprint     : sha256:73aed6f6423cfb7977126cace9e9e4c748720aa1b7f8f5bf1fe2
+│                       │       │                   f40f92ac1d9a 
 │                       │       ├ Title           : gnutls: gnutls: Information disclosure via hostname
 │                       │       │                   verification bypass 
 │                       │       ├ Description     : GnuTLS v3.8.13 can perhaps unexpectedly trust a certificate
@@ -6941,7 +7755,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-88647             
 │                       │       ├ PublishedDate   : 2026-10-08T17:17:17.783Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T05:19:04.98Z 
-│                       ├ [116] ╭ VulnerabilityID : CVE-2026-67693 
+│                       ├ [140] ╭ VulnerabilityID : CVE-2026-67693 
 │                       │       ├ PkgID           : gnutls@3.8.10-9.el9_8.x86_64 
 │                       │       ├ PkgName         : gnutls 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnutls@3.8.10-9.el9_8?arch=x86_64&dis
@@ -6949,14 +7763,14 @@
 │                       │       │                  ╰ UID : 2c93ba56154c0c37 
 │                       │       ├ InstalledVersion: 3.8.10-9.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-67693 
-│                       │       ├ Fingerprint     : sha256:6175e5193e742ec828f88e4b8cebd9fde848ca7d03f9f8793e7f
-│                       │       │                   abced423824d 
+│                       │       ├ Fingerprint     : sha256:6a58b7e25d6c12f33a21841981d76521df6371c18e1c777be946
+│                       │       │                   bf78b3d99a1a 
 │                       │       ├ Title           : gnutls: gnutls: Information disclosure via contradictory
 │                       │       │                   Key Usage and Extended Key Usage extensions 
 │                       │       ├ Description     : GnuTLS v3.8.13 does not reject end-entity X.509
@@ -6995,7 +7809,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-67693             
 │                       │       ├ PublishedDate   : 2026-10-08T19:18:41.28Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T05:19:00.233Z 
-│                       ├ [117] ╭ VulnerabilityID : CVE-2026-88648 
+│                       ├ [141] ╭ VulnerabilityID : CVE-2026-88648 
 │                       │       ├ PkgID           : gnutls@3.8.10-9.el9_8.x86_64 
 │                       │       ├ PkgName         : gnutls 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnutls@3.8.10-9.el9_8?arch=x86_64&dis
@@ -7003,14 +7817,14 @@
 │                       │       │                  ╰ UID : 2c93ba56154c0c37 
 │                       │       ├ InstalledVersion: 3.8.10-9.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88648 
-│                       │       ├ Fingerprint     : sha256:8519b9973982c2cc4d1be042b97d90b8842c7127034a94fae352
-│                       │       │                   c40ff0f73c96 
+│                       │       ├ Fingerprint     : sha256:943cb256fe12ffee2b57e3b033f143038a5558d1a333c20c2150
+│                       │       │                   cef98e21c876 
 │                       │       ├ Title           : gnutls: gnutls: Cross-domain certificate restriction bypass
 │                       │       │                    via incomplete X.509 validation 
 │                       │       ├ Description     : In GnuTLS v3.8.13, an excluded msUPN/SRV otherName is never
@@ -7047,7 +7861,7 @@
 │                       │       │                  https://www.rfc-editor.org/rfc/rfc5280#section-6.1.4        
 │                       │       ├ PublishedDate   : 2026-10-08T19:20:52.703Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T05:19:05.203Z 
-│                       ├ [118] ╭ VulnerabilityID : CVE-2026-91403 
+│                       ├ [142] ╭ VulnerabilityID : CVE-2026-91403 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7055,14 +7869,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-91403 
-│                       │       ├ Fingerprint     : sha256:aef3a6b4e96961e3d16c3d19b295284d172809689696b6ead912
-│                       │       │                   6a9dd129eb53 
+│                       │       ├ Fingerprint     : sha256:5fc8c0c12c551643071a9858cd986cf10ff58c6753b8dafb998a
+│                       │       │                   6bb2590d3a50 
 │                       │       ├ Title           : OpenJDK: Distrust eMudhra intermediate CA certificates due
 │                       │       │                   to security concerns 
 │                       │       ├ Description     : Vulnerability in the Oracle Java SE, Oracle GraalVM for
@@ -7133,7 +7947,7 @@
 │                       │       │                  html                                                        
 │                       │       ├ PublishedDate   : 2026-10-21T22:16:50.243Z 
 │                       │       ╰ LastModifiedDate: 2026-12-07T15:18:44.007Z 
-│                       ├ [119] ╭ VulnerabilityID : CVE-2025-28164 
+│                       ├ [143] ╭ VulnerabilityID : CVE-2025-28164 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7141,14 +7955,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-28164 
-│                       │       ├ Fingerprint     : sha256:4478b0e9ef9740d18b0577b60f0dd04a5772eaa7c312d19122a8
-│                       │       │                   c5d9f0dc5155 
+│                       │       ├ Fingerprint     : sha256:c81c967cf442593ff76abf6bc6a615d73603d9cc633b5aa80f8e
+│                       │       │                   a636f41742ed 
 │                       │       ├ Title           : libpng: libpng: Denial of Service via buffer overflow in
 │                       │       │                   png_create_read_struct() function 
 │                       │       ├ Description     : Buffer Overflow vulnerability in libpng 1.6.43-1.6.46
@@ -7185,7 +7999,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-28164             
 │                       │       ├ PublishedDate   : 2026-01-27T16:16:14.76Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T09:04:37.19Z 
-│                       ├ [120] ╭ VulnerabilityID : CVE-2025-64505 
+│                       ├ [144] ╭ VulnerabilityID : CVE-2025-64505 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7193,14 +8007,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-64505 
-│                       │       ├ Fingerprint     : sha256:f3df8080bf7f7d4171f05ebf32c1bce5aad17f02e736bfd96405
-│                       │       │                   5ffc4a37bb2a 
+│                       │       ├ Fingerprint     : sha256:a7a639aa691b1f1631244e8776faffe9622c9dd68c16edcabd69
+│                       │       │                   fd3b6e258322 
 │                       │       ├ Title           : libpng: LIBPNG heap buffer overflow via malformed palette
 │                       │       │                   index 
 │                       │       ├ Description     : LIBPNG is a reference library for use in applications that
@@ -7253,7 +8067,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2025/11/22/1    
 │                       │       ├ PublishedDate   : 2025-11-25T00:15:47.133Z 
 │                       │       ╰ LastModifiedDate: 2026-10-18T20:10:00.11Z 
-│                       ├ [121] ╭ VulnerabilityID : CVE-2025-64506 
+│                       ├ [145] ╭ VulnerabilityID : CVE-2025-64506 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7261,14 +8075,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-64506 
-│                       │       ├ Fingerprint     : sha256:424ddcd8e4cfe5a0ed43190aada858d9642a6cd4da1e4248bdfa
-│                       │       │                   8ced68b1b8f9 
+│                       │       ├ Fingerprint     : sha256:71afe1ad92d86726dbef60d4e1d19746b7273048e30083fb3bcd
+│                       │       │                   0d3d0e434588 
 │                       │       ├ Title           : libpng: LIBPNG heap buffer over-read 
 │                       │       ├ Description     : LIBPNG is a reference library for use in applications that
 │                       │       │                   read, create, and manipulate PNG (Portable Network
@@ -7319,7 +8133,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2025/11/22/1    
 │                       │       ├ PublishedDate   : 2025-11-25T00:15:47.3Z 
 │                       │       ╰ LastModifiedDate: 2026-10-18T20:10:00.11Z 
-│                       ├ [122] ╭ VulnerabilityID : CVE-2026-22693 
+│                       ├ [146] ╭ VulnerabilityID : CVE-2026-22693 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7327,14 +8141,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-22693 
-│                       │       ├ Fingerprint     : sha256:a66f8a9c9b53f9c0dcdf0af8110df137dab23a73ce9586eea4e9
-│                       │       │                   ba408b33790f 
+│                       │       ├ Fingerprint     : sha256:6211cbbf01c12bdd0bc439ccbb1b9866d28879e378f48aa65b43
+│                       │       │                   cdbd1c9737c6 
 │                       │       ├ Title           : harfbuzz: Null Pointer Dereference in harfbuzz 
 │                       │       ├ Description     : HarfBuzz is a text shaping engine. Prior to version 12.3.0,
 │                       │       │                    a null pointer dereference vulnerability exists in the
@@ -7381,7 +8195,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-22693             
 │                       │       ├ PublishedDate   : 2026-01-10T06:15:52.063Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:20:14.783Z 
-│                       ├ [123] ╭ VulnerabilityID : CVE-2026-34757 
+│                       ├ [147] ╭ VulnerabilityID : CVE-2026-34757 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7389,14 +8203,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-34757 
-│                       │       ├ Fingerprint     : sha256:18583e09615342f1d8064008075a73f0923e2bda45d7503a79f2
-│                       │       │                   6c1a9ffdf6d5 
+│                       │       ├ Fingerprint     : sha256:f431cca112cee693f816fd8a7ef61042f8e9b0cde89d3abb26b3
+│                       │       │                   a4dfa63542b8 
 │                       │       ├ Title           : libpng: libpng: Information disclosure and data corruption
 │                       │       │                   via use-after-free vulnerability 
 │                       │       ├ Description     : LIBPNG is a reference library for use in applications that
@@ -7456,7 +8270,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-34757             
 │                       │       ├ PublishedDate   : 2026-04-09T15:16:11.003Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [124] ╭ VulnerabilityID : CVE-2026-40930 
+│                       ├ [148] ╭ VulnerabilityID : CVE-2026-40930 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7464,14 +8278,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40930 
-│                       │       ├ Fingerprint     : sha256:633812df79b135f4356b1f121e952784e9defef62e0c603f54b3
-│                       │       │                   a536cabbcb4a 
+│                       │       ├ Fingerprint     : sha256:067f0de057bbf03432afc979e4d096a8a6b8518ed421897bf2e5
+│                       │       │                   513fccdf8bf1 
 │                       │       ├ Title           : libpng: libpng: Data integrity and availability impact due
 │                       │       │                   to improper APNG chunk handling 
 │                       │       ├ Description     : LIBPNG is a reference library for use in applications that
@@ -7509,7 +8323,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-40930             
 │                       │       ├ PublishedDate   : 2026-06-04T16:16:36.633Z 
 │                       │       ╰ LastModifiedDate: 2026-07-22T20:10:00.127Z 
-│                       ├ [125] ╭ VulnerabilityID : CVE-2026-46675 
+│                       ├ [149] ╭ VulnerabilityID : CVE-2026-46675 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7517,14 +8331,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-46675 
-│                       │       ├ Fingerprint     : sha256:c03b0cfea449e32465d01dd2fe8857505c262879d6ad5d704807
-│                       │       │                   baefda33f5c6 
+│                       │       ├ Fingerprint     : sha256:7a13c3249931e9669859222e441560598e044c617c93036641b2
+│                       │       │                   bde4455af58f 
 │                       │       ├ Title           : libpng: libpng: Use-after-free in sequential reader when
 │                       │       │                   png_read_end called without reading image rows 
 │                       │       ├ Description     : A flaw was found in libpng. A remote attacker could exploit
@@ -7557,7 +8371,7 @@
 │                       │                          https://ubuntu.com/security/notices/USN-8899-1              
 │                       │                                                                                      
 │                       │                          https://www.cve.org/CVERecord?id=CVE-2026-46675             
-│                       ├ [126] ╭ VulnerabilityID : CVE-2026-49919 
+│                       ├ [150] ╭ VulnerabilityID : CVE-2026-49919 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7565,14 +8379,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-49919 
-│                       │       ├ Fingerprint     : sha256:e60eebe182a4dec699d028acaa711fc01c50800c0ec8d3da48b0
-│                       │       │                   6f38f3a57a9e 
+│                       │       ├ Fingerprint     : sha256:a2b5c035005a7c8dc0090a95d4590e32c96c1ec87c488fbd0c1c
+│                       │       │                   c5a917e1f225 
 │                       │       ├ Title           : freetype: Integer overflow in FreeType
 │                       │       │                   tt_face_colr_blend_layer() leads to heap buffer overflow
 │                       │       │                   during COLR font rendering 
@@ -7598,7 +8412,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-49919             
 │                       │       ├ PublishedDate   : 2026-09-08T19:17:59.093Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T15:47:16.387Z 
-│                       ├ [127] ╭ VulnerabilityID : CVE-2026-91382 
+│                       ├ [151] ╭ VulnerabilityID : CVE-2026-91382 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7606,14 +8420,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-91382 
-│                       │       ├ Fingerprint     : sha256:d2ce332e2bf67f9262fdb281779bf20b109011f993e38c3558ad
-│                       │       │                   f2e6ac2fc392 
+│                       │       ├ Fingerprint     : sha256:37597c6db0384f76550da4d2017dc6ca0d294fb13e9b311c231e
+│                       │       │                   d66441ff4647 
 │                       │       ├ Title           : openjdk: Enhance Image Processing (Oracle CPU 2026-10) 
 │                       │       ├ Description     : Vulnerability in the Oracle Java SE, Oracle GraalVM for
 │                       │       │                   JDK, Oracle GraalVM Enterprise Edition product of Oracle
@@ -7755,7 +8569,7 @@
 │                       │       │                  https://www.oracle.com/security-alerts/cpuoct2026.html        
 │                       │       ├ PublishedDate   : 2026-10-20T22:20:41.36Z 
 │                       │       ╰ LastModifiedDate: 2026-10-21T18:45:11.277Z 
-│                       ├ [128] ╭ VulnerabilityID : CVE-2026-95512 
+│                       ├ [152] ╭ VulnerabilityID : CVE-2026-95512 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7763,14 +8577,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95512 
-│                       │       ├ Fingerprint     : sha256:ac018da865277bc633830c245797ce799d5f3b9fdf3009d2f221
-│                       │       │                   6953731e932b 
+│                       │       ├ Fingerprint     : sha256:9de5521f14aef18be373d9cc6440c7c1cfc98d2951217c4a58f1
+│                       │       │                   2e3cae37df5c 
 │                       │       ├ Title           : freetype: FreeType: Denial of Service via repeated
 │                       │       │                   subroutine allocations in CID font loader 
 │                       │       ├ Description     : A flaw was found in FreeType, specifically within its CID
@@ -7808,7 +8622,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-95512             
 │                       │       ├ PublishedDate   : 2026-10-02T09:16:45.3Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T23:17:33.067Z 
-│                       ├ [129] ╭ VulnerabilityID : CVE-2026-27171 
+│                       ├ [153] ╭ VulnerabilityID : CVE-2026-27171 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
@@ -7816,14 +8630,14 @@
 │                       │       │                  ╰ UID : b380d5c4ac7d61f6 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-27171 
-│                       │       ├ Fingerprint     : sha256:6926a72c7e56927a98a841811370a10681d4bb858f8e9702faef
-│                       │       │                   4a73beb10dd6 
+│                       │       ├ Fingerprint     : sha256:3493e39ddd51814fd5435c66add0dd6d065108e97a1bfd26a8da
+│                       │       │                   360c4a8dc41f 
 │                       │       ├ Title           : zlib: zlib: Denial of Service via infinite loop in CRC32
 │                       │       │                   combine functions 
 │                       │       ├ Description     : zlib before 1.3.2 allows CPU consumption via
@@ -7876,7 +8690,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-27171             
 │                       │       ├ PublishedDate   : 2026-02-18T04:16:01.263Z 
 │                       │       ╰ LastModifiedDate: 2026-12-08T13:19:30.66Z 
-│                       ├ [130] ╭ VulnerabilityID : CVE-2026-11850 
+│                       ├ [154] ╭ VulnerabilityID : CVE-2026-11850 
 │                       │       ├ PkgID           : krb5-libs@1.21.1-10.el9_9.2.x86_64 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/krb5-libs@1.21.1-10.el9_9.2?arch=x86_
@@ -7884,14 +8698,14 @@
 │                       │       │                  ╰ UID : 82819bb1760dcc46 
 │                       │       ├ InstalledVersion: 1.21.1-10.el9_9.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-11850 
-│                       │       ├ Fingerprint     : sha256:9d77eda91e0887b0d0da144c84cc256992d416e21fa55ba168aa
-│                       │       │                   41a01f9b6fac 
+│                       │       ├ Fingerprint     : sha256:946b7773b6ba180b0d0d905e9cc56754735383a0e148407dc275
+│                       │       │                   91685b1ece3c 
 │                       │       ├ Title           : krb5: krb5: integer underflow in berval2tl_data() leads to
 │                       │       │                   heap out-of-bounds read 
 │                       │       ├ Description     : An integer underflow vulnerability was found in MIT krb5 in
@@ -7930,7 +8744,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-11850      
 │                       │       ├ PublishedDate   : 2026-06-11T10:16:21.217Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:47.77Z 
-│                       ├ [131] ╭ VulnerabilityID : CVE-2023-30571 
+│                       ├ [155] ╭ VulnerabilityID : CVE-2023-30571 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -7938,14 +8752,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-30571 
-│                       │       ├ Fingerprint     : sha256:25843b6481e6ffc2a761b095e4f716211c081dd3a4f24c2326f9
-│                       │       │                   aad7ed8cd3ba 
+│                       │       ├ Fingerprint     : sha256:d185379d94f7f876b02d8e2871454a627f885a1a4fdaafa40569
+│                       │       │                   b5bb32ce7ea1 
 │                       │       ├ Title           : libarchive: Race condition in multi-threaded use of
 │                       │       │                   archive_write_disk_header() on posix based systems 
 │                       │       ├ Description     : Libarchive through 3.6.2 can cause directories to have
@@ -7983,7 +8797,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-30571      
 │                       │       ├ PublishedDate   : 2023-05-29T20:15:09.513Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T05:55:03.22Z 
-│                       ├ [132] ╭ VulnerabilityID : CVE-2025-60753 
+│                       ├ [156] ╭ VulnerabilityID : CVE-2025-60753 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -7991,14 +8805,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-60753 
-│                       │       ├ Fingerprint     : sha256:c61f210a93318b6718a8c5929dcdd400d0a92cf9c2430101043a
-│                       │       │                   9596daff308c 
+│                       │       ├ Fingerprint     : sha256:a69e64d6cd0f75c58ea0b6facbef82c0199d0e8da1630092e3ee
+│                       │       │                   e0f4d780a5ab 
 │                       │       ├ Title           : libarchive: bsdtar hangs and OOMs with zero-length pattern
 │                       │       │                   matches 
 │                       │       ├ Description     : An issue was discovered in libarchive bsdtar before version
@@ -8033,7 +8847,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-60753        
 │                       │       ├ PublishedDate   : 2025-11-05T16:15:40.43Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T14:10:00.273Z 
-│                       ├ [133] ╭ VulnerabilityID : CVE-2026-15028 
+│                       ├ [157] ╭ VulnerabilityID : CVE-2026-15028 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8041,14 +8855,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15028 
-│                       │       ├ Fingerprint     : sha256:4c74552b8edbaee58763e2ddb9c88df22d86a5ccabab7eddf10c
-│                       │       │                   1048abd387f8 
+│                       │       ├ Fingerprint     : sha256:7c11771ea78b0e8f0311ad3a9de47c101766cff8b7a66209be5d
+│                       │       │                   45742551280f 
 │                       │       ├ Title           : libarchive: heap overflow OOB read while parsing a tar
 │                       │       │                   archive contains a PAX extended header 
 │                       │       ├ Description     : A flaw was found in libarchive. This vulnerability allows a
@@ -8098,7 +8912,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15028              
 │                       │       ├ PublishedDate   : 2026-07-10T10:16:23.417Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:12.267Z 
-│                       ├ [134] ╭ VulnerabilityID : CVE-2026-4426 
+│                       ├ [158] ╭ VulnerabilityID : CVE-2026-4426 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8106,14 +8920,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4426 
-│                       │       ├ Fingerprint     : sha256:1c1f4651d972693f5665a0951743cd09d3d0aa6839553de14991
-│                       │       │                   dd380674289e 
+│                       │       ├ Fingerprint     : sha256:5a7d81ac9d8e0903840ec0705fc1e68711649177ab733d0ff4de
+│                       │       │                   fc2d97475d5f 
 │                       │       ├ Title           : libarchive: libarchive: Denial of Service via malformed ISO
 │                       │       │                    file processing 
 │                       │       ├ Description     : A flaw was found in libarchive. An Undefined Behavior
@@ -8146,7 +8960,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4426      
 │                       │       ├ PublishedDate   : 2026-03-19T15:16:28.51Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T13:17:33.753Z 
-│                       ├ [135] ╭ VulnerabilityID : CVE-2026-5745 
+│                       ├ [159] ╭ VulnerabilityID : CVE-2026-5745 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8154,14 +8968,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-5745 
-│                       │       ├ Fingerprint     : sha256:a8e759e9ce94839edb9886f643ee336484eccbda97c78f3031d6
-│                       │       │                   3a94c16ddd0f 
+│                       │       ├ Fingerprint     : sha256:099b165b5c6c12d05a94a316d78a0d95fd964eefd86765a81e24
+│                       │       │                   2ce4ebc46417 
 │                       │       ├ Title           : libarchive: A NULL pointer dereference vulnerability exists
 │                       │       │                    in the ACL parser of libarchive 
 │                       │       ├ Description     : A flaw was found in libarchive. A NULL pointer dereference
@@ -8194,7 +9008,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-5745      
 │                       │       ├ PublishedDate   : 2026-04-07T16:16:32.307Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T21:18:31.38Z 
-│                       ├ [136] ╭ VulnerabilityID : CVE-2025-1632 
+│                       ├ [160] ╭ VulnerabilityID : CVE-2025-1632 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8202,14 +9016,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-1632 
-│                       │       ├ Fingerprint     : sha256:bc6b94c6ff66e99df5b3c1db24024a8138bf29b0b9afe44ae2b7
-│                       │       │                   ff72633836a9 
+│                       │       ├ Fingerprint     : sha256:05da8e198000a7aa22d8eb7049863bf0953a3289cfb48bea9c27
+│                       │       │                   7906dd645765 
 │                       │       ├ Title           : libarchive: null pointer dereference in bsdunzip.c 
 │                       │       ├ Description     : A vulnerability was found in libarchive up to 3.7.7. It has
 │                       │       │                    been classified as problematic. This affects the function
@@ -8253,7 +9067,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-1632        
 │                       │       ├ PublishedDate   : 2025-02-24T14:15:11.59Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:39:30.083Z 
-│                       ├ [137] ╭ VulnerabilityID : CVE-2025-5915 
+│                       ├ [161] ╭ VulnerabilityID : CVE-2025-5915 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8261,14 +9075,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-5915 
-│                       │       ├ Fingerprint     : sha256:0bed0ca1b537c191addfbd74bed3e7688db7d4e31329245d7575
-│                       │       │                   cadb9af7966b 
+│                       │       ├ Fingerprint     : sha256:ef670622ed8c9a6dd608536c25765c0a565c153ed201b662511c
+│                       │       │                   18517ed4056e 
 │                       │       ├ Title           : libarchive: Heap buffer over read in
 │                       │       │                   copy_from_lzss_window() at
 │                       │       │                   archive_read_support_format_rar.c 
@@ -8312,7 +9126,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-5915              
 │                       │       ├ PublishedDate   : 2025-06-09T20:15:26.317Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T17:17:29.48Z 
-│                       ├ [138] ╭ VulnerabilityID : CVE-2025-5916 
+│                       ├ [162] ╭ VulnerabilityID : CVE-2025-5916 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8320,14 +9134,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-5916 
-│                       │       ├ Fingerprint     : sha256:f5d52524d3c1a34014eff8b04e76ec1dc6fb8ea426d0572ea078
-│                       │       │                   2615fc21f3a3 
+│                       │       ├ Fingerprint     : sha256:de78df7f44336b229840677b668d48b2a205d48789cbfae9a62c
+│                       │       │                   8c9e0cb10529 
 │                       │       ├ Title           : libarchive: Integer overflow while reading warc files at
 │                       │       │                   archive_read_support_format_warc.c 
 │                       │       ├ Description     : A vulnerability has been identified in the libarchive
@@ -8378,7 +9192,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-5916              
 │                       │       ├ PublishedDate   : 2025-06-09T20:15:27.17Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T17:17:29.797Z 
-│                       ├ [139] ╭ VulnerabilityID : CVE-2025-5917 
+│                       ├ [163] ╭ VulnerabilityID : CVE-2025-5917 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8386,14 +9200,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-5917 
-│                       │       ├ Fingerprint     : sha256:55773903d0fddd80f4994ef5027f35d18088304797869f86dc2d
-│                       │       │                   9440203cd47e 
+│                       │       ├ Fingerprint     : sha256:b47f0c19e5eb655328f9c4f0e2f550a796106e2067d4cf0d874a
+│                       │       │                   f5d37c1a9bc9 
 │                       │       ├ Title           : libarchive: Off by one error in build_ustar_entry_name() at
 │                       │       │                    archive_write_set_format_pax.c 
 │                       │       ├ Description     : A vulnerability has been identified in the libarchive
@@ -8438,7 +9252,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-5917              
 │                       │       ├ PublishedDate   : 2025-06-09T20:15:27.33Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T17:17:30.05Z 
-│                       ├ [140] ╭ VulnerabilityID : CVE-2025-5918 
+│                       ├ [164] ╭ VulnerabilityID : CVE-2025-5918 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8446,14 +9260,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-5918 
-│                       │       ├ Fingerprint     : sha256:8522d061d0e9f813712f0764013588288f7f4c02bf4d5ccbe71a
-│                       │       │                   f4ca63fe1e8f 
+│                       │       ├ Fingerprint     : sha256:9a275d838fa9c6389a2aeae42689438734b8d5d612d7208e8f83
+│                       │       │                   4e6fb96580bc 
 │                       │       ├ Title           : libarchive: Reading past EOF may be triggered for piped
 │                       │       │                   file streams 
 │                       │       ├ Description     : A vulnerability has been identified in the libarchive
@@ -8494,7 +9308,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-5918              
 │                       │       ├ PublishedDate   : 2025-06-09T20:15:27.493Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T17:17:30.28Z 
-│                       ├ [141] ╭ VulnerabilityID : CVE-2026-17591 
+│                       ├ [165] ╭ VulnerabilityID : CVE-2026-17591 
 │                       │       ├ PkgID           : libarchive@3.5.3-11.el9_8.x86_64 
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
@@ -8502,14 +9316,14 @@
 │                       │       │                  ╰ UID : 348ef54572ac904a 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-17591 
-│                       │       ├ Fingerprint     : sha256:aeada9604f95c2a3e2040e54dc4e59fe22f9ec64a65c42dde65f
-│                       │       │                   a286fedfddf6 
+│                       │       ├ Fingerprint     : sha256:6bf1e2b396f4ba7e02f8ba0cd83548f79535edbff2a3f37f9b79
+│                       │       │                   971157977591 
 │                       │       ├ Title           : libarchive: libarchive: use-after-free via aliased Mac
 │                       │       │                   metadata copy 
 │                       │       ├ Description     : A flaw was found in libarchive. An attacker can cause a
@@ -8538,10 +9352,11 @@
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2554209  
 │                       │       │                  https://github.com/libarchive/libarchive/pull/3318   
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-17591      
+│                       │       │                  https://ubuntu.com/security/notices/USN-9761-1       
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-17591      
 │                       │       ├ PublishedDate   : 2026-10-16T23:17:01.42Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:49.38Z 
-│                       ├ [142] ╭ VulnerabilityID : CVE-2026-27456 
+│                       ├ [166] ╭ VulnerabilityID : CVE-2026-27456 
 │                       │       ├ PkgID           : libblkid@2.37.4-28.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libblkid 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libblkid@2.37.4-28.el9_9.1?arch=x86_6
@@ -8549,14 +9364,14 @@
 │                       │       │                  ╰ UID : 345c45f73a9d796d 
 │                       │       ├ InstalledVersion: 2.37.4-28.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-27456 
-│                       │       ├ Fingerprint     : sha256:d262ec83038800e95c4a76fd6fb2600960d6904940f709f7468d
-│                       │       │                   b3043149830e 
+│                       │       ├ Fingerprint     : sha256:a2e18c9798fabb73a24c7fb2043773266bc2d7f188c418e14453
+│                       │       │                   07e82ef27345 
 │                       │       ├ Title           : util-linux: TOCTOU in the mount program when setting up
 │                       │       │                   loop devices 
 │                       │       ├ Description     : util-linux is a random collection of Linux utilities. Prior
@@ -8667,7 +9482,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-27456             
 │                       │       ├ PublishedDate   : 2026-04-03T22:16:25.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T22:10:00.14Z 
-│                       ├ [143] ╭ VulnerabilityID : CVE-2025-13034 
+│                       ├ [167] ╭ VulnerabilityID : CVE-2025-13034 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -8675,14 +9490,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-13034 
-│                       │       ├ Fingerprint     : sha256:d3c70cbc0658d085080ad1f31f5dd83600fa88c0214594077f3c
-│                       │       │                   552c7800f8b0 
+│                       │       ├ Fingerprint     : sha256:c3a8c7085abf554f82e971cbb1027ad8a165bcd1ed9d1e20e626
+│                       │       │                   fb7e150c6a56 
 │                       │       ├ Title           : curl: Public key pinning bypass via QUIC and GnuTLS allows
 │                       │       │                   server impersonation 
 │                       │       ├ Description     : When using `CURLOPT_PINNEDPUBLICKEY` option with libcurl or
@@ -8726,7 +9541,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-13034      
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:45.407Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:23.55Z 
-│                       ├ [144] ╭ VulnerabilityID : CVE-2025-14017 
+│                       ├ [168] ╭ VulnerabilityID : CVE-2025-14017 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -8734,14 +9549,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-14017 
-│                       │       ├ Fingerprint     : sha256:3d6b92f998c231c19dbba4116bef381e9ce7de3be0e6ac3dae5f
-│                       │       │                   37b0b6b590c4 
+│                       │       ├ Fingerprint     : sha256:7016e7718e3659f4cd8fef5301541c8e8432e1ffdf664a00a2f4
+│                       │       │                   2245bd8b2267 
 │                       │       ├ Title           : curl: curl: Security bypass due to global TLS option
 │                       │       │                   changes in multi-threaded LDAPS transfers 
 │                       │       ├ Description     : When doing multi-threaded LDAPS transfers (LDAP over TLS)
@@ -8803,7 +9618,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-14017              
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:45.667Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:23.753Z 
-│                       ├ [145] ╭ VulnerabilityID : CVE-2026-19931 
+│                       ├ [169] ╭ VulnerabilityID : CVE-2026-111480 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -8811,14 +9626,238 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111480 
+│                       │       ├ Fingerprint     : sha256:adea9399a40589e50121078cd90e78ae3905347e81500a86bd96
+│                       │       │                   9839f1e8ab35 
+│                       │       ├ Title           : curl: curl_easy_pause UAF from within callback - #653 
+│                       │       ├ Description     : A flaw was found in curl. Calling the curl_easy_pause
+│                       │       │                   function from within an application callback triggers a
+│                       │       │                   use-after-free (UAF) condition, where the system attempts
+│                       │       │                   to access memory that has already been released. An
+│                       │       │                   attacker capable of influencing application callback
+│                       │       │                   execution could exploit this issue to crash the
+│                       │       │                   application, causing a denial of service. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 6.2 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-111480
+│                       │                          https://curl.se/docs/CVE-2026-111480.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-111480      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111480      
+│                       ├ [170] ╭ VulnerabilityID : CVE-2026-111483 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111483 
+│                       │       ├ Fingerprint     : sha256:094c57867fb2c2174304882002c43f5c019b0f650c7211bcac28
+│                       │       │                   700eaf498987 
+│                       │       ├ Title           : curl: GnuTLS accepts non-successful OCSP staples 
+│                       │       ├ Description     : A flaw was found in curl when built with the GnuTLS library
+│                       │       │                    backend. When certificate status checking is enabled, a
+│                       │       │                   malicious server presenting a revoked certificate can
+│                       │       │                   staple an invalid Online Certificate Status Protocol (OCSP)
+│                       │       │                    response. Because curl fails to verify the status inside
+│                       │       │                   the response, it accepts the revoked certificate and
+│                       │       │                   completes the data transfer. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-111483
+│                       │                          https://curl.se/docs/CVE-2026-111483.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-111483      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111483      
+│                       ├ [171] ╭ VulnerabilityID : CVE-2026-111484 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111484 
+│                       │       ├ Fingerprint     : sha256:0a0ab4c92557dc27809bc7785ef0b491a92641417d43770719be
+│                       │       │                   6f23d8114caf 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ╰ VendorSeverity   ─ redhat: 2 
+│                       ├ [172] ╭ VulnerabilityID : CVE-2026-111878 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111878 
+│                       │       ├ Fingerprint     : sha256:282314cd73c5d5e692f5c04c1eb0b8cbbb549b795d513930b251
+│                       │       │                   57c87db86fee 
+│                       │       ├ Title           : OpenSSL provider UAF on TLS shutdown 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111878.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111878
+│                       ├ [173] ╭ VulnerabilityID : CVE-2026-111952 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111952 
+│                       │       ├ Fingerprint     : sha256:cc4237ce8cc59c0831295052e86a6941f1da61c35c74f9d966ff
+│                       │       │                   3575ed6a7b0a 
+│                       │       ├ Title           : OpenSSL provider use-after-free again 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111952.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111952
+│                       ├ [174] ╭ VulnerabilityID : CVE-2026-111954 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111954 
+│                       │       ├ Fingerprint     : sha256:1df9fbd4893cbe803f0c60c54be7f201d6a44c84d196a1afbc22
+│                       │       │                   b2a1b6153d85 
+│                       │       ├ Title           : upload reader failed redirect UAF 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111954.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111954
+│                       ├ [175] ╭ VulnerabilityID : CVE-2026-115528 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115528 
+│                       │       ├ Fingerprint     : sha256:4eb274bfdbd86ba54ab9203184f656b9cdc254bca503e30f30ae
+│                       │       │                   23a4cd1c9543 
+│                       │       ├ Title           : curl: wolfSSL TLS connect without cert 
+│                       │       ├ Description     : A flaw was found in curl. When built against the wolfSSL
+│                       │       │                   library, curl incorrectly completes Transport Layer
+│                       │       │                   Security (TLS) handshakes with servers that present no
+│                       │       │                   digital certificate. A remote attacker conducting a
+│                       │       │                   man-in-the-middle attack could exploit this vulnerability
+│                       │       │                   to intercept or tamper with encrypted network traffic
+│                       │       │                   without triggering security warnings. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-115528
+│                       │                          https://curl.se/docs/CVE-2026-115528.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-115528      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-115528      
+│                       ├ [176] ╭ VulnerabilityID : CVE-2026-125700 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125700 
+│                       │       ├ Fingerprint     : sha256:bad38a5bcd6e1c685519f2303d9d03734e38fbd9cb5a65dbee97
+│                       │       │                   5eba88ffc786 
+│                       │       ├ Title           : borrowed header list duphandle UAF 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-125700.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-125700
+│                       ├ [177] ╭ VulnerabilityID : CVE-2026-19931 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19931 
-│                       │       ├ Fingerprint     : sha256:458330400d546501ce5c7ed6ebb6a94cb870a48de3f5bfb3d063
-│                       │       │                   ba19dda190f2 
+│                       │       ├ Fingerprint     : sha256:56677ed6a6ea9d770d281ea11a47abb688c18f4001aef5d9456e
+│                       │       │                   dc1fb7f10ede 
 │                       │       ├ Title           : curl: libcurl: Information disclosure via incorrect
 │                       │       │                   connection reuse with Negotiate authentication 
 │                       │       ├ Description     : A flaw in libcurl makes it wrongly reuse an HTTP connection
@@ -8854,7 +9893,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-19931      
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:20.733Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:27.29Z 
-│                       ├ [146] ╭ VulnerabilityID : CVE-2026-4873 
+│                       ├ [178] ╭ VulnerabilityID : CVE-2026-4873 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -8862,14 +9901,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4873 
-│                       │       ├ Fingerprint     : sha256:2054cb68764137261b8b432e4037f8c18710d2377711fc8b7f2c
-│                       │       │                   8cd7f6ec32ee 
+│                       │       ├ Fingerprint     : sha256:000b2058dea5e10ca6bde6ae10124b45ddf2d714a0c20b7307a6
+│                       │       │                   8857395d265f 
 │                       │       ├ Title           : curl: curl: Information disclosure due to incorrect TLS
 │                       │       │                   connection reuse 
 │                       │       ├ Description     : A vulnerability exists where a connection requiring TLS
@@ -8910,7 +9949,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4873         
 │                       │       ├ PublishedDate   : 2026-05-13T13:01:55.893Z 
 │                       │       ╰ LastModifiedDate: 2026-11-11T20:10:00.273Z 
-│                       ├ [147] ╭ VulnerabilityID : CVE-2026-5773 
+│                       ├ [179] ╭ VulnerabilityID : CVE-2026-5773 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -8918,14 +9957,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-5773 
-│                       │       ├ Fingerprint     : sha256:4f32ec14a0b21bb20efa59fc02a0ea6c1963298d3d5d083f764f
-│                       │       │                   5e5db0c09a09 
+│                       │       ├ Fingerprint     : sha256:98cfcf87303280e38970bd1cb1b600b5e350fe1fa714eb123b69
+│                       │       │                   b875b6434e29 
 │                       │       ├ Title           : curl: libcurl: Wrong file transfer due to incorrect SMB
 │                       │       │                   connection reuse 
 │                       │       ├ Description     : libcurl might in some circumstances reuse the wrong
@@ -8982,7 +10021,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-5773         
 │                       │       ├ PublishedDate   : 2026-05-13T13:01:56.307Z 
 │                       │       ╰ LastModifiedDate: 2026-11-11T20:10:00.273Z 
-│                       ├ [148] ╭ VulnerabilityID : CVE-2026-92388 
+│                       ├ [180] ╭ VulnerabilityID : CVE-2026-92388 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -8990,14 +10029,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-92388 
-│                       │       ├ Fingerprint     : sha256:2cba7678f42be1b4548e15f42395a3085b168f81a5aa9bc79ef3
-│                       │       │                   e029cbcdee0d 
+│                       │       ├ Fingerprint     : sha256:036728cc09b6dcb35bca6c2e6d48d87e13dea707c0860c2dfc4c
+│                       │       │                   8df555792d70 
 │                       │       ├ Title           : curl: curl: FTP wildcard write callback mixup 
 │                       │       ├ Description     : When an FTP wildcard `LIST` operation fails, libcurl omits
 │                       │       │                   the restoration
@@ -9051,7 +10090,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-92388      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T13:20:53.227Z 
-│                       ├ [149] ╭ VulnerabilityID : CVE-2024-11053 
+│                       ├ [181] ╭ VulnerabilityID : CVE-2024-11053 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9059,14 +10098,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-11053 
-│                       │       ├ Fingerprint     : sha256:409c654950595c54ddbd874e360fa45321c12ca249f1e2d4681d
-│                       │       │                   d9094a0c42b2 
+│                       │       ├ Fingerprint     : sha256:b9235b578f796dbaccf7a6bacc7a48efde285b21cb0a02e28932
+│                       │       │                   6c50226ae7b4 
 │                       │       ├ Title           : curl: curl netrc password leak 
 │                       │       ├ Description     : When asked to both use a `.netrc` file for credentials and
 │                       │       │                   to follow HTTP
@@ -9345,7 +10384,7 @@
 │                       │       │                  dixMSQL                                                     
 │                       │       ├ PublishedDate   : 2024-12-11T08:15:05.307Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:17:18.513Z 
-│                       ├ [150] ╭ VulnerabilityID : CVE-2024-9681 
+│                       ├ [182] ╭ VulnerabilityID : CVE-2024-9681 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9353,14 +10392,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-9681 
-│                       │       ├ Fingerprint     : sha256:8055a6de2dadd12254677165c6fcebf77473c50af0880a19e115
-│                       │       │                   0a2e987e81b4 
+│                       │       ├ Fingerprint     : sha256:4ff0a4eef855f74ebd7798763c368919c2f14079d730de118b30
+│                       │       │                   b57058e94e3e 
 │                       │       ├ Title           : curl: HSTS subdomain overwrites parent cache entry 
 │                       │       ├ Description     : When curl is asked to use HSTS, the expiry time for a
 │                       │       │                   subdomain might
@@ -9442,7 +10481,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-9681          
 │                       │       ├ PublishedDate   : 2024-11-06T08:15:03.74Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:25:03.177Z 
-│                       ├ [151] ╭ VulnerabilityID : CVE-2025-14524 
+│                       ├ [183] ╭ VulnerabilityID : CVE-2025-14524 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9450,14 +10489,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-14524 
-│                       │       ├ Fingerprint     : sha256:0e4374759c6af3773d24b3033e32d3bf33467a2aecdc1922fefc
-│                       │       │                   9f687855c62c 
+│                       │       ├ Fingerprint     : sha256:a476c9c3f132198230a591e30d7c38d95e19158fdd8d7a95055a
+│                       │       │                   5d2389e330c3 
 │                       │       ├ Title           : curl: Information disclosure via cross-protocol redirect
 │                       │       │                   with OAuth2 bearer token 
 │                       │       ├ Description     : When an OAuth2 bearer token is used for an HTTP(S)
@@ -9498,7 +10537,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-14524        
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:46.607Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:24.02Z 
-│                       ├ [152] ╭ VulnerabilityID : CVE-2025-15079 
+│                       ├ [184] ╭ VulnerabilityID : CVE-2025-15079 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9506,14 +10545,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-15079 
-│                       │       ├ Fingerprint     : sha256:86a70103995d34e90b9317a64b0845065e2557f446059312f84e
-│                       │       │                   d1caa4c7530f 
+│                       │       ├ Fingerprint     : sha256:1c941d10920657e5443ba5d81ba5fa37765b4ceb449df07e3495
+│                       │       │                   08ed782d4e4e 
 │                       │       ├ Title           : curl: Host verification bypass during SSH transfers 
 │                       │       ├ Description     : When doing SSH-based transfers using either SCP or SFTP,
 │                       │       │                   and setting the
@@ -9551,7 +10590,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-15079        
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:47.1Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T16:10:00.25Z 
-│                       ├ [153] ╭ VulnerabilityID : CVE-2025-15224 
+│                       ├ [185] ╭ VulnerabilityID : CVE-2025-15224 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9559,14 +10598,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-15224 
-│                       │       ├ Fingerprint     : sha256:22e02f7fa23b7be17b0a8200d97df14b07e8cc4b2772966bd98e
-│                       │       │                   5ecb7960be4e 
+│                       │       ├ Fingerprint     : sha256:5ceee9385d017a3a16ef3d40c90b3476c5842e71df6357cc1029
+│                       │       │                   4f531a757278 
 │                       │       ├ Title           : curl: libssh key passphrase bypass without agent set 
 │                       │       ├ Description     : When doing SSH-based transfers using either SCP or SFTP,
 │                       │       │                   and asked to do
@@ -9602,7 +10641,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-15224        
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:47.207Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T19:10:00.297Z 
-│                       ├ [154] ╭ VulnerabilityID : CVE-2026-18924 
+│                       ├ [186] ╭ VulnerabilityID : CVE-2026-111481 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9610,14 +10649,270 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111481 
+│                       │       ├ Fingerprint     : sha256:da8ae8f7a82c91130336cfeef72778cad6506cbc85cf0ddd650f
+│                       │       │                   86418a209fef 
+│                       │       ├ Title           : curl: server-set cookie still aborts cookie jar load - #654 
+│                       │       ├ Description     : A flaw was found in curl. A remote HTTP (Hypertext Transfer
+│                       │       │                    Protocol) server can supply an excessively long cookie
+│                       │       │                   name and value, causing curl to save a record in its cookie
+│                       │       │                    storage file that exceeds line-length parsing limits.
+│                       │       │                   Consequently, subsequent curl operations reading from that
+│                       │       │                   cookie storage file prematurely stop parsing and ignore all
+│                       │       │                    remaining valid cookies. This can result in unexpected
+│                       │       │                   session or authentication failures for applications that
+│                       │       │                   rely on saved cookies. 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-111481
+│                       │                          https://curl.se/docs/CVE-2026-111481.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-111481      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111481      
+│                       ├ [187] ╭ VulnerabilityID : CVE-2026-111482 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111482 
+│                       │       ├ Fingerprint     : sha256:bf494ce162e9c02a39b50c060c42d44815d71b04a5e6b1142f0c
+│                       │       │                   522a45f0265f 
+│                       │       ├ Title           : curl: libssh2 known hosts prefix match 
+│                       │       ├ Description     : A flaw was found in curl when compiled with libssh2. When
+│                       │       │                   performing transfers using Secure File Transfer Protocol
+│                       │       │                   (SFTP) or Secure Copy Protocol (SCP), the host verification
+│                       │       │                    logic compares target host names against trusted entries
+│                       │       │                   using prefix matching rather than an exact match. This
+│                       │       │                   issue allows a remote attacker to impersonate a trusted
+│                       │       │                   server and trick curl into accepting unauthorized
+│                       │       │                   connections. 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.9 
+│                       │       ╰ References                                                             
+│                       │                          ──────────────────────────────────────────────────────
+│                       │                          https://access.redhat.com/security/cve/CVE-2026-111482
+│                       │                          https://curl.se/docs/CVE-2026-111482.html             
+│                       │                          https://nvd.nist.gov/vuln/detail/CVE-2026-111482      
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111482      
+│                       ├ [188] ╭ VulnerabilityID : CVE-2026-111950 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111950 
+│                       │       ├ Fingerprint     : sha256:d4ff7bf588d4b99d10d56b5336a4ab62fbec4908c523856031e0
+│                       │       │                   1ceba4b1c482 
+│                       │       ├ Title           : TLS session cache diff scheme reuse 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111950.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111950
+│                       ├ [189] ╭ VulnerabilityID : CVE-2026-111951 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111951 
+│                       │       ├ Fingerprint     : sha256:c2805c08845ae1bdccbe009ea989d8f0845917c9d7c7d1ff63d0
+│                       │       │                   aadf8f8efbbb 
+│                       │       ├ Title           : curl -OJ truncate without filename 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-111951.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-111951
+│                       ├ [190] ╭ VulnerabilityID : CVE-2026-111953 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111953 
+│                       │       ├ Fingerprint     : sha256:727dbc330191e08edc85224b6d2ce682722de5895e15fea74943
+│                       │       │                   c597941b0995 
+│                       │       ├ Severity        : LOW 
+│                       │       ╰ VendorSeverity   ─ redhat: 1 
+│                       ├ [191] ╭ VulnerabilityID : CVE-2026-115529 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115529 
+│                       │       ├ Fingerprint     : sha256:e269e76a7c04e2c70440a8bd389e8861d1d1162f0f372b148bd5
+│                       │       │                   9ba8df7f064f 
+│                       │       ├ Severity        : LOW 
+│                       │       ╰ VendorSeverity   ─ redhat: 1 
+│                       ├ [192] ╭ VulnerabilityID : CVE-2026-124333 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124333 
+│                       │       ├ Fingerprint     : sha256:f42a32f1b6e807da4275a4b12ff51eab7ccc89c67cf696d4dfa1
+│                       │       │                   7148e65005b1 
+│                       │       ├ Title           : pinning bypass with TLS early data 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-124333.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-124333
+│                       ├ [193] ╭ VulnerabilityID : CVE-2026-124334 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124334 
+│                       │       ├ Fingerprint     : sha256:6310f6903e4f4c929396c388fe617be3b735fd902ff14fb3d77e
+│                       │       │                   67018ca2d8e7 
+│                       │       ├ Title           : SCP upload failure ignored 
+│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ╰ References                                                       
+│                       │                          ────────────────────────────────────────────────
+│                       │                          https://curl.se/docs/CVE-2026-124334.html       
+│                       │                          https://www.cve.org/CVERecord?id=CVE-2026-124334
+│                       ├ [194] ╭ VulnerabilityID : CVE-2026-124335 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124335 
+│                       │       ├ Fingerprint     : sha256:b48e8a242ea9244c143e9c607165b4d1752e69f6867e48a61f1e
+│                       │       │                   26e13e378031 
+│                       │       ├ Title           : schannel refcount UAF 
+│                       │       ├ Description     : In Schannel builds of libcurl, multi-threaded applications
+│                       │       │                   that share the TLS session cache between threads can hit a
+│                       │       │                   heap use-after-free, and later a double free. 
+│                       │       ├ Severity        : LOW 
+│                       │       ╰ VendorSeverity   ─ redhat: 1 
+│                       ├ [195] ╭ VulnerabilityID : CVE-2026-125701 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125701 
+│                       │       ├ Fingerprint     : sha256:b5c57acaf1cf49fb578dd3dd4a512becbb3761fb1d524e77ed75
+│                       │       │                   dd394cf3a6a0 
+│                       │       ├ Title           : HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin 
+│                       │       ├ Description     : A malicious HTTPS origin can unexpectedly receive the
+│                       │       │                   username and password a curl user has configured for their
+│                       │       │                   HTTPS proxy. This only happens when curl reaches that
+│                       │       │                   origin over HTTP/3 through an HTTP/2 proxy. 
+│                       │       ├ Severity        : LOW 
+│                       │       ╰ VendorSeverity   ─ redhat: 1 
+│                       ├ [196] ╭ VulnerabilityID : CVE-2026-18924 
+│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
+│                       │       ├ PkgName         : libcurl-minimal 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
+│                       │       │                  │       h=x86_64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 2d42c72c705a599e 
+│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18924 
-│                       │       ├ Fingerprint     : sha256:0543c2704e0438db268a2832be647451e07c4b3dbada2a90cff8
-│                       │       │                   f7085dd606a1 
+│                       │       ├ Fingerprint     : sha256:5457d3a8ee6d914c602eee09672588fd6ef30802a1532836b561
+│                       │       │                   67e038b6511c 
 │                       │       ├ Title           : curl: libcurl: Use-after-free in HTTP/2 Server Push with
 │                       │       │                   shared connections 
 │                       │       ├ Description     : A flaw in libcurl's handling of HTTP/2 Server Push streams,
@@ -9684,7 +10979,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18924             
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:20.553Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:27.063Z 
-│                       ├ [155] ╭ VulnerabilityID : CVE-2026-6276 
+│                       ├ [197] ╭ VulnerabilityID : CVE-2026-6276 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9692,14 +10987,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-6276 
-│                       │       ├ Fingerprint     : sha256:fbed4ee1fed1b6b91b5f68c51c510dae37a7bca2ac245274c9c0
-│                       │       │                   baa0d64b0ad1 
+│                       │       ├ Fingerprint     : sha256:d6a76890378c3c579288517f6647d6718019c6e77b1a789764ed
+│                       │       │                   c6a62ff9df7a 
 │                       │       ├ Title           : curl: libcurl: Information disclosure due to cookie leak
 │                       │       │                   when reusing connections with custom Host headers 
 │                       │       ├ Description     : Using libcurl, when a custom `Host:` header is first set
@@ -9744,7 +11039,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-6276          
 │                       │       ├ PublishedDate   : 2026-05-13T13:01:56.8Z 
 │                       │       ╰ LastModifiedDate: 2026-11-11T20:10:00.273Z 
-│                       ├ [156] ╭ VulnerabilityID : CVE-2026-80230 
+│                       ├ [198] ╭ VulnerabilityID : CVE-2026-80230 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9752,14 +11047,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-80230 
-│                       │       ├ Fingerprint     : sha256:375aa4f118c04588994226269ed91b29937c7119bdf78302ef11
-│                       │       │                   c70c3ae333f6 
+│                       │       ├ Fingerprint     : sha256:191955a53024123808aa0ce3f2fecfb5ece905b38336e5c822ee
+│                       │       │                   cc47a9945610 
 │                       │       ├ Title           : curl: curl: Public key pinning bypass allows
 │                       │       │                   unauthenticated connections 
 │                       │       ├ Description     : When `CURLOPT_PINNEDPUBLICKEY` is configured alongside
@@ -9821,7 +11116,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-80230              
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:22.327Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:30.337Z 
-│                       ├ [157] ╭ VulnerabilityID : CVE-2026-82209 
+│                       ├ [199] ╭ VulnerabilityID : CVE-2026-82209 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9829,14 +11124,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-82209 
-│                       │       ├ Fingerprint     : sha256:b4533ecf978a9fe61754790cd7c914a9a77603fe57cece938b41
-│                       │       │                   d5c138772b04 
+│                       │       ├ Fingerprint     : sha256:b23f53563c627ba6a5f4c20a8d995246b056ac1b2f405b746949
+│                       │       │                   f6b2988f32d4 
 │                       │       ├ Title           : curl: libcurl: Information disclosure via improper Public
 │                       │       │                   Suffix List boundary check 
 │                       │       ├ Description     : When libpsl support is enabled, libcurl fails to enforce
@@ -9883,7 +11178,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-82209             
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:22.847Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:31.233Z 
-│                       ├ [158] ╭ VulnerabilityID : CVE-2026-86409 
+│                       ├ [200] ╭ VulnerabilityID : CVE-2026-86409 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9891,14 +11186,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-86409 
-│                       │       ├ Fingerprint     : sha256:dfeb253c61f7632d314d645fa7daeb1af6057ff6716b76b82826
-│                       │       │                   27cea0b2f097 
+│                       │       ├ Fingerprint     : sha256:42d14ecffc9a0ed45dcbec270c9f73a1d76bff90a11cc7d2d736
+│                       │       │                   cd9fee30988f 
 │                       │       ├ Title           : curl: curl: stale SigV4 headers sent unintended 
 │                       │       ├ Description     : Setting `CURLOPT_AWS_SIGV4` to NULL but does not disable
 │                       │       │                   SigV4 authentication,
@@ -9935,7 +11230,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-86409      
 │                       │       ├ PublishedDate   : 2026-10-20T20:17:25.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-29T19:17:27.08Z 
-│                       ├ [159] ╭ VulnerabilityID : CVE-2026-86414 
+│                       ├ [201] ╭ VulnerabilityID : CVE-2026-86414 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9943,14 +11238,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-86414 
-│                       │       ├ Fingerprint     : sha256:0eb4e5c0184c4d1551526766932420ff71221da1bcc5c7f027ad
-│                       │       │                   2555b005594a 
+│                       │       ├ Fingerprint     : sha256:27b1470cf3a6d64491ce0070551eaabd77fe0a7b93037e15e79a
+│                       │       │                   d02d6cfbe430 
 │                       │       ├ Title           : curl: curl: leaking host credentials to HTTP proxy 
 │                       │       ├ Description     : An HTTP proxy can trick libcurl into sending the origin's
 │                       │       │                   credentials (Basic
@@ -9988,7 +11283,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-86414      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:19.947Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T12:16:45.243Z 
-│                       ├ [160] ╭ VulnerabilityID : CVE-2026-87864 
+│                       ├ [202] ╭ VulnerabilityID : CVE-2026-87864 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -9996,14 +11291,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87864 
-│                       │       ├ Fingerprint     : sha256:4406e6dd4892e2f9ebe7794e4e646868c28eb4fd4fc05e2df205
-│                       │       │                   5bfd9f1efe11 
+│                       │       ├ Fingerprint     : sha256:8f52a655e427a2fc45b2a518bf90efefb18d418cbf22a2f85e7a
+│                       │       │                   f9da9b1ceb8a 
 │                       │       ├ Title           : curl: IMAP APPEND plus CRLF conversion command injection 
 │                       │       ├ Description     : Enabling `CURLOPT_CRLF` causes curl to advertise the raw
 │                       │       │                   input byte count in
@@ -10042,7 +11337,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-87864      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:20.497Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T12:16:46.137Z 
-│                       ├ [161] ╭ VulnerabilityID : CVE-2026-92389 
+│                       ├ [203] ╭ VulnerabilityID : CVE-2026-92389 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -10050,14 +11345,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-92389 
-│                       │       ├ Fingerprint     : sha256:d7db342c33bf8b832e87db810d172a294f696e653a6769ff6fe7
-│                       │       │                   2a0f4cb55fe0 
+│                       │       ├ Fingerprint     : sha256:ca28823c0d01586bae4dd270d8f67c3efb30d1b5f4ccc3d4f140
+│                       │       │                   c27bc7cea6ca 
 │                       │       ├ Title           : curl: curl: TFTP direction confusion 
 │                       │       ├ Description     : libcurl's TFTP state machine fails to validate state
 │                       │       │                   transitions against the
@@ -10102,7 +11397,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-92389      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.457Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T13:20:53.97Z 
-│                       ├ [162] ╭ VulnerabilityID : CVE-2026-92390 
+│                       ├ [204] ╭ VulnerabilityID : CVE-2026-92390 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -10110,14 +11405,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-92390 
-│                       │       ├ Fingerprint     : sha256:86100a32c6e64a92b8443b57da83708d60e8b6ba90b77e0d6eac
-│                       │       │                   a1296eac14a3 
+│                       │       ├ Fingerprint     : sha256:d06c7e77f4b4568360b268efd690e6fcdbac964b053c9a4e6ab9
+│                       │       │                   05d0bbe9420e 
 │                       │       ├ Title           : curl: curl: -J no-clobber guarantee bypassed with 103 early
 │                       │       │                    hints 
 │                       │       ├ Description     : When invoked with `--remote-header-name` (`-J`), curl fails
@@ -10161,7 +11456,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-92390      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.703Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.07Z 
-│                       ├ [163] ╭ VulnerabilityID : CVE-2026-92391 
+│                       ├ [205] ╭ VulnerabilityID : CVE-2026-92391 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -10169,14 +11464,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-92391 
-│                       │       ├ Fingerprint     : sha256:c3d5fe4a4b968690921f5339b7ea2ab1d797fe4be5466e32b3ca
-│                       │       │                   1ada17edf4c7 
+│                       │       ├ Fingerprint     : sha256:17f64555fa39626d9bf733c4736b779966c0dcef3d6332635539
+│                       │       │                   8e66a47a0615 
 │                       │       ├ Title           : curl: curl: curl_mime_free stack overflow by recursion 
 │                       │       ├ Description     : A deeply nested multipart MIME structure constructed via
 │                       │       │                   the public API causes
@@ -10215,7 +11510,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-92391      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.92Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.32Z 
-│                       ├ [164] ╭ VulnerabilityID : CVE-2026-94266 
+│                       ├ [206] ╭ VulnerabilityID : CVE-2026-94266 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
@@ -10223,14 +11518,14 @@
 │                       │       │                  ╰ UID : 2d42c72c705a599e 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-94266 
-│                       │       ├ Fingerprint     : sha256:d39ffd7db86f89f84ea3f2892accca4ad7cca6f0bacdc82290c3
-│                       │       │                   ea9d4b98b5ca 
+│                       │       ├ Fingerprint     : sha256:73a9f865d1cc582a0d1dd48a9433411253872a1289054fb4bb74
+│                       │       │                   f1e031087cdc 
 │                       │       ├ Title           : curl: curl: password leak in CURLINFO_EFFECTIVE_URL 
 │                       │       ├ Description     : libcurl could accidentally return a URL for
 │                       │       │                   `curl_easy_getinfo()`'s
@@ -10266,7 +11561,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-94266      
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:22.29Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.937Z 
-│                       ├ [165] ╭ VulnerabilityID : CVE-2026-125709 
+│                       ├ [207] ╭ VulnerabilityID : CVE-2026-125709 
 │                       │       ├ PkgID           : libgcc@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libgcc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libgcc@11.5.0-17.el9_9?arch=x86_64&di
@@ -10274,14 +11569,14 @@
 │                       │       │                  ╰ UID : bd46ff202a475f45 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
-│                       │       ├ Fingerprint     : sha256:e9ce3389eb59e1e7efe66dced45151bf06dab038650e610670d9
-│                       │       │                   92ac4653e333 
+│                       │       ├ Fingerprint     : sha256:d0a3b39819e6ffa014e139ff5de4d1a03365c0d3c8faa66740da
+│                       │       │                   80c998ee9f5b 
 │                       │       ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
 │                       │       │                   on I/O error. 
 │                       │       ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
@@ -10312,7 +11607,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-125709            
 │                       │       ├ PublishedDate   : 2026-11-10T12:17:18.407Z 
 │                       │       ╰ LastModifiedDate: 2026-12-08T13:19:00.403Z 
-│                       ├ [166] ╭ VulnerabilityID : CVE-2021-46195 
+│                       ├ [208] ╭ VulnerabilityID : CVE-2021-46195 
 │                       │       ├ PkgID           : libgcc@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libgcc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libgcc@11.5.0-17.el9_9?arch=x86_64&di
@@ -10320,14 +11615,14 @@
 │                       │       │                  ╰ UID : bd46ff202a475f45 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2021-46195 
-│                       │       ├ Fingerprint     : sha256:b4d1d19da5de9134c69ab92c141790887152edc66aa75d0488f2
-│                       │       │                   c21aeee0eeff 
+│                       │       ├ Fingerprint     : sha256:2e46a9eb1855e1e3c830bbc6e3d6a1363a15c251f4478510f084
+│                       │       │                   b36ae8f04d48 
 │                       │       ├ Title           : gcc: uncontrolled recursion in libiberty/rust-demangle.c 
 │                       │       ├ Description     : GCC v12.0 was discovered to contain an uncontrolled
 │                       │       │                   recursion via the component libiberty/rust-demangle.c. This
@@ -10374,7 +11669,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2021-46195             
 │                       │       ├ PublishedDate   : 2022-01-14T20:15:15.6Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T13:17:12.637Z 
-│                       ├ [167] ╭ VulnerabilityID : CVE-2022-27943 
+│                       ├ [209] ╭ VulnerabilityID : CVE-2022-27943 
 │                       │       ├ PkgID           : libgcc@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libgcc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libgcc@11.5.0-17.el9_9?arch=x86_64&di
@@ -10382,14 +11677,14 @@
 │                       │       │                  ╰ UID : bd46ff202a475f45 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2022-27943 
-│                       │       ├ Fingerprint     : sha256:da28272495cc64f505caf94b294ce514f603c0fcd39263d2ee10
-│                       │       │                   46e75898926c 
+│                       │       ├ Fingerprint     : sha256:7b4fd2083d5ae5e34708476fb1cb3977f1f02a26c76709ab9901
+│                       │       │                   6839947a9006 
 │                       │       ├ Title           : binutils: libiberty/rust-demangle.c in GNU GCC 11.2 allows
 │                       │       │                   stack exhaustion in demangle_const 
 │                       │       ├ Description     : libiberty/rust-demangle.c in GNU GCC 11.2 allows stack
@@ -10438,7 +11733,7 @@
 │                       │       │                  ...
 │                       │       ├ PublishedDate   : 2022-03-26T13:15:07.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T17:17:37.83Z 
-│                       ├ [168] ╭ VulnerabilityID : CVE-2026-41990 
+│                       ├ [210] ╭ VulnerabilityID : CVE-2026-41990 
 │                       │       ├ PkgID           : libgcrypt@1.10.0-13.el9_8.x86_64 
 │                       │       ├ PkgName         : libgcrypt 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libgcrypt@1.10.0-13.el9_8?arch=x86_64
@@ -10446,14 +11741,14 @@
 │                       │       │                  ╰ UID : 5f7c2e8cc9c59f7e 
 │                       │       ├ InstalledVersion: 1.10.0-13.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-41990 
-│                       │       ├ Fingerprint     : sha256:c1f431f80ea41ed108c3b4772f0ba2f2d00cb5ef5dd1bd72597d
-│                       │       │                   ae2a30d2e28b 
+│                       │       ├ Fingerprint     : sha256:9093189444bc890844c6da75834543b08c444f3e2f9255b6e4a9
+│                       │       │                   3aec56c7b1fd 
 │                       │       ├ Title           : Libgcrypt: Libgcrypt: Denial of Service or data integrity
 │                       │       │                   issues from missing bounds check during Dilithium
 │                       │       │                   signing. 
@@ -10489,7 +11784,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/21/1    
 │                       │       ├ PublishedDate   : 2026-04-23T05:16:05.897Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [169] ╭ VulnerabilityID : CVE-2026-141180 
+│                       ├ [211] ╭ VulnerabilityID : CVE-2026-141180 
 │                       │       ├ PkgID           : libmodulemd@2.13.0-3.el9_9.x86_64 
 │                       │       ├ PkgName         : libmodulemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libmodulemd@2.13.0-3.el9_9?arch=x86_6
@@ -10497,14 +11792,14 @@
 │                       │       │                  ╰ UID : f5df3bcfa3126d9e 
 │                       │       ├ InstalledVersion: 2.13.0-3.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-141180 
-│                       │       ├ Fingerprint     : sha256:bdcdee2f8cdbfee74473988138f8a7010e5f4e535669604148c9
-│                       │       │                   ec15ecc65cbb 
+│                       │       ├ Fingerprint     : sha256:7bd7ddd781f679479d09a5789a517769467db18d9c54a55d8fdd
+│                       │       │                   657472eb9de8 
 │                       │       ├ Title           : libmodulemd: libmodulemd: double free when parsing crafted
 │                       │       │                   module metadata 
 │                       │       ├ Description     : A flaw was found in libmodulemd. When parsing a module
@@ -10530,7 +11825,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-141180      
 │                       │       ├ PublishedDate   : 2026-12-01T12:17:33.483Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T18:17:22.377Z 
-│                       ├ [170] ╭ VulnerabilityID : CVE-2026-27456 
+│                       ├ [212] ╭ VulnerabilityID : CVE-2026-27456 
 │                       │       ├ PkgID           : libmount@2.37.4-28.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libmount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libmount@2.37.4-28.el9_9.1?arch=x86_6
@@ -10538,14 +11833,14 @@
 │                       │       │                  ╰ UID : adef929315e311db 
 │                       │       ├ InstalledVersion: 2.37.4-28.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-27456 
-│                       │       ├ Fingerprint     : sha256:c678cd9083657af11f79a6b6a16b37834187ef6c86814dea9cae
-│                       │       │                   fa95cd2030f2 
+│                       │       ├ Fingerprint     : sha256:792244e909a3e61fd9d5431180458df479d5bd84b97edc6f9e35
+│                       │       │                   42e2fb14d558 
 │                       │       ├ Title           : util-linux: TOCTOU in the mount program when setting up
 │                       │       │                   loop devices 
 │                       │       ├ Description     : util-linux is a random collection of Linux utilities. Prior
@@ -10656,7 +11951,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-27456             
 │                       │       ├ PublishedDate   : 2026-04-03T22:16:25.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T22:10:00.14Z 
-│                       ├ [171] ╭ VulnerabilityID : CVE-2023-24056 
+│                       ├ [213] ╭ VulnerabilityID : CVE-2023-24056 
 │                       │       ├ PkgID           : libpkgconf@1.7.3-10.el9.x86_64 
 │                       │       ├ PkgName         : libpkgconf 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libpkgconf@1.7.3-10.el9?arch=x86_64&d
@@ -10664,14 +11959,14 @@
 │                       │       │                  ╰ UID : b74b2a0fd1c1d005 
 │                       │       ├ InstalledVersion: 1.7.3-10.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-24056 
-│                       │       ├ Fingerprint     : sha256:4eca02c370e5bf549ee0a46865e2b000c3d884c15a680e56d726
-│                       │       │                   aa5adfbcd34e 
+│                       │       ├ Fingerprint     : sha256:045a132fb671ad7a21875d65ac39c666849fa0b8005d4a3eb309
+│                       │       │                   4c24a7930002 
 │                       │       ├ Title           : pkgconf: unbounded string expansion due to incorrect checks
 │                       │       │                    may result in buffer overflow 
 │                       │       ├ Description     : In pkgconf through 1.9.3, variable duplication can cause
@@ -10708,7 +12003,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-24056             
 │                       │       ├ PublishedDate   : 2023-01-22T04:15:11.617Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T05:38:34.31Z 
-│                       ├ [172] ╭ VulnerabilityID : CVE-2026-149375 
+│                       ├ [214] ╭ VulnerabilityID : CVE-2026-149375 
 │                       │       ├ PkgID           : librepo@1.19.0-1.el9.x86_64 
 │                       │       ├ PkgName         : librepo 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/librepo@1.19.0-1.el9?arch=x86_64&dist
@@ -10716,14 +12011,14 @@
 │                       │       │                  ╰ UID : b5e291c7f1c0c492 
 │                       │       ├ InstalledVersion: 1.19.0-1.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-149375 
-│                       │       ├ Fingerprint     : sha256:c9de633b0205549fd843e76873ecc9396385f6640e4b5884bac0
-│                       │       │                   6c52aad11500 
+│                       │       ├ Fingerprint     : sha256:a4172a0b7570e213f4c0c85a3b8c303e01cffad106d1482cc8a5
+│                       │       │                   13b5ac615da1 
 │                       │       ├ Title           : librepo: librepo: NULL pointer dereference when parsing
 │                       │       │                   crafted repository metadata (DoS) 
 │                       │       ├ Description     : A flaw was found in librepo, the library Red Hat Enterprise
@@ -10751,8 +12046,8 @@
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-149375      
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-149375      
 │                       │       ├ PublishedDate   : 2026-12-10T16:17:41.913Z 
-│                       │       ╰ LastModifiedDate: 2026-12-10T19:21:37.097Z 
-│                       ├ [173] ╭ VulnerabilityID : CVE-2026-27456 
+│                       │       ╰ LastModifiedDate: 2026-12-14T15:18:04.353Z 
+│                       ├ [215] ╭ VulnerabilityID : CVE-2026-27456 
 │                       │       ├ PkgID           : libsmartcols@2.37.4-28.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libsmartcols 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libsmartcols@2.37.4-28.el9_9.1?arch=x
@@ -10760,14 +12055,14 @@
 │                       │       │                  ╰ UID : a3aedd4fd5217126 
 │                       │       ├ InstalledVersion: 2.37.4-28.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-27456 
-│                       │       ├ Fingerprint     : sha256:4ba4c75456681bcf98d111cd829c8c7da2e8bd67958ad105d9cb
-│                       │       │                   6fa052ef0210 
+│                       │       ├ Fingerprint     : sha256:4ff8fa018de9f556314a89fc47cfcf1f3377348e4d7bf963eaa1
+│                       │       │                   a9d744e9a55b 
 │                       │       ├ Title           : util-linux: TOCTOU in the mount program when setting up
 │                       │       │                   loop devices 
 │                       │       ├ Description     : util-linux is a random collection of Linux utilities. Prior
@@ -10878,7 +12173,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-27456             
 │                       │       ├ PublishedDate   : 2026-04-03T22:16:25.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T22:10:00.14Z 
-│                       ├ [174] ╭ VulnerabilityID : CVE-2026-82327 
+│                       ├ [216] ╭ VulnerabilityID : CVE-2026-82327 
 │                       │       ├ PkgID           : libsolv@0.7.24-6.el9_8.x86_64 
 │                       │       ├ PkgName         : libsolv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libsolv@0.7.24-6.el9_8?arch=x86_64&di
@@ -10886,14 +12181,14 @@
 │                       │       │                  ╰ UID : 37ff5b72257a8bc 
 │                       │       ├ InstalledVersion: 0.7.24-6.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-82327 
-│                       │       ├ Fingerprint     : sha256:565d7fb40418f753e0f3681fcc91cb8708ba0f1bfb35308c5715
-│                       │       │                   6edd2df8f21a 
+│                       │       ├ Fingerprint     : sha256:5ef859d96bc419d423c17321afcd979aaed57a73d8992f91fb72
+│                       │       │                   aa67fb45c614 
 │                       │       ├ Title           : libsolv: libsolv: out-of-bounds write in repo_write() via
 │                       │       │                   unvalidated directory id from vertical/paged .solv filelist
 │                       │       │                    data 
@@ -10928,7 +12223,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-82327      
 │                       │       ├ PublishedDate   : 2026-08-28T16:18:34.067Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T22:18:54.787Z 
-│                       ├ [175] ╭ VulnerabilityID : CVE-2026-9149 
+│                       ├ [217] ╭ VulnerabilityID : CVE-2026-9149 
 │                       │       ├ PkgID           : libsolv@0.7.24-6.el9_8.x86_64 
 │                       │       ├ PkgName         : libsolv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libsolv@0.7.24-6.el9_8?arch=x86_64&di
@@ -10936,14 +12231,14 @@
 │                       │       │                  ╰ UID : 37ff5b72257a8bc 
 │                       │       ├ InstalledVersion: 0.7.24-6.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-9149 
-│                       │       ├ Fingerprint     : sha256:049268afcf746ac60beb93918344a5bf705e33eb14179b35ed84
-│                       │       │                   afb00ce34cda 
+│                       │       ├ Fingerprint     : sha256:0b0d9382642cfc39785ef374c22cfb27a04250cc2ed36b534366
+│                       │       │                   b673d8c2d5e4 
 │                       │       ├ Title           : libsolv: Heap buffer overflow in libsolv repo_add_solv via
 │                       │       │                   negative maxsize from crafted .solv file 
 │                       │       ├ Description     : A flaw was found in libsolv. This heap buffer overflow
@@ -10996,7 +12291,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-9149               
 │                       │       ├ PublishedDate   : 2026-05-21T00:16:35.63Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T22:19:05.597Z 
-│                       ├ [176] ╭ VulnerabilityID : CVE-2026-9150 
+│                       ├ [218] ╭ VulnerabilityID : CVE-2026-9150 
 │                       │       ├ PkgID           : libsolv@0.7.24-6.el9_8.x86_64 
 │                       │       ├ PkgName         : libsolv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libsolv@0.7.24-6.el9_8?arch=x86_64&di
@@ -11004,14 +12299,14 @@
 │                       │       │                  ╰ UID : 37ff5b72257a8bc 
 │                       │       ├ InstalledVersion: 0.7.24-6.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-9150 
-│                       │       ├ Fingerprint     : sha256:aaca81c9b76e3d3a7cb7cd1c647ad97d1660a7f44b65a880b0e3
-│                       │       │                   95bdd2252822 
+│                       │       ├ Fingerprint     : sha256:3689b641fcfb03703436b4075ab3a4462c2a2a9fc27173b21b2a
+│                       │       │                   38181ff97a91 
 │                       │       ├ Title           : libsolv: Stack-based buffer overflow in libsolv's Debian
 │                       │       │                   metadata parser when handling SHA384/SHA512 checksums 
 │                       │       ├ Description     : A flaw was found in libsolv. This stack-based buffer
@@ -11061,7 +12356,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-9150               
 │                       │       ├ PublishedDate   : 2026-05-20T23:16:36.01Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T22:19:05.87Z 
-│                       ├ [177] ╭ VulnerabilityID : CVE-2026-125709 
+│                       ├ [219] ╭ VulnerabilityID : CVE-2026-125709 
 │                       │       ├ PkgID           : libstdc++@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libstdc++ 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libstdc%2B%2B@11.5.0-17.el9_9?arch=x8
@@ -11069,14 +12364,14 @@
 │                       │       │                  ╰ UID : 569764380c730559 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
-│                       │       ├ Fingerprint     : sha256:b5bfc86303980ccca65405e1a9107a2f46079ae6aa9e98c6439f
-│                       │       │                   9689d119d145 
+│                       │       ├ Fingerprint     : sha256:234611652157dce798a4675a0c63c62c3c516fab8a705eefb952
+│                       │       │                   87c3f375b7bd 
 │                       │       ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
 │                       │       │                   on I/O error. 
 │                       │       ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
@@ -11107,7 +12402,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-125709            
 │                       │       ├ PublishedDate   : 2026-11-10T12:17:18.407Z 
 │                       │       ╰ LastModifiedDate: 2026-12-08T13:19:00.403Z 
-│                       ├ [178] ╭ VulnerabilityID : CVE-2021-46195 
+│                       ├ [220] ╭ VulnerabilityID : CVE-2021-46195 
 │                       │       ├ PkgID           : libstdc++@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libstdc++ 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libstdc%2B%2B@11.5.0-17.el9_9?arch=x8
@@ -11115,14 +12410,14 @@
 │                       │       │                  ╰ UID : 569764380c730559 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2021-46195 
-│                       │       ├ Fingerprint     : sha256:00e3bfc90bef4499e1d8f6fdc6f4937f27f4dc5b20bdccbf6dc0
-│                       │       │                   b596c0423891 
+│                       │       ├ Fingerprint     : sha256:cde11c909599b1bd50e01f548ff62174dd6e581f37e085dc10d9
+│                       │       │                   ef4bce69b249 
 │                       │       ├ Title           : gcc: uncontrolled recursion in libiberty/rust-demangle.c 
 │                       │       ├ Description     : GCC v12.0 was discovered to contain an uncontrolled
 │                       │       │                   recursion via the component libiberty/rust-demangle.c. This
@@ -11169,7 +12464,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2021-46195             
 │                       │       ├ PublishedDate   : 2022-01-14T20:15:15.6Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T13:17:12.637Z 
-│                       ├ [179] ╭ VulnerabilityID : CVE-2022-27943 
+│                       ├ [221] ╭ VulnerabilityID : CVE-2022-27943 
 │                       │       ├ PkgID           : libstdc++@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libstdc++ 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libstdc%2B%2B@11.5.0-17.el9_9?arch=x8
@@ -11177,14 +12472,14 @@
 │                       │       │                  ╰ UID : 569764380c730559 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2022-27943 
-│                       │       ├ Fingerprint     : sha256:9fd4a14e8f8170e90f1f8e17b3c8cebb87c3e24141eb2535ecff
-│                       │       │                   b7b58ba23ba3 
+│                       │       ├ Fingerprint     : sha256:b5c85dd28bed18ffe0c6b843f21abd90756f24e1336d9af9c99a
+│                       │       │                   5a18d697abd8 
 │                       │       ├ Title           : binutils: libiberty/rust-demangle.c in GNU GCC 11.2 allows
 │                       │       │                   stack exhaustion in demangle_const 
 │                       │       ├ Description     : libiberty/rust-demangle.c in GNU GCC 11.2 allows stack
@@ -11233,7 +12528,7 @@
 │                       │       │                  ...
 │                       │       ├ PublishedDate   : 2022-03-26T13:15:07.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T17:17:37.83Z 
-│                       ├ [180] ╭ VulnerabilityID : CVE-2026-27456 
+│                       ├ [222] ╭ VulnerabilityID : CVE-2026-27456 
 │                       │       ├ PkgID           : libuuid@2.37.4-28.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libuuid 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libuuid@2.37.4-28.el9_9.1?arch=x86_64
@@ -11241,14 +12536,14 @@
 │                       │       │                  ╰ UID : c7e58225e8eb9358 
 │                       │       ├ InstalledVersion: 2.37.4-28.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-27456 
-│                       │       ├ Fingerprint     : sha256:2e04ae48dab6f2f4d67a93946f72dd3e3243e1c590ea2654a081
-│                       │       │                   e64d70bc7c31 
+│                       │       ├ Fingerprint     : sha256:00b73d846becf935c1edc09f1f724caba034f783a2be391fa4f4
+│                       │       │                   fd63f007ece2 
 │                       │       ├ Title           : util-linux: TOCTOU in the mount program when setting up
 │                       │       │                   loop devices 
 │                       │       ├ Description     : util-linux is a random collection of Linux utilities. Prior
@@ -11359,7 +12654,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-27456             
 │                       │       ├ PublishedDate   : 2026-04-03T22:16:25.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T22:10:00.14Z 
-│                       ├ [181] ╭ VulnerabilityID : CVE-2026-0990 
+│                       ├ [223] ╭ VulnerabilityID : CVE-2026-0990 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
@@ -11367,14 +12662,14 @@
 │                       │       │                  ╰ UID : c50aeb74a3d619d0 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0990 
-│                       │       ├ Fingerprint     : sha256:7f7207046a3604666c92878ec2ab294880096120ce73176ef463
-│                       │       │                   eb32ded3232f 
+│                       │       ├ Fingerprint     : sha256:d769fe1f6d22925053e762a09e0e4456f1d42f3b588485952b0d
+│                       │       │                   694a34681043 
 │                       │       ├ Title           : libxml2: libxml2: Denial of Service via uncontrolled
 │                       │       │                   recursion in XML catalog processing 
 │                       │       ├ Description     : A flaw was found in libxml2, an XML parsing library. This
@@ -11415,7 +12710,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0990      
 │                       │       ├ PublishedDate   : 2026-01-15T15:15:52.503Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:36.157Z 
-│                       ├ [182] ╭ VulnerabilityID : CVE-2026-1757 
+│                       ├ [224] ╭ VulnerabilityID : CVE-2026-1757 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
@@ -11423,14 +12718,14 @@
 │                       │       │                  ╰ UID : c50aeb74a3d619d0 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-1757 
-│                       │       ├ Fingerprint     : sha256:9254e9d23fbd6630394b5d7355c5cce85bc6f7d0484a88ec7492
-│                       │       │                   526bcdafd0a8 
+│                       │       ├ Fingerprint     : sha256:4e0861de42727daf09fcbffeb4f3f9e6f0def64a77f4fc9fcc1f
+│                       │       │                   76c2a15a41b7 
 │                       │       ├ Title           : libxml2: Memory Leak Leading to Local Denial of Service in
 │                       │       │                   xmllint Interactive Shell 
 │                       │       ├ Description     : A flaw was identified in the interactive shell of the
@@ -11465,7 +12760,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-1757      
 │                       │       ├ PublishedDate   : 2026-02-02T13:15:58.58Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:19.123Z 
-│                       ├ [183] ╭ VulnerabilityID : CVE-2023-45322 
+│                       ├ [225] ╭ VulnerabilityID : CVE-2023-45322 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
@@ -11473,14 +12768,14 @@
 │                       │       │                  ╰ UID : c50aeb74a3d619d0 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-45322 
-│                       │       ├ Fingerprint     : sha256:4e5f98d6ab3fe91f0370da783c5420f89a9193a74c9729ebc39c
-│                       │       │                   d43551d4894a 
+│                       │       ├ Fingerprint     : sha256:445cc5856be66601031fcf99cf5327adda357e5f7b6cdb18ff2c
+│                       │       │                   41cebb14de07 
 │                       │       ├ Title           : libxml2: use-after-free in xmlUnlinkNode() in tree.c 
 │                       │       ├ Description     : libxml2 through 2.11.5 has a use-after-free that can only
 │                       │       │                   occur after a certain memory allocation fails. This occurs
@@ -11521,7 +12816,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-45322             
 │                       │       ├ PublishedDate   : 2023-10-06T22:15:11.66Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T00:16:38.26Z 
-│                       ├ [184] ╭ VulnerabilityID : CVE-2025-27113 
+│                       ├ [226] ╭ VulnerabilityID : CVE-2025-27113 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
@@ -11529,14 +12824,14 @@
 │                       │       │                  ╰ UID : c50aeb74a3d619d0 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-27113 
-│                       │       ├ Fingerprint     : sha256:4ebc4a8a3cbd1174b1f5a75b4558ee1481fb4c78d9c07483a013
-│                       │       │                   22cb9929c551 
+│                       │       ├ Fingerprint     : sha256:eda241289973f84ee25a10a26541ea8fd0658697dcb091686651
+│                       │       │                   0074343892ca 
 │                       │       ├ Title           : libxml2: NULL Pointer Dereference in libxml2 xmlPatMatch 
 │                       │       ├ Description     : libxml2 before 2.12.10 and 2.13.x before 2.13.6 has a NULL
 │                       │       │                   pointer dereference in xmlPatMatch in pattern.c. 
@@ -11590,7 +12885,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2025/02/18/2    
 │                       │       ├ PublishedDate   : 2025-02-18T23:15:10.96Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T09:03:03.627Z 
-│                       ├ [185] ╭ VulnerabilityID : CVE-2026-0989 
+│                       ├ [227] ╭ VulnerabilityID : CVE-2026-0989 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
@@ -11598,14 +12893,14 @@
 │                       │       │                  ╰ UID : c50aeb74a3d619d0 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0989 
-│                       │       ├ Fingerprint     : sha256:fa72691ae4e6bd4553b6e028d1d7d32c0a902095b8923e298282
-│                       │       │                   db5f73124ec3 
+│                       │       ├ Fingerprint     : sha256:1d57e71f4750f8547dc21a6c1c692699f4ae28659f06d323dd81
+│                       │       │                   17e740720ea6 
 │                       │       ├ Title           : libxml2: Unbounded RelaxNG Include Recursion Leading to
 │                       │       │                   Stack Overflow 
 │                       │       ├ Description     : A flaw was identified in the RelaxNG parser of libxml2
@@ -11643,7 +12938,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0989             
 │                       │       ├ PublishedDate   : 2026-01-15T15:15:52.35Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:32.657Z 
-│                       ├ [186] ╭ VulnerabilityID : CVE-2026-0992 
+│                       ├ [228] ╭ VulnerabilityID : CVE-2026-0992 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
@@ -11651,14 +12946,14 @@
 │                       │       │                  ╰ UID : c50aeb74a3d619d0 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0992 
-│                       │       ├ Fingerprint     : sha256:c91e55c0bf9e3025b648c6a2ec3c24d349d5e44eb6310c12cb6f
-│                       │       │                   d9b0bc776ec3 
+│                       │       ├ Fingerprint     : sha256:24ffb53531b8d8b2dd47241172c3bde8389b3bac5f9a518bb48d
+│                       │       │                   2b56211f553e 
 │                       │       ├ Title           : libxml2: libxml2: Denial of Service via crafted XML catalogs 
 │                       │       ├ Description     : A flaw was found in the libxml2 library. This uncontrolled
 │                       │       │                   resource consumption vulnerability occurs when processing
@@ -11697,7 +12992,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0992      
 │                       │       ├ PublishedDate   : 2026-01-15T15:15:52.657Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:32.9Z 
-│                       ├ [187] ╭ VulnerabilityID : CVE-2023-50495 
+│                       ├ [229] ╭ VulnerabilityID : CVE-2023-50495 
 │                       │       ├ PkgID           : ncurses-base@6.2-12.20210508.el9.noarch 
 │                       │       ├ PkgName         : ncurses-base 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/ncurses-base@6.2-12.20210508.el9?arch
@@ -11705,14 +13000,14 @@
 │                       │       │                  ╰ UID : d95a0c20daef2f60 
 │                       │       ├ InstalledVersion: 6.2-12.20210508.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-50495 
-│                       │       ├ Fingerprint     : sha256:f533357c1ee0e79ed13050b34efddca981e0fcf6968952a5015e
-│                       │       │                   747dec828737 
+│                       │       ├ Fingerprint     : sha256:1662b67b203e4edc2174d7b77bc04b21cf7ae2907f11eab05f26
+│                       │       │                   c5bc6e8c1bee 
 │                       │       ├ Title           : ncurses: segmentation fault via _nc_wrap_entry() 
 │                       │       ├ Description     : NCurse v6.4-20230418 was discovered to contain a
 │                       │       │                   segmentation fault via the component _nc_wrap_entry(). 
@@ -11751,7 +13046,7 @@
 │                       │       │                  ...
 │                       │       ├ PublishedDate   : 2023-12-12T15:15:07.867Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:17:11.997Z 
-│                       ├ [188] ╭ VulnerabilityID : CVE-2023-50495 
+│                       ├ [230] ╭ VulnerabilityID : CVE-2023-50495 
 │                       │       ├ PkgID           : ncurses-libs@6.2-12.20210508.el9.x86_64 
 │                       │       ├ PkgName         : ncurses-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/ncurses-libs@6.2-12.20210508.el9?arch
@@ -11759,14 +13054,14 @@
 │                       │       │                  ╰ UID : d8baaeea8203f643 
 │                       │       ├ InstalledVersion: 6.2-12.20210508.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-50495 
-│                       │       ├ Fingerprint     : sha256:c40e1940306e7e8100d0f200c0609d5c5b4c05d9d5a66fb5352d
-│                       │       │                   604cd3c69350 
+│                       │       ├ Fingerprint     : sha256:1e64d86fee76e68a11f28f8623a21bf2e50d3536224c3aa0a317
+│                       │       │                   45ce64570a91 
 │                       │       ├ Title           : ncurses: segmentation fault via _nc_wrap_entry() 
 │                       │       ├ Description     : NCurse v6.4-20230418 was discovered to contain a
 │                       │       │                   segmentation fault via the component _nc_wrap_entry(). 
@@ -11805,7 +13100,7 @@
 │                       │       │                  ...
 │                       │       ├ PublishedDate   : 2023-12-12T15:15:07.867Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:17:11.997Z 
-│                       ├ [189] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [231] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nspr@4.39.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nspr 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nspr@4.39.0-5.el9_6?arch=x86_64&distr
@@ -11813,14 +13108,14 @@
 │                       │       │                  ╰ UID : cae31141f459dd42 
 │                       │       ├ InstalledVersion: 4.39.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2020-12413 
-│                       │       ├ Fingerprint     : sha256:fb48481039766bba12fd13d8ea83b882cf50c10ed7886a7ae35a
-│                       │       │                   65711580280c 
+│                       │       ├ Fingerprint     : sha256:f5c0e8cb0af6e6c5037d47e8d6149f23316715e2db35f9bf585b
+│                       │       │                   609309e5d1c8 
 │                       │       ├ Title           : nss: Information exposure when DH secret are reused across
 │                       │       │                   multiple TLS connections 
 │                       │       ├ Description     : The Raccoon attack is a timing attack on DHE ciphersuites
@@ -11849,7 +13144,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2020-12413            
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [190] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [232] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nspr@4.39.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nspr 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nspr@4.39.0-5.el9_6?arch=x86_64&distr
@@ -11857,14 +13152,14 @@
 │                       │       │                  ╰ UID : cae31141f459dd42 
 │                       │       ├ InstalledVersion: 4.39.0-5.el9_6 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-7531 
-│                       │       ├ Fingerprint     : sha256:d03b0ad4e403888e3efe9e64d9b80731100c8edd765e77b213c7
-│                       │       │                   8b6d21a41ac2 
+│                       │       ├ Fingerprint     : sha256:6c1c2bffea2303d16bb5e1ab3aee329b95e515fa5aad3dffc2dd
+│                       │       │                   e2d316e1dffb 
 │                       │       ├ Title           : mozilla: nss: PK11_Encrypt using CKM_CHACHA20 can reveal
 │                       │       │                   plaintext on Intel Sandy Bridge machines 
 │                       │       ├ Description     : Calling `PK11_Encrypt()` in NSS using CKM_CHACHA20 and the
@@ -11909,7 +13204,7 @@
 │                       │       │                  https://www.mozilla.org/security/advisories/mfsa2024-35/    
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [191] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [233] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss@3.124.0-5.el9_6?arch=x86_64&distr
@@ -11917,14 +13212,14 @@
 │                       │       │                  ╰ UID : 61be8120bf8f4b35 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2020-12413 
-│                       │       ├ Fingerprint     : sha256:cd96df485085c3b3554877d231d98d824af4ec68c1860fa8b115
-│                       │       │                   0531c1e3ec6f 
+│                       │       ├ Fingerprint     : sha256:8a4390dbee824e0998aff356f1c1bc1f8537935539ecc6fefff8
+│                       │       │                   6f8610899a85 
 │                       │       ├ Title           : nss: Information exposure when DH secret are reused across
 │                       │       │                   multiple TLS connections 
 │                       │       ├ Description     : The Raccoon attack is a timing attack on DHE ciphersuites
@@ -11953,7 +13248,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2020-12413            
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [192] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [234] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss@3.124.0-5.el9_6?arch=x86_64&distr
@@ -11961,14 +13256,14 @@
 │                       │       │                  ╰ UID : 61be8120bf8f4b35 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-7531 
-│                       │       ├ Fingerprint     : sha256:ceb856945761f9d75fe319d6a1a3ce180928cc9a2c4cdca8b49d
-│                       │       │                   d6fc945e2752 
+│                       │       ├ Fingerprint     : sha256:94b383b7ebd3b512cc52933608feb28994f9ff8a03426d65063b
+│                       │       │                   b579e636e6a5 
 │                       │       ├ Title           : mozilla: nss: PK11_Encrypt using CKM_CHACHA20 can reveal
 │                       │       │                   plaintext on Intel Sandy Bridge machines 
 │                       │       ├ Description     : Calling `PK11_Encrypt()` in NSS using CKM_CHACHA20 and the
@@ -12013,7 +13308,7 @@
 │                       │       │                  https://www.mozilla.org/security/advisories/mfsa2024-35/    
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [193] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [235] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss-softokn@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-softokn 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-softokn@3.124.0-5.el9_6?arch=x86_
@@ -12021,14 +13316,14 @@
 │                       │       │                  ╰ UID : 3e54ca9d9c7fffc 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2020-12413 
-│                       │       ├ Fingerprint     : sha256:482be8ce2972d27bfc77bae18cb4ddef44af5e321dca9def837f
-│                       │       │                   6bd87bf02779 
+│                       │       ├ Fingerprint     : sha256:c1255109251ee188fd65f7d4b039ab2723de75494f2b8b38ba6f
+│                       │       │                   7740f5d141d6 
 │                       │       ├ Title           : nss: Information exposure when DH secret are reused across
 │                       │       │                   multiple TLS connections 
 │                       │       ├ Description     : The Raccoon attack is a timing attack on DHE ciphersuites
@@ -12057,7 +13352,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2020-12413            
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [194] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [236] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss-softokn@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-softokn 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-softokn@3.124.0-5.el9_6?arch=x86_
@@ -12065,14 +13360,14 @@
 │                       │       │                  ╰ UID : 3e54ca9d9c7fffc 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-7531 
-│                       │       ├ Fingerprint     : sha256:c9d32beb45d92bf09a36722c4f2c16a549028c274734fbff9b8e
-│                       │       │                   a4bffb2d4699 
+│                       │       ├ Fingerprint     : sha256:826473e55cdee55b992ea6730aeb7d30bb8b8ae0c2ff6d298224
+│                       │       │                   12df49e56162 
 │                       │       ├ Title           : mozilla: nss: PK11_Encrypt using CKM_CHACHA20 can reveal
 │                       │       │                   plaintext on Intel Sandy Bridge machines 
 │                       │       ├ Description     : Calling `PK11_Encrypt()` in NSS using CKM_CHACHA20 and the
@@ -12117,7 +13412,7 @@
 │                       │       │                  https://www.mozilla.org/security/advisories/mfsa2024-35/    
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [195] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [237] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss-softokn-freebl@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-softokn-freebl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-softokn-freebl@3.124.0-5.el9_6?ar
@@ -12125,14 +13420,14 @@
 │                       │       │                  ╰ UID : fc851897f2d105f8 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2020-12413 
-│                       │       ├ Fingerprint     : sha256:1fe38fb44a230e77c9656daa88a9d1767f9c2c90da8f3c9e831a
-│                       │       │                   8694cfe6b089 
+│                       │       ├ Fingerprint     : sha256:018e8267e080afeb6119d6c4f78a09a300ba5f01b2034defe2d1
+│                       │       │                   279b97b5a24e 
 │                       │       ├ Title           : nss: Information exposure when DH secret are reused across
 │                       │       │                   multiple TLS connections 
 │                       │       ├ Description     : The Raccoon attack is a timing attack on DHE ciphersuites
@@ -12161,7 +13456,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2020-12413            
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [196] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [238] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss-softokn-freebl@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-softokn-freebl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-softokn-freebl@3.124.0-5.el9_6?ar
@@ -12169,14 +13464,14 @@
 │                       │       │                  ╰ UID : fc851897f2d105f8 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-7531 
-│                       │       ├ Fingerprint     : sha256:30b3d7aeddcad4200fdeb65894a96f3685efde7aa72fca9e9511
-│                       │       │                   6de8e1a98957 
+│                       │       ├ Fingerprint     : sha256:9be6c7782675dce1aa8f5a33ca28fff0dbc86b95d5bc2f5b1c9b
+│                       │       │                   3e53c8fbc8d3 
 │                       │       ├ Title           : mozilla: nss: PK11_Encrypt using CKM_CHACHA20 can reveal
 │                       │       │                   plaintext on Intel Sandy Bridge machines 
 │                       │       ├ Description     : Calling `PK11_Encrypt()` in NSS using CKM_CHACHA20 and the
@@ -12221,7 +13516,7 @@
 │                       │       │                  https://www.mozilla.org/security/advisories/mfsa2024-35/    
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [197] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [239] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss-sysinit@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-sysinit 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-sysinit@3.124.0-5.el9_6?arch=x86_
@@ -12229,14 +13524,14 @@
 │                       │       │                  ╰ UID : a6752d5a449b0c07 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2020-12413 
-│                       │       ├ Fingerprint     : sha256:bc491b202749d39330516fc701ceed2675ae8e0c15a28a6e1689
-│                       │       │                   28fb76a5ffc7 
+│                       │       ├ Fingerprint     : sha256:846a43d1cfff6a3ebb86bde246680c1ffc76eb8fee68a46b91f3
+│                       │       │                   7074476e3221 
 │                       │       ├ Title           : nss: Information exposure when DH secret are reused across
 │                       │       │                   multiple TLS connections 
 │                       │       ├ Description     : The Raccoon attack is a timing attack on DHE ciphersuites
@@ -12265,7 +13560,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2020-12413            
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [198] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [240] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss-sysinit@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-sysinit 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-sysinit@3.124.0-5.el9_6?arch=x86_
@@ -12273,14 +13568,14 @@
 │                       │       │                  ╰ UID : a6752d5a449b0c07 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-7531 
-│                       │       ├ Fingerprint     : sha256:260d520e0f9b73b2e53d2d2bead69c36563c99a95379d95393ca
-│                       │       │                   9e418ad924fe 
+│                       │       ├ Fingerprint     : sha256:b04bc184ffbfad40ba772d40325fd787079d0c40a18dc91317a6
+│                       │       │                   bffce2341696 
 │                       │       ├ Title           : mozilla: nss: PK11_Encrypt using CKM_CHACHA20 can reveal
 │                       │       │                   plaintext on Intel Sandy Bridge machines 
 │                       │       ├ Description     : Calling `PK11_Encrypt()` in NSS using CKM_CHACHA20 and the
@@ -12325,7 +13620,7 @@
 │                       │       │                  https://www.mozilla.org/security/advisories/mfsa2024-35/    
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [199] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [241] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss-util@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-util 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-util@3.124.0-5.el9_6?arch=x86_64&
@@ -12333,14 +13628,14 @@
 │                       │       │                  ╰ UID : 93ff8db1c82835f 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2020-12413 
-│                       │       ├ Fingerprint     : sha256:17d67fba3fc5715571f2eeb0952cd33d0dd5e137f8ec9455fa62
-│                       │       │                   0bbc700dc58c 
+│                       │       ├ Fingerprint     : sha256:8d540fa24ec48444a5f5a7704a2e09e808b5e25c5d70273f7031
+│                       │       │                   f514f410f9e6 
 │                       │       ├ Title           : nss: Information exposure when DH secret are reused across
 │                       │       │                   multiple TLS connections 
 │                       │       ├ Description     : The Raccoon attack is a timing attack on DHE ciphersuites
@@ -12369,7 +13664,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2020-12413            
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [200] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [242] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss-util@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-util 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-util@3.124.0-5.el9_6?arch=x86_64&
@@ -12377,14 +13672,14 @@
 │                       │       │                  ╰ UID : 93ff8db1c82835f 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-7531 
-│                       │       ├ Fingerprint     : sha256:74eea35a07e8402d102abab98d40e5f9ef6ad787c6884605403e
-│                       │       │                   eb16350032eb 
+│                       │       ├ Fingerprint     : sha256:895d56365a97170ed2cc1f332132dc7e7b98063698120e49da33
+│                       │       │                   80c37d3106e1 
 │                       │       ├ Title           : mozilla: nss: PK11_Encrypt using CKM_CHACHA20 can reveal
 │                       │       │                   plaintext on Intel Sandy Bridge machines 
 │                       │       ├ Description     : Calling `PK11_Encrypt()` in NSS using CKM_CHACHA20 and the
@@ -12429,7 +13724,7 @@
 │                       │       │                  https://www.mozilla.org/security/advisories/mfsa2024-35/    
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [201] ╭ VulnerabilityID : CVE-2026-22185 
+│                       ├ [243] ╭ VulnerabilityID : CVE-2026-22185 
 │                       │       ├ PkgID           : openldap@2.6.13-1.el9.x86_64 
 │                       │       ├ PkgName         : openldap 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openldap@2.6.13-1.el9?arch=x86_64&dis
@@ -12437,14 +13732,14 @@
 │                       │       │                  ╰ UID : 8ed25eddf8105821 
 │                       │       ├ InstalledVersion: 2.6.13-1.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-22185 
-│                       │       ├ Fingerprint     : sha256:b39655295ffaba4e25fec1cdab8b6154a8bd07d0d27619cf80ac
-│                       │       │                   c195f5629564 
+│                       │       ├ Fingerprint     : sha256:5043276fe649390634ad4c13e7841cb8c41c2c7fd59feb5e87d2
+│                       │       │                   8222270b9ecc 
 │                       │       ├ Title           : OpenLDAP: OpenLDAP LMDB: Denial of Service and Information
 │                       │       │                   Disclosure via Heap Buffer Underflow 
 │                       │       ├ Description     : OpenLDAP Lightning Memory-Mapped Database (LMDB) versions
@@ -12479,7 +13774,7 @@
 │                       │       │                  heap-buffer-underflow-in-readline                           
 │                       │       ├ PublishedDate   : 2026-01-07T21:16:01.733Z 
 │                       │       ╰ LastModifiedDate: 2026-10-29T21:17:22.293Z 
-│                       ├ [202] ╭ VulnerabilityID : CVE-2024-41996 
+│                       ├ [244] ╭ VulnerabilityID : CVE-2024-41996 
 │                       │       ├ PkgID           : openssl@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.10-1.el9_9?arch=x86_64&di
@@ -12487,14 +13782,14 @@
 │                       │       │                  ╰ UID : ef56c83d725ee43e 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-41996 
-│                       │       ├ Fingerprint     : sha256:594a38c04fdbbde0107b62d7e9a73979693514e1b1a946f3265a
-│                       │       │                   a77d4e684210 
+│                       │       ├ Fingerprint     : sha256:2a9655d2d8f634245930551a66d7db1b71b85ac3048a2c14cc5d
+│                       │       │                   27e5edf38d93 
 │                       │       ├ Title           : openssl: remote attackers (from the client side) to trigger
 │                       │       │                    unnecessarily expensive server-side DHE
 │                       │       │                   modular-exponentiation calculations 
@@ -12540,7 +13835,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-41996             
 │                       │       ├ PublishedDate   : 2024-08-26T06:15:04.603Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:18:41.927Z 
-│                       ├ [203] ╭ VulnerabilityID : CVE-2025-9232 
+│                       ├ [245] ╭ VulnerabilityID : CVE-2025-9232 
 │                       │       ├ PkgID           : openssl@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.10-1.el9_9?arch=x86_64&di
@@ -12548,14 +13843,14 @@
 │                       │       │                  ╰ UID : ef56c83d725ee43e 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-9232 
-│                       │       ├ Fingerprint     : sha256:51625b570cdb225a2dd78956bca47de08866acd5e98c86ab5fac
-│                       │       │                   b55b45478589 
+│                       │       ├ Fingerprint     : sha256:ab2965c0af159976e8afa7016e09b82aaa1c6356cb61d722a281
+│                       │       │                   8cc8405d3ccd 
 │                       │       ├ Title           : openssl: Out-of-bounds read in HTTP client no_proxy handling 
 │                       │       ├ Description     : Issue summary: An application using the OpenSSL HTTP client
 │                       │       │                    API functions may
@@ -12646,7 +13941,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-9232              
 │                       │       ├ PublishedDate   : 2025-09-30T14:15:41.313Z 
 │                       │       ╰ LastModifiedDate: 2026-11-09T21:02:53.39Z 
-│                       ├ [204] ╭ VulnerabilityID : CVE-2026-120666 
+│                       ├ [246] ╭ VulnerabilityID : CVE-2026-120666 
 │                       │       ├ PkgID           : openssl@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.10-1.el9_9?arch=x86_64&di
@@ -12654,14 +13949,14 @@
 │                       │       │                  ╰ UID : ef56c83d725ee43e 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
-│                       │       ├ Fingerprint     : sha256:c0156f629a043bdda9f65bda046a61f776405de121e66754b218
-│                       │       │                   602cfe103fbc 
+│                       │       ├ Fingerprint     : sha256:724ba1a5941e062ef1520305b02c6cec289e54115e5de03511db
+│                       │       │                   fdb76ea76162 
 │                       │       ├ Title           : openssl: openssl: Message forgery via improper processing
 │                       │       │                   of additional authenticated data in AES-SIV 
 │                       │       ├ Description     : Issue summary: An application that passes additional
@@ -12736,7 +14031,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-120666            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
 │                       │       ╰ LastModifiedDate: 2026-12-07T19:17:30Z 
-│                       ├ [205] ╭ VulnerabilityID : CVE-2026-28387 
+│                       ├ [247] ╭ VulnerabilityID : CVE-2026-28387 
 │                       │       ├ PkgID           : openssl@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.10-1.el9_9?arch=x86_64&di
@@ -12744,14 +14039,14 @@
 │                       │       │                  ╰ UID : ef56c83d725ee43e 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-28387 
-│                       │       ├ Fingerprint     : sha256:90867fdf1e779d72fea01326a70e9cd5f748be519673208a396c
-│                       │       │                   6c25a9720986 
+│                       │       ├ Fingerprint     : sha256:a2566b2fff83d3a4aa440be3dc57d93f8396a859e4b6c197ca4e
+│                       │       │                   bd7ca45407ec 
 │                       │       ├ Title           : openssl: OpenSSL: Arbitrary code execution due to
 │                       │       │                   use-after-free in DANE TLSA authentication 
 │                       │       ├ Description     : Issue summary: An uncommon configuration of clients
@@ -12835,7 +14130,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/07/11   
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:20.7Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [206] ╭ VulnerabilityID : CVE-2026-28388 
+│                       ├ [248] ╭ VulnerabilityID : CVE-2026-28388 
 │                       │       ├ PkgID           : openssl@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.10-1.el9_9?arch=x86_64&di
@@ -12843,14 +14138,14 @@
 │                       │       │                  ╰ UID : ef56c83d725ee43e 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-28388 
-│                       │       ├ Fingerprint     : sha256:5d016aba6b927757f72f6618f1ce582b216c410ea936165c473c
-│                       │       │                   3e899274d112 
+│                       │       ├ Fingerprint     : sha256:7947142c715e29d7560bffe9b48df8ac237dc1aa5ed960a88d70
+│                       │       │                   b1701b81c4fb 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service due to NULL pointer
 │                       │       │                   dereference in delta CRL processing 
 │                       │       ├ Description     : Issue summary: When a delta CRL that contains a Delta CRL
@@ -12938,7 +14233,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/07/11   
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:20.863Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [207] ╭ VulnerabilityID : CVE-2026-28389 
+│                       ├ [249] ╭ VulnerabilityID : CVE-2026-28389 
 │                       │       ├ PkgID           : openssl@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.10-1.el9_9?arch=x86_64&di
@@ -12946,14 +14241,14 @@
 │                       │       │                  ╰ UID : ef56c83d725ee43e 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-28389 
-│                       │       ├ Fingerprint     : sha256:2ffdb316a7facc382384592fe4d06e800c6e3aa3942deb81723d
-│                       │       │                   222aeb8a2996 
+│                       │       ├ Fingerprint     : sha256:c6f4dc1a77fb99693f5eaf61c283cd86342ee7a3ec2681743a8f
+│                       │       │                   02e5ef176e61 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service vulnerability in CMS
 │                       │       │                   processing 
 │                       │       ├ Description     : Issue summary: During processing of a crafted CMS
@@ -13033,7 +14328,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/07/11   
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:21.03Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [208] ╭ VulnerabilityID : CVE-2026-31789 
+│                       ├ [250] ╭ VulnerabilityID : CVE-2026-31789 
 │                       │       ├ PkgID           : openssl@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.10-1.el9_9?arch=x86_64&di
@@ -13041,14 +14336,14 @@
 │                       │       │                  ╰ UID : ef56c83d725ee43e 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-31789 
-│                       │       ├ Fingerprint     : sha256:9a0bb2ac18ec53cdd37d6be53e30c7c93f0bd51c33bbac2a5e04
-│                       │       │                   ad89993e510a 
+│                       │       ├ Fingerprint     : sha256:b6c14dc3d1d2bfcaff925bce767148503a65f96da225b9502b85
+│                       │       │                   e9afe0b2326a 
 │                       │       ├ Title           : openssl: OpenSSL: Heap buffer overflow on 32-bit systems
 │                       │       │                   from large X.509 certificate processing 
 │                       │       ├ Description     : Issue summary: Converting an excessively large OCTET STRING
@@ -13132,7 +14427,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/07/11   
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:21.617Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [209] ╭ VulnerabilityID : CVE-2026-42765 
+│                       ├ [251] ╭ VulnerabilityID : CVE-2026-42765 
 │                       │       ├ PkgID           : openssl@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.10-1.el9_9?arch=x86_64&di
@@ -13140,14 +14435,14 @@
 │                       │       │                  ╰ UID : ef56c83d725ee43e 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-42765 
-│                       │       ├ Fingerprint     : sha256:5b57f8d92dad78de7a17eed4bc468501af1de55476159b08877e
-│                       │       │                   d7bdb9ce25ed 
+│                       │       ├ Fingerprint     : sha256:386695bcb83ddd41a350d58da11a21c6aaf142ff723c2625a8c0
+│                       │       │                   a3f8923a6b01 
 │                       │       ├ Title           : openssl: NULL Dereference in Certificate Verification with
 │                       │       │                   OCSP Checking 
 │                       │       ├ Description     : Issue summary: When a partial-chain certificate
@@ -13207,7 +14502,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-42765             
 │                       │       ├ PublishedDate   : 2026-06-09T17:17:07.843Z 
 │                       │       ╰ LastModifiedDate: 2026-07-23T08:10:00.137Z 
-│                       ├ [210] ╭ VulnerabilityID : CVE-2024-41996 
+│                       ├ [252] ╭ VulnerabilityID : CVE-2024-41996 
 │                       │       ├ PkgID           : openssl-libs@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.10-1.el9_9?arch=x86_
@@ -13215,14 +14510,14 @@
 │                       │       │                  ╰ UID : 29e3eb5a21fd5666 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-41996 
-│                       │       ├ Fingerprint     : sha256:45f63b382c9e9ca3dd4095524361a72cb8f1dab795cfb21d6ac1
-│                       │       │                   f277b8cf219d 
+│                       │       ├ Fingerprint     : sha256:5b96a6e9fba77dde3adc790c270e866e83e5abb95dfad3c1c6e8
+│                       │       │                   4524b5c3eda7 
 │                       │       ├ Title           : openssl: remote attackers (from the client side) to trigger
 │                       │       │                    unnecessarily expensive server-side DHE
 │                       │       │                   modular-exponentiation calculations 
@@ -13268,7 +14563,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-41996             
 │                       │       ├ PublishedDate   : 2024-08-26T06:15:04.603Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:18:41.927Z 
-│                       ├ [211] ╭ VulnerabilityID : CVE-2025-9232 
+│                       ├ [253] ╭ VulnerabilityID : CVE-2025-9232 
 │                       │       ├ PkgID           : openssl-libs@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.10-1.el9_9?arch=x86_
@@ -13276,14 +14571,14 @@
 │                       │       │                  ╰ UID : 29e3eb5a21fd5666 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-9232 
-│                       │       ├ Fingerprint     : sha256:98087304330fb41ab794855ad1218b906c6b3ff194b613e8bee4
-│                       │       │                   4d58e976df7c 
+│                       │       ├ Fingerprint     : sha256:2c430589cc8bfef504cdb0cca2597d57b242096e5cd434764161
+│                       │       │                   2f6c57960835 
 │                       │       ├ Title           : openssl: Out-of-bounds read in HTTP client no_proxy handling 
 │                       │       ├ Description     : Issue summary: An application using the OpenSSL HTTP client
 │                       │       │                    API functions may
@@ -13374,7 +14669,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-9232              
 │                       │       ├ PublishedDate   : 2025-09-30T14:15:41.313Z 
 │                       │       ╰ LastModifiedDate: 2026-11-09T21:02:53.39Z 
-│                       ├ [212] ╭ VulnerabilityID : CVE-2026-120666 
+│                       ├ [254] ╭ VulnerabilityID : CVE-2026-120666 
 │                       │       ├ PkgID           : openssl-libs@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.10-1.el9_9?arch=x86_
@@ -13382,14 +14677,14 @@
 │                       │       │                  ╰ UID : 29e3eb5a21fd5666 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
-│                       │       ├ Fingerprint     : sha256:8087f2d3f9cf42167d93c1106abe140f95618023dd17e86bd857
-│                       │       │                   3178f1fb8484 
+│                       │       ├ Fingerprint     : sha256:311e6e41fe9911dfce1437545f490b3a16032e2ed38e92216fe1
+│                       │       │                   37eb82e4a590 
 │                       │       ├ Title           : openssl: openssl: Message forgery via improper processing
 │                       │       │                   of additional authenticated data in AES-SIV 
 │                       │       ├ Description     : Issue summary: An application that passes additional
@@ -13464,7 +14759,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-120666            
 │                       │       ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
 │                       │       ╰ LastModifiedDate: 2026-12-07T19:17:30Z 
-│                       ├ [213] ╭ VulnerabilityID : CVE-2026-28387 
+│                       ├ [255] ╭ VulnerabilityID : CVE-2026-28387 
 │                       │       ├ PkgID           : openssl-libs@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.10-1.el9_9?arch=x86_
@@ -13472,14 +14767,14 @@
 │                       │       │                  ╰ UID : 29e3eb5a21fd5666 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-28387 
-│                       │       ├ Fingerprint     : sha256:40a27d1979c2d96fc79b55ef2c4e0338fcaaa617862fe5ffb7bc
-│                       │       │                   635b6677bdc9 
+│                       │       ├ Fingerprint     : sha256:e8d40e31d622c251b1baf0e5395fd72919b5c10efc7b3cdb51aa
+│                       │       │                   824a3fb9619c 
 │                       │       ├ Title           : openssl: OpenSSL: Arbitrary code execution due to
 │                       │       │                   use-after-free in DANE TLSA authentication 
 │                       │       ├ Description     : Issue summary: An uncommon configuration of clients
@@ -13563,7 +14858,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/07/11   
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:20.7Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [214] ╭ VulnerabilityID : CVE-2026-28388 
+│                       ├ [256] ╭ VulnerabilityID : CVE-2026-28388 
 │                       │       ├ PkgID           : openssl-libs@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.10-1.el9_9?arch=x86_
@@ -13571,14 +14866,14 @@
 │                       │       │                  ╰ UID : 29e3eb5a21fd5666 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-28388 
-│                       │       ├ Fingerprint     : sha256:79b6a4ee3a67a5524835046f6432d93473c50b4417e0392e1aa2
-│                       │       │                   67b69c1fcc64 
+│                       │       ├ Fingerprint     : sha256:792794679cb07d648611949b32f28944d81094419f496616d608
+│                       │       │                   f9f3cd646f7b 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service due to NULL pointer
 │                       │       │                   dereference in delta CRL processing 
 │                       │       ├ Description     : Issue summary: When a delta CRL that contains a Delta CRL
@@ -13666,7 +14961,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/07/11   
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:20.863Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [215] ╭ VulnerabilityID : CVE-2026-28389 
+│                       ├ [257] ╭ VulnerabilityID : CVE-2026-28389 
 │                       │       ├ PkgID           : openssl-libs@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.10-1.el9_9?arch=x86_
@@ -13674,14 +14969,14 @@
 │                       │       │                  ╰ UID : 29e3eb5a21fd5666 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-28389 
-│                       │       ├ Fingerprint     : sha256:0aaf391c26ab60131b914d1e6a90153c3e8b7e3279bac53e8040
-│                       │       │                   831b5cef44b7 
+│                       │       ├ Fingerprint     : sha256:69179f550d3ebf7c7bc079ded2eaa564dad0abe9e696743a34a5
+│                       │       │                   bc033f588a39 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service vulnerability in CMS
 │                       │       │                   processing 
 │                       │       ├ Description     : Issue summary: During processing of a crafted CMS
@@ -13761,7 +15056,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/07/11   
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:21.03Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [216] ╭ VulnerabilityID : CVE-2026-31789 
+│                       ├ [258] ╭ VulnerabilityID : CVE-2026-31789 
 │                       │       ├ PkgID           : openssl-libs@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.10-1.el9_9?arch=x86_
@@ -13769,14 +15064,14 @@
 │                       │       │                  ╰ UID : 29e3eb5a21fd5666 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-31789 
-│                       │       ├ Fingerprint     : sha256:72834d8228299efbdf0b3ecb533bdea0af93b4b67c75304730e0
-│                       │       │                   789aee182b2d 
+│                       │       ├ Fingerprint     : sha256:1f35e6b6d700e26ddd365d52c5e7cc4131c149377cd4446087e9
+│                       │       │                   9710d80c0f4c 
 │                       │       ├ Title           : openssl: OpenSSL: Heap buffer overflow on 32-bit systems
 │                       │       │                   from large X.509 certificate processing 
 │                       │       ├ Description     : Issue summary: Converting an excessively large OCTET STRING
@@ -13860,7 +15155,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/07/11   
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:21.617Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [217] ╭ VulnerabilityID : CVE-2026-42765 
+│                       ├ [259] ╭ VulnerabilityID : CVE-2026-42765 
 │                       │       ├ PkgID           : openssl-libs@3.5.10-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.10-1.el9_9?arch=x86_
@@ -13868,14 +15163,14 @@
 │                       │       │                  ╰ UID : 29e3eb5a21fd5666 
 │                       │       ├ InstalledVersion: 1:3.5.10-1.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-42765 
-│                       │       ├ Fingerprint     : sha256:7e7b781a0193445db6a818eb437533e5fe6f81c4be3cc4a28307
-│                       │       │                   53d642dfedb4 
+│                       │       ├ Fingerprint     : sha256:ba4ccf4968eaa39a56b77444b926d0bcc345c8f14ff916d91efb
+│                       │       │                   665f07c86a87 
 │                       │       ├ Title           : openssl: NULL Dereference in Certificate Verification with
 │                       │       │                   OCSP Checking 
 │                       │       ├ Description     : Issue summary: When a partial-chain certificate
@@ -13935,7 +15230,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-42765             
 │                       │       ├ PublishedDate   : 2026-06-09T17:17:07.843Z 
 │                       │       ╰ LastModifiedDate: 2026-07-23T08:10:00.137Z 
-│                       ├ [218] ╭ VulnerabilityID : CVE-2026-12610 
+│                       ├ [260] ╭ VulnerabilityID : CVE-2026-12610 
 │                       │       ├ PkgID           : pam@1.5.1-29.el9.x86_64 
 │                       │       ├ PkgName         : pam 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pam@1.5.1-29.el9?arch=x86_64&distro=r
@@ -13943,14 +15238,14 @@
 │                       │       │                  ╰ UID : cf3b1282c4eb1cbb 
 │                       │       ├ InstalledVersion: 1.5.1-29.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-12610 
-│                       │       ├ Fingerprint     : sha256:785d2b62af89814e4eb403b819a9064a584af56eab883e365d6e
-│                       │       │                   42c5b6d81bec 
+│                       │       ├ Fingerprint     : sha256:0543a17dcdb4c18e7e0e5d6d746f62c6220f666d4415524d947d
+│                       │       │                   125c6a4c3f44 
 │                       │       ├ Title           : sssd: Use-after-free crash in SSSD' 'sssd_pam' process 
 │                       │       ├ Description     : A flaw was found in sssd. When authenticating with a
 │                       │       │                   YubiKey, the SSSD PAM responder can crash due to a
@@ -13994,7 +15289,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-12610              
 │                       │       ├ PublishedDate   : 2026-06-30T10:16:34.397Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T12:17:21.96Z 
-│                       ├ [219] ╭ VulnerabilityID : CVE-2022-41409 
+│                       ├ [261] ╭ VulnerabilityID : CVE-2022-41409 
 │                       │       ├ PkgID           : pcre2@10.40-7.el9_8.x86_64 
 │                       │       ├ PkgName         : pcre2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pcre2@10.40-7.el9_8?arch=x86_64&distr
@@ -14002,14 +15297,14 @@
 │                       │       │                  ╰ UID : 71d82cdcccce7eac 
 │                       │       ├ InstalledVersion: 10.40-7.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2022-41409 
-│                       │       ├ Fingerprint     : sha256:2ac9a94fb79d551be40edb66e30b8ca093f5c2e2fb892f9fd4f0
-│                       │       │                   656880a4cdbd 
+│                       │       ├ Fingerprint     : sha256:edbe14646a036e2ef276c63b4b708b0a0458a313c27da7e68b25
+│                       │       │                   015d8f5e65cf 
 │                       │       ├ Title           : pcre2: negative repeat value in a pcre2test subject line
 │                       │       │                   leads to inifinite loop 
 │                       │       ├ Description     : Integer overflow vulnerability in pcre2test before 10.41
@@ -14049,7 +15344,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2022-41409             
 │                       │       ├ PublishedDate   : 2023-07-18T14:15:12.197Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T12:10:00.177Z 
-│                       ├ [220] ╭ VulnerabilityID : CVE-2022-41409 
+│                       ├ [262] ╭ VulnerabilityID : CVE-2022-41409 
 │                       │       ├ PkgID           : pcre2-syntax@10.40-7.el9_8.noarch 
 │                       │       ├ PkgName         : pcre2-syntax 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pcre2-syntax@10.40-7.el9_8?arch=noarc
@@ -14057,14 +15352,14 @@
 │                       │       │                  ╰ UID : 948cd22fe076cc27 
 │                       │       ├ InstalledVersion: 10.40-7.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2022-41409 
-│                       │       ├ Fingerprint     : sha256:4ab75d42754a377b1963669e5c5020b6cc5be186994165193f7d
-│                       │       │                   22729b3761ec 
+│                       │       ├ Fingerprint     : sha256:9035004cd646ed5170154124bf6046aa595ce1978f646f57b699
+│                       │       │                   70679f692db6 
 │                       │       ├ Title           : pcre2: negative repeat value in a pcre2test subject line
 │                       │       │                   leads to inifinite loop 
 │                       │       ├ Description     : Integer overflow vulnerability in pcre2test before 10.41
@@ -14104,7 +15399,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2022-41409             
 │                       │       ├ PublishedDate   : 2023-07-18T14:15:12.197Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T12:10:00.177Z 
-│                       ├ [221] ╭ VulnerabilityID : CVE-2023-24056 
+│                       ├ [263] ╭ VulnerabilityID : CVE-2023-24056 
 │                       │       ├ PkgID           : pkgconf@1.7.3-10.el9.x86_64 
 │                       │       ├ PkgName         : pkgconf 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pkgconf@1.7.3-10.el9?arch=x86_64&dist
@@ -14112,14 +15407,14 @@
 │                       │       │                  ╰ UID : a3885c7e1aa96dee 
 │                       │       ├ InstalledVersion: 1.7.3-10.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-24056 
-│                       │       ├ Fingerprint     : sha256:a108e1942f96ecaeede5609dd304c8dfe01b9b6ecbbb8af23c9d
-│                       │       │                   71f788eecb3d 
+│                       │       ├ Fingerprint     : sha256:ce9da053f871ecff0fa8caee8118c3126b06741f55fa210b8198
+│                       │       │                   a53bc2188daf 
 │                       │       ├ Title           : pkgconf: unbounded string expansion due to incorrect checks
 │                       │       │                    may result in buffer overflow 
 │                       │       ├ Description     : In pkgconf through 1.9.3, variable duplication can cause
@@ -14156,7 +15451,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-24056             
 │                       │       ├ PublishedDate   : 2023-01-22T04:15:11.617Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T05:38:34.31Z 
-│                       ├ [222] ╭ VulnerabilityID : CVE-2023-24056 
+│                       ├ [264] ╭ VulnerabilityID : CVE-2023-24056 
 │                       │       ├ PkgID           : pkgconf-m4@1.7.3-10.el9.noarch 
 │                       │       ├ PkgName         : pkgconf-m4 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pkgconf-m4@1.7.3-10.el9?arch=noarch&d
@@ -14164,14 +15459,14 @@
 │                       │       │                  ╰ UID : fa96120d520617f8 
 │                       │       ├ InstalledVersion: 1.7.3-10.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-24056 
-│                       │       ├ Fingerprint     : sha256:694acbc8d93981fd4470ec3d87960dc52fda26aa5e0197ddb933
-│                       │       │                   75918b80d563 
+│                       │       ├ Fingerprint     : sha256:0b7a5fe30e1f1d34a82085495506f9714ced9672521cfd6e129b
+│                       │       │                   79d8e262b03d 
 │                       │       ├ Title           : pkgconf: unbounded string expansion due to incorrect checks
 │                       │       │                    may result in buffer overflow 
 │                       │       ├ Description     : In pkgconf through 1.9.3, variable duplication can cause
@@ -14208,7 +15503,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-24056             
 │                       │       ├ PublishedDate   : 2023-01-22T04:15:11.617Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T05:38:34.31Z 
-│                       ├ [223] ╭ VulnerabilityID : CVE-2023-24056 
+│                       ├ [265] ╭ VulnerabilityID : CVE-2023-24056 
 │                       │       ├ PkgID           : pkgconf-pkg-config@1.7.3-10.el9.x86_64 
 │                       │       ├ PkgName         : pkgconf-pkg-config 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pkgconf-pkg-config@1.7.3-10.el9?arch=
@@ -14216,14 +15511,14 @@
 │                       │       │                  ╰ UID : fc7a0170741b459b 
 │                       │       ├ InstalledVersion: 1.7.3-10.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-24056 
-│                       │       ├ Fingerprint     : sha256:bf8bb8faa49b54fe92c02e99bee29aadb059844de9598c030742
-│                       │       │                   97672d032754 
+│                       │       ├ Fingerprint     : sha256:eb49d5da67a7a42f88cd7bfb52e71ef20f7b25f8ab07ceeab933
+│                       │       │                   30fe884aa6b2 
 │                       │       ├ Title           : pkgconf: unbounded string expansion due to incorrect checks
 │                       │       │                    may result in buffer overflow 
 │                       │       ├ Description     : In pkgconf through 1.9.3, variable duplication can cause
@@ -14260,7 +15555,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-24056             
 │                       │       ├ PublishedDate   : 2023-01-22T04:15:11.617Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T05:38:34.31Z 
-│                       ├ [224] ╭ VulnerabilityID : CVE-2026-18739 
+│                       ├ [266] ╭ VulnerabilityID : CVE-2026-18739 
 │                       │       ├ PkgID           : popt@1.18-8.el9.x86_64 
 │                       │       ├ PkgName         : popt 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/popt@1.18-8.el9?arch=x86_64&distro=re
@@ -14268,14 +15563,14 @@
 │                       │       │                  ╰ UID : 6f12d88fcb71d50e 
 │                       │       ├ InstalledVersion: 1.18-8.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18739 
-│                       │       ├ Fingerprint     : sha256:3da5ed135cc818a0955fd9aa4a19504df3feb0744ad5cd0a9cb6
-│                       │       │                   16d132b0aec4 
+│                       │       ├ Fingerprint     : sha256:937bf82e0692aebf06ee3c1db8d370f371142813c5bbe8909432
+│                       │       │                   724c3b6693f7 
 │                       │       ├ Title           : popt-devel: popt-static: Off-by-one in poptStuffArgs 
 │                       │       ├ Description     : A flaw was found in popt, a command-line option parsing
 │                       │       │                   library. An off-by-one error in the poptStuffArgs function,
@@ -14303,7 +15598,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18739      
 │                       │       ├ PublishedDate   : 2026-08-04T06:16:30.33Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T06:17:59.61Z 
-│                       ├ [225] ╭ VulnerabilityID : CVE-2026-18743 
+│                       ├ [267] ╭ VulnerabilityID : CVE-2026-18743 
 │                       │       ├ PkgID           : popt@1.18-8.el9.x86_64 
 │                       │       ├ PkgName         : popt 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/popt@1.18-8.el9?arch=x86_64&distro=re
@@ -14311,14 +15606,14 @@
 │                       │       │                  ╰ UID : 6f12d88fcb71d50e 
 │                       │       ├ InstalledVersion: 1.18-8.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18743 
-│                       │       ├ Fingerprint     : sha256:b23264d502e6e9ecc9a0a595746eb95aca517e50105e9f608ff2
-│                       │       │                   f1cf4a798e3f 
+│                       │       ├ Fingerprint     : sha256:fd26605fad45f60b163be61b80eaf645a3286cf1c8c67d79f1e4
+│                       │       │                   63ef1f8e8ca3 
 │                       │       ├ Title           : popt-devel: popt-static: Short realloc in
 │                       │       │                   poptConfigFileToString 
 │                       │       ├ Description     : A flaw was found in popt. This vulnerability allows an
@@ -14349,7 +15644,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18743      
 │                       │       ├ PublishedDate   : 2026-09-01T02:16:57.647Z 
 │                       │       ╰ LastModifiedDate: 2026-12-03T08:17:37.24Z 
-│                       ├ [226] ╭ VulnerabilityID : CVE-2026-18839 
+│                       ├ [268] ╭ VulnerabilityID : CVE-2026-18839 
 │                       │       ├ PkgID           : popt@1.18-8.el9.x86_64 
 │                       │       ├ PkgName         : popt 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/popt@1.18-8.el9?arch=x86_64&distro=re
@@ -14357,14 +15652,14 @@
 │                       │       │                  ╰ UID : 6f12d88fcb71d50e 
 │                       │       ├ InstalledVersion: 1.18-8.el9 
 │                       │       ├ Status          : under_investigation 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18839 
-│                       │       ├ Fingerprint     : sha256:6c19338eb71000212a701f757be778410fad331d90e4514c2356
-│                       │       │                   96b11b9d7256 
+│                       │       ├ Fingerprint     : sha256:1cca24f23436f6d9dd4020e240f38193fdb00050567e6a41bb40
+│                       │       │                   998990bd7643 
 │                       │       ├ Title           : popt-devel: popt-static: size_t underflow in singleOptionHelp 
 │                       │       ├ Description     : An integer underflow was found in the popt library when
 │                       │       │                   formatting help text for option tables that exceed the
@@ -14391,7 +15686,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18839      
 │                       │       ├ PublishedDate   : 2026-08-05T21:16:57.727Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:50.407Z 
-│                       ├ [227] ╭ VulnerabilityID : CVE-2025-11468 
+│                       ├ [269] ╭ VulnerabilityID : CVE-2025-11468 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -14399,14 +15694,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-11468 
-│                       │       ├ Fingerprint     : sha256:7db645b39b2436c5f25d0e17dc787b96eef37fd5dace3d9d9935
-│                       │       │                   4619ecd95525 
+│                       │       ├ Fingerprint     : sha256:1d0c07031959d4b2e6a07e457ff43caae8889264d875e9c93560
+│                       │       │                   b08f2dd2766f 
 │                       │       ├ Title           : cpython: Missing character filtering in Python 
 │                       │       ├ Description     : When folding a long comment in an email header containing
 │                       │       │                   exclusively unfoldable characters, the parenthesis would
@@ -14457,7 +15752,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-11468             
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.69Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:30:31.043Z 
-│                       ├ [228] ╭ VulnerabilityID : CVE-2025-12781 
+│                       ├ [270] ╭ VulnerabilityID : CVE-2025-12781 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -14465,14 +15760,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-12781 
-│                       │       ├ Fingerprint     : sha256:92cfb4d7d4f682ea832413268c8190273a82bc29f152de44877b
-│                       │       │                   ac5ad7a8b621 
+│                       │       ├ Fingerprint     : sha256:f889d934943ef2f5192749674c23b88c5e578c4142872ee88c5a
+│                       │       │                   7a2abe5e721d 
 │                       │       ├ Title           : cpython: base64.b64decode() always accepts "+/" characters,
 │                       │       │                    despite setting altchars 
 │                       │       ├ Description     : When passing data to the b64decode(), standard_b64decode(),
@@ -14545,7 +15840,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-12781             
 │                       │       ├ PublishedDate   : 2026-01-21T20:16:04.423Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:32:56.797Z 
-│                       ├ [229] ╭ VulnerabilityID : CVE-2025-13837 
+│                       ├ [271] ╭ VulnerabilityID : CVE-2025-13837 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -14553,14 +15848,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-13837 
-│                       │       ├ Fingerprint     : sha256:ec49a0b3c5b595417a5ab2c9de43fe10c746a22e899e9db0dcb5
-│                       │       │                   a0ea79a9450d 
+│                       │       ├ Fingerprint     : sha256:c06e84be739c10497f8ce3e90722594b9286edf19ac440f4e5ed
+│                       │       │                   7224b87c58cc 
 │                       │       ├ Title           : cpython: Out-of-memory when loading Plist 
 │                       │       ├ Description     : When loading a plist file, the plistlib module reads data
 │                       │       │                   in size specified by the file itself, meaning a malicious
@@ -14681,7 +15976,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-13837             
 │                       │       ├ PublishedDate   : 2025-12-01T18:16:04.38Z 
 │                       │       ╰ LastModifiedDate: 2026-09-03T03:15:21.037Z 
-│                       ├ [230] ╭ VulnerabilityID : CVE-2025-15282 
+│                       ├ [272] ╭ VulnerabilityID : CVE-2025-15282 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -14689,14 +15984,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-15282 
-│                       │       ├ Fingerprint     : sha256:ab4bb24bdb14e75e1332599e219b076725aa61683ec932b69011
-│                       │       │                   0b0bac178702 
+│                       │       ├ Fingerprint     : sha256:41df46dbe95138d3c9d8538cbe8949ed0b633fcb5b722354add6
+│                       │       │                   e61903216ac1 
 │                       │       ├ Title           : cpython: Header injection via newlines in data URL
 │                       │       │                   mediatype in Python 
 │                       │       ├ Description     : User-controlled data URLs parsed by
@@ -14808,7 +16103,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-15282             
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.883Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:37:31.58Z 
-│                       ├ [231] ╭ VulnerabilityID : CVE-2025-4516 
+│                       ├ [273] ╭ VulnerabilityID : CVE-2025-4516 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -14816,14 +16111,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-4516 
-│                       │       ├ Fingerprint     : sha256:9595aec8400ef0f4bbfda3c15147c70ea0eb77b08d42196fdc85
-│                       │       │                   9ebe5282c5f5 
+│                       │       ├ Fingerprint     : sha256:6adbd31fadacf70ff87ac579a0a8fdc4af0ca4d328dad7d047ca
+│                       │       │                   0d8d842193b0 
 │                       │       ├ Title           : cpython: python: CPython DecodeError Handling Vulnerability 
 │                       │       ├ Description     : There is an issue in CPython when using
 │                       │       │                   `bytes.decode("unicode_escape", error="ignore|replace")`.
@@ -14945,7 +16240,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-4516              
 │                       │       ├ PublishedDate   : 2025-05-15T14:15:31.753Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44.797Z 
-│                       ├ [232] ╭ VulnerabilityID : CVE-2026-0672 
+│                       ├ [274] ╭ VulnerabilityID : CVE-2026-0672 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -14953,14 +16248,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0672 
-│                       │       ├ Fingerprint     : sha256:a8cfc8b2217834036e6cf20b12a351410b50d853d9b9c4d54ea4
-│                       │       │                   6cdf95b6fce6 
+│                       │       ├ Fingerprint     : sha256:83bab929be4af696b73e9d0b55cc90ed395c6f7422dbe81c15d1
+│                       │       │                   3b8c505ae5b6 
 │                       │       ├ Title           : cpython: Header injection in http.cookies.Morsel in Python 
 │                       │       ├ Description     : When using http.cookies.Morsel, user-controlled cookie
 │                       │       │                   values and parameters can allow injecting HTTP headers into
@@ -15076,7 +16371,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0672              
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:52.68Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:11:11.133Z 
-│                       ├ [233] ╭ VulnerabilityID : CVE-2026-0864 
+│                       ├ [275] ╭ VulnerabilityID : CVE-2026-0864 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15084,14 +16379,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0864 
-│                       │       ├ Fingerprint     : sha256:ea6a1191486920fa1584c3de0c540d292e594a442b7627f4cfb6
-│                       │       │                   a2943ef3c623 
+│                       │       ├ Fingerprint     : sha256:fd10da745e66b605fed1a2e60431ecf1f9f404caa0d959b9c6e1
+│                       │       │                   030bfe49b6ac 
 │                       │       ├ Title           : python: cpython: Python configparser: Configuration
 │                       │       │                   injection via crafted multi-line input 
 │                       │       ├ Description     : When using the "configparser" module to write configuration
@@ -15156,7 +16451,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0864              
 │                       │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [234] ╭ VulnerabilityID : CVE-2026-119170 
+│                       ├ [276] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15164,14 +16459,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-119170 
-│                       │       ├ Fingerprint     : sha256:fe8f12028531f5092e1e1e2e28ec4284dc8878ad8305df961ac7
-│                       │       │                   eb876081dcb1 
+│                       │       ├ Fingerprint     : sha256:96dc8acc9fc33c439baea79f5bf1da8cc6836270adc04d8878a8
+│                       │       │                   a0103e208774 
 │                       │       ├ Title           : python: python: Cryptographic bypass via improper FIPS
 │                       │       │                   algorithm enforcement in hashlib 
 │                       │       ├ Description     : There was a regression in how FIPS algorithms were enforced
@@ -15204,7 +16499,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119170            
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
 │                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
-│                       ├ [235] ╭ VulnerabilityID : CVE-2026-11972 
+│                       ├ [277] ╭ VulnerabilityID : CVE-2026-11972 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15212,14 +16507,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-11972 
-│                       │       ├ Fingerprint     : sha256:bbefb94f47f02928a5e1b648aebd3e5ef8b505bd28771fb8ec7c
-│                       │       │                   e6a9d89728c9 
+│                       │       ├ Fingerprint     : sha256:d37fce4f819fd9254e5264bfa11671b55f582b04c3bff9a44ecb
+│                       │       │                   6bab22336854 
 │                       │       ├ Title           : python: Python tarfile module: Denial of Service via
 │                       │       │                   improper EOF handling in streaming mode 
 │                       │       ├ Description     : When using the "tarfile" module with a file opened in
@@ -15276,7 +16571,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-11972             
 │                       │       ├ PublishedDate   : 2026-06-23T23:16:49.033Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [236] ╭ VulnerabilityID : CVE-2026-124249 
+│                       ├ [278] ╭ VulnerabilityID : CVE-2026-124249 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15284,14 +16579,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124249 
-│                       │       ├ Fingerprint     : sha256:9fdb868c620fd712be535aeda2325af25b03a4e931662e825da1
-│                       │       │                   daed20156387 
+│                       │       ├ Fingerprint     : sha256:5c210e1c497cfdbee76333841642708aacb84ce97053d285bf58
+│                       │       │                   a7735aa6791e 
 │                       │       ├ Title           : python: Python: Unauthorized cross-domain cookie deletion
 │                       │       │                   via expired Set-Cookie headers 
 │                       │       ├ Description     : http.cookiejar.CookieJar deleted a stored cookie when a
@@ -15342,7 +16637,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124249            
 │                       │       ├ PublishedDate   : 2026-11-09T15:17:14.963Z 
 │                       │       ╰ LastModifiedDate: 2026-12-10T01:17:36.107Z 
-│                       ├ [237] ╭ VulnerabilityID : CVE-2026-1502 
+│                       ├ [279] ╭ VulnerabilityID : CVE-2026-1502 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15350,14 +16645,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-1502 
-│                       │       ├ Fingerprint     : sha256:20b169a5e414d41379fdc782b12b5f52ee4d1d289b0dca585caa
-│                       │       │                   67f1042ccb5e 
+│                       │       ├ Fingerprint     : sha256:016816ef2572c773b0f878cd4cc5225dc42b39e148dc1b1aad03
+│                       │       │                   3ba90e5ba23a 
 │                       │       ├ Title           : python: Python: HTTP header injection via CR/LF in proxy
 │                       │       │                   tunnel headers 
 │                       │       ├ Description     : CR/LF bytes were not rejected by HTTP client proxy tunnel
@@ -15470,7 +16765,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-1502              
 │                       │       ├ PublishedDate   : 2026-04-10T18:16:40.97Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:30.89Z 
-│                       ├ [238] ╭ VulnerabilityID : CVE-2026-15310 
+│                       ├ [280] ╭ VulnerabilityID : CVE-2026-15310 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15478,14 +16773,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15310 
-│                       │       ├ Fingerprint     : sha256:5d3a31bceea567287fa6b5988bf2a74c412cc0594f50d420c84e
-│                       │       │                   47bf2c0e9a54 
+│                       │       ├ Fingerprint     : sha256:a3645dd10cf05e0ec33a9dd93c9aca8df1b4467bd1bd27a7079c
+│                       │       │                   1583662636db 
 │                       │       ├ Title           : python: Python: Denial of Service via crafted zip file
 │                       │       │                   memory pre-allocation 
 │                       │       ├ Description     : When decompressing crafted zip files using the
@@ -15574,7 +16869,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15310             
 │                       │       ├ PublishedDate   : 2026-08-25T15:16:30.027Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:27.24Z 
-│                       ├ [239] ╭ VulnerabilityID : CVE-2026-15806 
+│                       ├ [281] ╭ VulnerabilityID : CVE-2026-15806 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15582,14 +16877,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15806 
-│                       │       ├ Fingerprint     : sha256:01cfef4b852e3e292a0f75a1fbe4ed8ba5203f3dfa68b389bc5a
-│                       │       │                   b98962bbaa0c 
+│                       │       ├ Fingerprint     : sha256:0f8bc2bfc676bc5b42f2f78f6ba60a514a2360b3cb34c50f8a42
+│                       │       │                   fe0dae911482 
 │                       │       ├ Title           : python: Python: Information disclosure due to incorrect URL
 │                       │       │                    scheme matching 
 │                       │       ├ Description     : The HTTPPasswordMgr class in the urllib.request module,
@@ -15689,7 +16984,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15806             
 │                       │       ├ PublishedDate   : 2026-08-18T16:17:02.22Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:28.26Z 
-│                       ├ [240] ╭ VulnerabilityID : CVE-2026-16052 
+│                       ├ [282] ╭ VulnerabilityID : CVE-2026-16052 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15697,14 +16992,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-16052 
-│                       │       ├ Fingerprint     : sha256:950da1a8d7be65d30809f3f0f5e6eed0a8eb30f3ae75958d1bde
-│                       │       │                   2eb13ed2c62c 
+│                       │       ├ Fingerprint     : sha256:42eac3a2ea7e04f1be06bb2755ca24ae5931797d8291c7c1c433
+│                       │       │                   ceebe69c29b0 
 │                       │       ├ Title           : python: python: Cookie restriction bypass via unescaped
 │                       │       │                   semicolons in http.cookies.Morsel 
 │                       │       ├ Description     : The http.cookies.Morsel class allows separator semicolons
@@ -15742,7 +17037,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-16052             
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
-│                       ├ [241] ╭ VulnerabilityID : CVE-2026-17084 
+│                       ├ [283] ╭ VulnerabilityID : CVE-2026-17084 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15750,14 +17045,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-17084 
-│                       │       ├ Fingerprint     : sha256:4ce6d4ebe4ce684dd76410bd70543d3d8f8a7ae4e2426652248d
-│                       │       │                   2915003da4cd 
+│                       │       ├ Fingerprint     : sha256:8f08019b2db8ff51b91a1ed6252b202fea7679e5d8b83eb22492
+│                       │       │                   5f137204049f 
 │                       │       ├ Title           : python: Python stringprep module: Incorrect domain name
 │                       │       │                   processing breaks IDNA interoperability 
 │                       │       ├ Description     : The "stringprep" module didn't process characters from RFC
@@ -15849,7 +17144,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-17084             
 │                       │       ├ PublishedDate   : 2026-08-18T14:16:56.29Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.323Z 
-│                       ├ [242] ╭ VulnerabilityID : CVE-2026-19672 
+│                       ├ [284] ╭ VulnerabilityID : CVE-2026-19672 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15857,14 +17152,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19672 
-│                       │       ├ Fingerprint     : sha256:29b884dea38406a7f4482cf28562d65aa1fc9b06d58c9a99decc
-│                       │       │                   8e8a8cb66c86 
+│                       │       ├ Fingerprint     : sha256:264e06ffe92b843865ed36653d9ab265af43dc0b46dd5895af6b
+│                       │       │                   1de5d255ba2f 
 │                       │       ├ Title           : python: Python tarfile module: Directory traversal allows
 │                       │       │                   creation of empty directories outside extraction
 │                       │       │                   destination 
@@ -15943,7 +17238,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-19672             
 │                       │       ├ PublishedDate   : 2026-08-19T16:17:06.593Z 
 │                       │       ╰ LastModifiedDate: 2026-08-28T21:16:15.74Z 
-│                       ├ [243] ╭ VulnerabilityID : CVE-2026-3276 
+│                       ├ [285] ╭ VulnerabilityID : CVE-2026-3276 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -15951,14 +17246,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3276 
-│                       │       ├ Fingerprint     : sha256:7aab088629ee3195694a29c14692f500177309391f2e482a0115
-│                       │       │                   6c3b70507f89 
+│                       │       ├ Fingerprint     : sha256:3d53f8e238dbc63a2854873e3eac962ed530876f65bf9e042298
+│                       │       │                   ed1eea694674 
 │                       │       ├ Title           : python: Python unicodedata: Denial of Service due to
 │                       │       │                   excessive CPU consumption 
 │                       │       ├ Description     : unicodedata.normalize() can take excessive CPU time when
@@ -16020,7 +17315,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/06/03/15   
 │                       │       ├ PublishedDate   : 2026-06-03T16:16:29.253Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.943Z 
-│                       ├ [244] ╭ VulnerabilityID : CVE-2026-3644 
+│                       ├ [286] ╭ VulnerabilityID : CVE-2026-3644 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16028,14 +17323,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3644 
-│                       │       ├ Fingerprint     : sha256:74e414d48fe336f433b36a398ae86ec04c8479d1ac23266bb007
-│                       │       │                   ca6267152bc4 
+│                       │       ├ Fingerprint     : sha256:a23032c624945583c4bbd26ab1c6c6a92a9122699cc1441e4fdd
+│                       │       │                   9564617e8ac8 
 │                       │       ├ Title           : cpython: Incomplete control character validation in
 │                       │       │                   http.cookies 
 │                       │       ├ Description     : The fix for CVE-2026-0672, which rejected control
@@ -16159,7 +17454,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-3644              
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:09.907Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.12Z 
-│                       ├ [245] ╭ VulnerabilityID : CVE-2026-4224 
+│                       ├ [287] ╭ VulnerabilityID : CVE-2026-4224 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16167,14 +17462,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4224 
-│                       │       ├ Fingerprint     : sha256:ff1704ffb557ade1d18335977b2ab86214704b35fec959be3459
-│                       │       │                   2257a2369804 
+│                       │       ├ Fingerprint     : sha256:25fc7fb7007605c0e52cd349b7ce9dea6a29255d94190946ed95
+│                       │       │                   a426e015297b 
 │                       │       ├ Title           : cpython: Stack overflow parsing XML with deeply nested DTD
 │                       │       │                   content models 
 │                       │       ├ Description     : When an Expat parser with a registered ElementDeclHandler
@@ -16301,7 +17596,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4224              
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:10.07Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.273Z 
-│                       ├ [246] ╭ VulnerabilityID : CVE-2026-42308 
+│                       ├ [288] ╭ VulnerabilityID : CVE-2026-42308 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16309,14 +17604,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : end_of_life 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-42308 
-│                       │       ├ Fingerprint     : sha256:2ebd8ce49aaecf948aa4e67d36603c3c8d7862f1fef2900c70bd
-│                       │       │                   e68ecb905f08 
+│                       │       ├ Fingerprint     : sha256:2b89e6794cd49d6957cddf0ee9e05da9c86b7c6972eb0fc9ea87
+│                       │       │                   829f76ac2346 
 │                       │       ├ Title           : Pillow: Pillow: Denial of Service via integer overflow in
 │                       │       │                   font processing 
 │                       │       ├ Description     : Pillow is a Python imaging library. Prior to version
@@ -16373,7 +17668,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-42308             
 │                       │       ├ PublishedDate   : 2026-05-09T06:16:09.793Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T21:10:00.143Z 
-│                       ├ [247] ╭ VulnerabilityID : CVE-2026-4360 
+│                       ├ [289] ╭ VulnerabilityID : CVE-2026-4360 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16381,14 +17676,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4360 
-│                       │       ├ Fingerprint     : sha256:2a320514757fa3e632fb8abd8fe30e74ccbdcfdab7cd4f8f86f9
-│                       │       │                   2ecda3d07f2e 
+│                       │       ├ Fingerprint     : sha256:09c6e979c842c3e9a8541789e995b37f27d00be146f36f60b9d5
+│                       │       │                   df43022a9841 
 │                       │       ├ Title           : python: Python Tarfile: Unexpected file ownership when
 │                       │       │                   extracting hardlinks 
 │                       │       ├ Description     : In the Tarfile.extract() function, the filter parameter is
@@ -16447,7 +17742,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4360              
 │                       │       ├ PublishedDate   : 2026-06-30T15:16:57.193Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T21:10:00.77Z 
-│                       ├ [248] ╭ VulnerabilityID : CVE-2026-5713 
+│                       ├ [290] ╭ VulnerabilityID : CVE-2026-5713 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16455,14 +17750,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-5713 
-│                       │       ├ Fingerprint     : sha256:e2b33b53e9c7878479acf17854a77320746cb494dac3732e3b48
-│                       │       │                   367ea14fe0f1 
+│                       │       ├ Fingerprint     : sha256:f33b46a01d9e3ef2dc1779a2b81de400526acb6f498c3624bade
+│                       │       │                   32f13614f52c 
 │                       │       ├ Title           : python: Python: Information disclosure and arbitrary code
 │                       │       │                   execution via remote debugging with a malicious process. 
 │                       │       ├ Description     : The "profiling.sampling" module (Python 3.15+) and "asyncio
@@ -16549,7 +17844,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-5713              
 │                       │       ├ PublishedDate   : 2026-04-14T16:16:48.717Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [249] ╭ VulnerabilityID : CVE-2026-6019 
+│                       ├ [291] ╭ VulnerabilityID : CVE-2026-6019 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16557,14 +17852,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-6019 
-│                       │       ├ Fingerprint     : sha256:31a22ca7f9f41b1ade41de9d2a95f801f2ba3e5f66a390d244a8
-│                       │       │                   075fc6011ba8 
+│                       │       ├ Fingerprint     : sha256:624624199f4b0e5e9202de2d3b90b1a018b1a99dcec9e43b62f4
+│                       │       │                   2de55b6c0800 
 │                       │       ├ Title           : python: Python: Cross-Site Scripting (XSS) vulnerability in
 │                       │       │                    http.cookies module 
 │                       │       ├ Description     : http.cookies.Morsel.js_output() returns an inline <script>
@@ -16648,7 +17943,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-6019              
 │                       │       ├ PublishedDate   : 2026-04-22T20:16:42.617Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:38.513Z 
-│                       ├ [250] ╭ VulnerabilityID : CVE-2026-7210 
+│                       ├ [292] ╭ VulnerabilityID : CVE-2026-7210 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16656,14 +17951,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-7210 
-│                       │       ├ Fingerprint     : sha256:c5efb441d0bc27df5a5e5fa543534a2858878beb7c5a7b7c87e2
-│                       │       │                   b8ff2716c145 
+│                       │       ├ Fingerprint     : sha256:25cc00477f5e6a2141104a6b6586145cbf3402756d33f194da87
+│                       │       │                   2b402ae0274f 
 │                       │       ├ Title           : python: Python/Expat: Denial of Service via crafted XML
 │                       │       │                   document 
 │                       │       ├ Description     : `xml.parsers.expat` and `xml.etree.ElementTree` use
@@ -16732,7 +18027,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-7210              
 │                       │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                       ├ [251] ╭ VulnerabilityID : CVE-2026-7774 
+│                       ├ [293] ╭ VulnerabilityID : CVE-2026-7774 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16740,14 +18035,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-7774 
-│                       │       ├ Fingerprint     : sha256:b4d11b19f34a70acb65bf0ff3ffad3a6c0a22fb0400bd9fc2ecf
-│                       │       │                   a51f9850c1ff 
+│                       │       ├ Fingerprint     : sha256:b7809ea92ca743e71a3d194bd0f938c6d78fc2abea83749eb1a3
+│                       │       │                   3e9799d9c2b0 
 │                       │       ├ Title           : python: CPython: Python tarfile: Arbitrary file write via
 │                       │       │                   crafted link entries 
 │                       │       ├ Description     : tarfile.data_filter could be bypassed using crafted link
@@ -16806,7 +18101,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/06/04/9    
 │                       │       ├ PublishedDate   : 2026-06-04T16:16:42.103Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:55.783Z 
-│                       ├ [252] ╭ VulnerabilityID : CVE-2026-87910 
+│                       ├ [294] ╭ VulnerabilityID : CVE-2026-87910 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16814,14 +18109,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87910 
-│                       │       ├ Fingerprint     : sha256:b0ab7af8e87475d39ff06e812496872cf95c3776491b37f48b40
-│                       │       │                   f513af452685 
+│                       │       ├ Fingerprint     : sha256:43fb48b6aec8ffe7e92ce9d21667483b480149cf912db1522a4f
+│                       │       │                   dbc34de7c443 
 │                       │       ├ Title           : python: Python tarfile module: Security filter bypass
 │                       │       │                   allows arbitrary file write 
 │                       │       ├ Description     : When tarfile extracts a link on a system that doesn't
@@ -16909,7 +18204,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-87910             
 │                       │       ├ PublishedDate   : 2026-09-11T18:16:59.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-22T01:16:59.773Z 
-│                       ├ [253] ╭ VulnerabilityID : CVE-2025-13462 
+│                       ├ [295] ╭ VulnerabilityID : CVE-2025-13462 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16917,14 +18212,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-13462 
-│                       │       ├ Fingerprint     : sha256:de6a81733b25f5f909d55f72b917fa417187c4fd0ec2ea79892e
-│                       │       │                   c6eead140ca3 
+│                       │       ├ Fingerprint     : sha256:9f93f91542a73c6c6883dd0d6f7489ec11811002ebafaed3333c
+│                       │       │                   7b1dfba0e192 
 │                       │       ├ Title           : cpython: cpython: `tarfile` module misinterprets crafted
 │                       │       │                   tar archives leading to data integrity issues 
 │                       │       ├ Description     : The "tarfile" module would still apply normalization of
@@ -16986,7 +18281,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-13462             
 │                       │       ├ PublishedDate   : 2026-03-12T18:16:21.397Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:50.98Z 
-│                       ├ [254] ╭ VulnerabilityID : CVE-2025-1795 
+│                       ├ [296] ╭ VulnerabilityID : CVE-2025-1795 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -16994,14 +18289,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-1795 
-│                       │       ├ Fingerprint     : sha256:ca31fff5e94526169dbcbfffd0a33cc2e0deacf8a846d6c02c3e
-│                       │       │                   92406bf44c2a 
+│                       │       ├ Fingerprint     : sha256:9a931448ec6308d3d6befe43e9bb5cefee8d9646847ddc313473
+│                       │       │                   93973cb3bf5a 
 │                       │       ├ Title           : python: Mishandling of comma during folding and
 │                       │       │                   unicode-encoding of email headers 
 │                       │       ├ Description     : During an address list folding when a separating comma ends
@@ -17056,7 +18351,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-1795              
 │                       │       ├ PublishedDate   : 2025-02-28T19:15:36.55Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44Z 
-│                       ├ [255] ╭ VulnerabilityID : CVE-2026-115559 
+│                       ├ [297] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -17064,14 +18359,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115559 
-│                       │       ├ Fingerprint     : sha256:e52e3c49abcaadb4b8112d5c92b5d800a8141f981706d7f1fb2d
-│                       │       │                   7e618468f5b5 
+│                       │       ├ Fingerprint     : sha256:23ca8673f5c9d453b78ab8e60a174f448f9d50d1ff8d2b7bc7c1
+│                       │       │                   c365b422636f 
 │                       │       ├ Title           : python: python: Response injection in imaplib via unpurged
 │                       │       │                   buffer during STARTTLS 
 │                       │       ├ Description     : IMAP4.starttls() wraps the socket in TLS but leaves
@@ -17113,7 +18408,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115559            
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
 │                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
-│                       ├ [256] ╭ VulnerabilityID : CVE-2026-18503 
+│                       ├ [298] ╭ VulnerabilityID : CVE-2026-18503 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -17121,14 +18416,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18503 
-│                       │       ├ Fingerprint     : sha256:3cde68068c69fa0f9e7da72889660b95138d6d6f2bafa36fc149
-│                       │       │                   3eb7b8e9246b 
+│                       │       ├ Fingerprint     : sha256:f094b181eb650cd5be29d52f97b2f8b42c5f1a264e6a68e55462
+│                       │       │                   11324aa29b91 
 │                       │       ├ Title           : python: Python: Denial of Service via super-linear regular
 │                       │       │                   expression work in csv.Sniffer.sniff() 
 │                       │       ├ Description     : Attacker-controlled CSV samples can trigger super-linear 
@@ -17180,7 +18475,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18503             
 │                       │       ├ PublishedDate   : 2026-08-10T14:17:21.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.89Z 
-│                       ├ [257] ╭ VulnerabilityID : CVE-2026-2297 
+│                       ├ [299] ╭ VulnerabilityID : CVE-2026-2297 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -17188,14 +18483,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-2297 
-│                       │       ├ Fingerprint     : sha256:41d4a80acc26aea659be73ec783059ce12dadca4abe4318a3f3e
-│                       │       │                   0f506ea896d9 
+│                       │       ├ Fingerprint     : sha256:060555e8879c313909918dd755266d1990083b35216f6d8f860c
+│                       │       │                   aa36ee035aed 
 │                       │       ├ Title           : cpython: CPython: Logging Bypass in Legacy .pyc File Handling 
 │                       │       ├ Description     : The import hook in CPython that handles legacy *.pyc files
 │                       │       │                   (SourcelessFileLoader) is incorrectly handled in FileLoader
@@ -17313,7 +18608,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-2297              
 │                       │       ├ PublishedDate   : 2026-03-04T23:16:10.757Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T18:18:21.813Z 
-│                       ├ [258] ╭ VulnerabilityID : CVE-2026-3479 
+│                       ├ [300] ╭ VulnerabilityID : CVE-2026-3479 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-17.el9_9.1.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-17.
@@ -17321,14 +18616,14 @@
 │                       │       │                  ╰ UID : 19d84d99286187a0 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3479 
-│                       │       ├ Fingerprint     : sha256:9d5fa114b490fc6783717652e5f60fed5330f9a00099ad798200
-│                       │       │                   2d34a4799328 
+│                       │       ├ Fingerprint     : sha256:b77e4e8129109361c3eed9d3bca1a29cebd8cc2221d76bbbb408
+│                       │       │                   f552ec2b09a7 
 │                       │       ├ Title           : python: Python pkgutil.get_data(): Path Traversal via
 │                       │       │                   improper resource argument validation 
 │                       │       ├ Description     : DISPUTED: The project has clarified that the documentation
@@ -17371,7 +18666,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-3479              
 │                       │       ├ PublishedDate   : 2026-03-18T19:16:06.81Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:43:39.067Z 
-│                       ├ [259] ╭ VulnerabilityID : CVE-2025-11468 
+│                       ├ [301] ╭ VulnerabilityID : CVE-2025-11468 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -17379,14 +18674,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-11468 
-│                       │       ├ Fingerprint     : sha256:8467c0a531b903daf8ecb562ef31395e953ed25f46a0943fafa1
-│                       │       │                   17acc9f07dea 
+│                       │       ├ Fingerprint     : sha256:1e795e481899770be4ce3ea1801da1badb8f2b5fafee324b26c7
+│                       │       │                   95f6f6a5eaf4 
 │                       │       ├ Title           : cpython: Missing character filtering in Python 
 │                       │       ├ Description     : When folding a long comment in an email header containing
 │                       │       │                   exclusively unfoldable characters, the parenthesis would
@@ -17437,7 +18732,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-11468             
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.69Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:30:31.043Z 
-│                       ├ [260] ╭ VulnerabilityID : CVE-2025-12781 
+│                       ├ [302] ╭ VulnerabilityID : CVE-2025-12781 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -17445,14 +18740,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-12781 
-│                       │       ├ Fingerprint     : sha256:96edc05f766800a4a40d7ede98d2dc0634b60b1430dad4bdcd2f
-│                       │       │                   21194b64d01d 
+│                       │       ├ Fingerprint     : sha256:f566aa47acc0fdfa0c346a861e21d0303aea890e8ab0f66e12e0
+│                       │       │                   c21ec5009e01 
 │                       │       ├ Title           : cpython: base64.b64decode() always accepts "+/" characters,
 │                       │       │                    despite setting altchars 
 │                       │       ├ Description     : When passing data to the b64decode(), standard_b64decode(),
@@ -17525,7 +18820,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-12781             
 │                       │       ├ PublishedDate   : 2026-01-21T20:16:04.423Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:32:56.797Z 
-│                       ├ [261] ╭ VulnerabilityID : CVE-2025-13837 
+│                       ├ [303] ╭ VulnerabilityID : CVE-2025-13837 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -17533,14 +18828,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-13837 
-│                       │       ├ Fingerprint     : sha256:119eea14e3339cb4521281ee01bc14cad743d64469618c60b9c3
-│                       │       │                   4c48734f765e 
+│                       │       ├ Fingerprint     : sha256:710badc731c8bacac5232492593d39504295379647a64c655967
+│                       │       │                   733b12812262 
 │                       │       ├ Title           : cpython: Out-of-memory when loading Plist 
 │                       │       ├ Description     : When loading a plist file, the plistlib module reads data
 │                       │       │                   in size specified by the file itself, meaning a malicious
@@ -17661,7 +18956,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-13837             
 │                       │       ├ PublishedDate   : 2025-12-01T18:16:04.38Z 
 │                       │       ╰ LastModifiedDate: 2026-09-03T03:15:21.037Z 
-│                       ├ [262] ╭ VulnerabilityID : CVE-2025-15282 
+│                       ├ [304] ╭ VulnerabilityID : CVE-2025-15282 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -17669,14 +18964,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-15282 
-│                       │       ├ Fingerprint     : sha256:b983b15dbbe491c1852b0f272b07c6bf14dde8645ee46d3453fb
-│                       │       │                   9d4f88ac724d 
+│                       │       ├ Fingerprint     : sha256:02f6204c29f729b0ee36c3004412ea2242150535a0135e2ac929
+│                       │       │                   20ba31833564 
 │                       │       ├ Title           : cpython: Header injection via newlines in data URL
 │                       │       │                   mediatype in Python 
 │                       │       ├ Description     : User-controlled data URLs parsed by
@@ -17788,7 +19083,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-15282             
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.883Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:37:31.58Z 
-│                       ├ [263] ╭ VulnerabilityID : CVE-2025-4516 
+│                       ├ [305] ╭ VulnerabilityID : CVE-2025-4516 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -17796,14 +19091,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-4516 
-│                       │       ├ Fingerprint     : sha256:50a2c54674cc3214ef5c8eaaf3af302fecd9123b8a32bed5123e
-│                       │       │                   9e99b739626e 
+│                       │       ├ Fingerprint     : sha256:922e18b9c10e7fc4a38bee25b688676caeacdff583cdc18f97e1
+│                       │       │                   129f5af60632 
 │                       │       ├ Title           : cpython: python: CPython DecodeError Handling Vulnerability 
 │                       │       ├ Description     : There is an issue in CPython when using
 │                       │       │                   `bytes.decode("unicode_escape", error="ignore|replace")`.
@@ -17925,7 +19220,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-4516              
 │                       │       ├ PublishedDate   : 2025-05-15T14:15:31.753Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44.797Z 
-│                       ├ [264] ╭ VulnerabilityID : CVE-2026-0672 
+│                       ├ [306] ╭ VulnerabilityID : CVE-2026-0672 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -17933,14 +19228,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0672 
-│                       │       ├ Fingerprint     : sha256:277640a9ae5d4fe5deb088a0aac6f04c1fad12bd80885db8f0d0
-│                       │       │                   45bc7194a4ee 
+│                       │       ├ Fingerprint     : sha256:b9f24cd4b9ae530ad49e57af630c4e150ba639fad069554a9e22
+│                       │       │                   6adef148a18b 
 │                       │       ├ Title           : cpython: Header injection in http.cookies.Morsel in Python 
 │                       │       ├ Description     : When using http.cookies.Morsel, user-controlled cookie
 │                       │       │                   values and parameters can allow injecting HTTP headers into
@@ -18056,7 +19351,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0672              
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:52.68Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:11:11.133Z 
-│                       ├ [265] ╭ VulnerabilityID : CVE-2026-0864 
+│                       ├ [307] ╭ VulnerabilityID : CVE-2026-0864 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18064,14 +19359,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0864 
-│                       │       ├ Fingerprint     : sha256:7b01ad55f7097dbfae4c83e5aeb4de88a05cc8ce68d94b745d07
-│                       │       │                   626616a28020 
+│                       │       ├ Fingerprint     : sha256:0627dac9107860182c3a75f8abe039fc88d6de5666987b08651a
+│                       │       │                   e5e908f2c585 
 │                       │       ├ Title           : python: cpython: Python configparser: Configuration
 │                       │       │                   injection via crafted multi-line input 
 │                       │       ├ Description     : When using the "configparser" module to write configuration
@@ -18136,7 +19431,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0864              
 │                       │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [266] ╭ VulnerabilityID : CVE-2026-119170 
+│                       ├ [308] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18144,14 +19439,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-119170 
-│                       │       ├ Fingerprint     : sha256:8685f3714a4be8fb7e58b5fce8c9eb50f06853af2f9c156fdc3f
-│                       │       │                   e3ea8a242d96 
+│                       │       ├ Fingerprint     : sha256:61c75cabde2ef626545249983813ae2dd0e626bf016292110887
+│                       │       │                   918008ca41f0 
 │                       │       ├ Title           : python: python: Cryptographic bypass via improper FIPS
 │                       │       │                   algorithm enforcement in hashlib 
 │                       │       ├ Description     : There was a regression in how FIPS algorithms were enforced
@@ -18184,7 +19479,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119170            
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
 │                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
-│                       ├ [267] ╭ VulnerabilityID : CVE-2026-11972 
+│                       ├ [309] ╭ VulnerabilityID : CVE-2026-11972 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18192,14 +19487,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-11972 
-│                       │       ├ Fingerprint     : sha256:03c482957a5fd7ea5ffb00ad04ac7bb36bd25f663a7cfe591eb0
-│                       │       │                   cba87c504bc1 
+│                       │       ├ Fingerprint     : sha256:0461cecb3d06501f7917235ede9403bcccdf1b77dfd578c962a7
+│                       │       │                   1b7837af8ef4 
 │                       │       ├ Title           : python: Python tarfile module: Denial of Service via
 │                       │       │                   improper EOF handling in streaming mode 
 │                       │       ├ Description     : When using the "tarfile" module with a file opened in
@@ -18256,7 +19551,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-11972             
 │                       │       ├ PublishedDate   : 2026-06-23T23:16:49.033Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [268] ╭ VulnerabilityID : CVE-2026-124249 
+│                       ├ [310] ╭ VulnerabilityID : CVE-2026-124249 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18264,14 +19559,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124249 
-│                       │       ├ Fingerprint     : sha256:fd340acbce994e6059778e59bdcb42a04dadc49ec216d453e107
-│                       │       │                   50f7f8a9a727 
+│                       │       ├ Fingerprint     : sha256:f9d377aa1cdcf411fdd30bd13d5834466172664772d11ce174c2
+│                       │       │                   a3f3561bc7a0 
 │                       │       ├ Title           : python: Python: Unauthorized cross-domain cookie deletion
 │                       │       │                   via expired Set-Cookie headers 
 │                       │       ├ Description     : http.cookiejar.CookieJar deleted a stored cookie when a
@@ -18322,7 +19617,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124249            
 │                       │       ├ PublishedDate   : 2026-11-09T15:17:14.963Z 
 │                       │       ╰ LastModifiedDate: 2026-12-10T01:17:36.107Z 
-│                       ├ [269] ╭ VulnerabilityID : CVE-2026-1502 
+│                       ├ [311] ╭ VulnerabilityID : CVE-2026-1502 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18330,14 +19625,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-1502 
-│                       │       ├ Fingerprint     : sha256:38185c48ff2f7b4fd51d534c8af69939916d30466e0591df9387
-│                       │       │                   894990a37052 
+│                       │       ├ Fingerprint     : sha256:0b8a63bfdff7e9d6561e00d7110464f1848bd2765a2ac5c9eab1
+│                       │       │                   999c806aa422 
 │                       │       ├ Title           : python: Python: HTTP header injection via CR/LF in proxy
 │                       │       │                   tunnel headers 
 │                       │       ├ Description     : CR/LF bytes were not rejected by HTTP client proxy tunnel
@@ -18450,7 +19745,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-1502              
 │                       │       ├ PublishedDate   : 2026-04-10T18:16:40.97Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:30.89Z 
-│                       ├ [270] ╭ VulnerabilityID : CVE-2026-15310 
+│                       ├ [312] ╭ VulnerabilityID : CVE-2026-15310 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18458,14 +19753,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15310 
-│                       │       ├ Fingerprint     : sha256:579202dd40269c6765511db904645dd7ef126e0e7ea66ca7c9bd
-│                       │       │                   baa5447fcadd 
+│                       │       ├ Fingerprint     : sha256:b8c5c7ab7e52862353f259f1021cbd287c1459fe7e346be2e036
+│                       │       │                   ce1aecb1bf3d 
 │                       │       ├ Title           : python: Python: Denial of Service via crafted zip file
 │                       │       │                   memory pre-allocation 
 │                       │       ├ Description     : When decompressing crafted zip files using the
@@ -18554,7 +19849,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15310             
 │                       │       ├ PublishedDate   : 2026-08-25T15:16:30.027Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:27.24Z 
-│                       ├ [271] ╭ VulnerabilityID : CVE-2026-15806 
+│                       ├ [313] ╭ VulnerabilityID : CVE-2026-15806 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18562,14 +19857,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15806 
-│                       │       ├ Fingerprint     : sha256:13be6f5bd0a28485464171b114a42eced883b92f87c396d28e7b
-│                       │       │                   4e360fc247a1 
+│                       │       ├ Fingerprint     : sha256:e43c28abbcf6739cfcd7e326f308ab8681680d69059f83cb64a2
+│                       │       │                   2bd3d064455a 
 │                       │       ├ Title           : python: Python: Information disclosure due to incorrect URL
 │                       │       │                    scheme matching 
 │                       │       ├ Description     : The HTTPPasswordMgr class in the urllib.request module,
@@ -18669,7 +19964,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15806             
 │                       │       ├ PublishedDate   : 2026-08-18T16:17:02.22Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:28.26Z 
-│                       ├ [272] ╭ VulnerabilityID : CVE-2026-16052 
+│                       ├ [314] ╭ VulnerabilityID : CVE-2026-16052 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18677,14 +19972,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-16052 
-│                       │       ├ Fingerprint     : sha256:80fae2a764b235752dadf3629303d3b6639841763d0008016b39
-│                       │       │                   3dfd9d9f63ad 
+│                       │       ├ Fingerprint     : sha256:001f41fdccbe1d2bb5fbd950db824c6e2cc249fbb3ffacf749b5
+│                       │       │                   e14d19de2189 
 │                       │       ├ Title           : python: python: Cookie restriction bypass via unescaped
 │                       │       │                   semicolons in http.cookies.Morsel 
 │                       │       ├ Description     : The http.cookies.Morsel class allows separator semicolons
@@ -18722,7 +20017,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-16052             
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
-│                       ├ [273] ╭ VulnerabilityID : CVE-2026-17084 
+│                       ├ [315] ╭ VulnerabilityID : CVE-2026-17084 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18730,14 +20025,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-17084 
-│                       │       ├ Fingerprint     : sha256:29356e5d0b933e78a7ad1136507506eb4c6ff86b9cf0011c68c1
-│                       │       │                   c30cabaacb92 
+│                       │       ├ Fingerprint     : sha256:420d567b90bb3d4f3f3edd7ff3956fd6fc68a0c70fafdc5140c9
+│                       │       │                   192544469ce0 
 │                       │       ├ Title           : python: Python stringprep module: Incorrect domain name
 │                       │       │                   processing breaks IDNA interoperability 
 │                       │       ├ Description     : The "stringprep" module didn't process characters from RFC
@@ -18829,7 +20124,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-17084             
 │                       │       ├ PublishedDate   : 2026-08-18T14:16:56.29Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.323Z 
-│                       ├ [274] ╭ VulnerabilityID : CVE-2026-19672 
+│                       ├ [316] ╭ VulnerabilityID : CVE-2026-19672 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18837,14 +20132,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19672 
-│                       │       ├ Fingerprint     : sha256:ed5061669b4f5cdbe6d748e9f7032a4aab6594472172eb19e115
-│                       │       │                   c8422962ceee 
+│                       │       ├ Fingerprint     : sha256:a10a06610e2542faf7b7adaef89b70eaf81396fbdd1878054792
+│                       │       │                   5514c0a88591 
 │                       │       ├ Title           : python: Python tarfile module: Directory traversal allows
 │                       │       │                   creation of empty directories outside extraction
 │                       │       │                   destination 
@@ -18923,7 +20218,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-19672             
 │                       │       ├ PublishedDate   : 2026-08-19T16:17:06.593Z 
 │                       │       ╰ LastModifiedDate: 2026-08-28T21:16:15.74Z 
-│                       ├ [275] ╭ VulnerabilityID : CVE-2026-3276 
+│                       ├ [317] ╭ VulnerabilityID : CVE-2026-3276 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -18931,14 +20226,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3276 
-│                       │       ├ Fingerprint     : sha256:2c09ad971a5df1dec368549a9daadd243d5ea12d514f06255c85
-│                       │       │                   929df7071fdf 
+│                       │       ├ Fingerprint     : sha256:213a75345b10cc5940d3ff8dd2419fc5afa8d03ea9c9bbdd8617
+│                       │       │                   6fece4a35e37 
 │                       │       ├ Title           : python: Python unicodedata: Denial of Service due to
 │                       │       │                   excessive CPU consumption 
 │                       │       ├ Description     : unicodedata.normalize() can take excessive CPU time when
@@ -19000,7 +20295,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/06/03/15   
 │                       │       ├ PublishedDate   : 2026-06-03T16:16:29.253Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.943Z 
-│                       ├ [276] ╭ VulnerabilityID : CVE-2026-3644 
+│                       ├ [318] ╭ VulnerabilityID : CVE-2026-3644 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19008,14 +20303,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3644 
-│                       │       ├ Fingerprint     : sha256:9b5ca57e5c1d65c2be3ba322970d602f29210757d9b88a1ab230
-│                       │       │                   1ab815f4eb57 
+│                       │       ├ Fingerprint     : sha256:2464972e7daeaaee0f96b793e0e2cb64e59486ecc6fabb7bca8b
+│                       │       │                   beb21bba4758 
 │                       │       ├ Title           : cpython: Incomplete control character validation in
 │                       │       │                   http.cookies 
 │                       │       ├ Description     : The fix for CVE-2026-0672, which rejected control
@@ -19139,7 +20434,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-3644              
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:09.907Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.12Z 
-│                       ├ [277] ╭ VulnerabilityID : CVE-2026-4224 
+│                       ├ [319] ╭ VulnerabilityID : CVE-2026-4224 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19147,14 +20442,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4224 
-│                       │       ├ Fingerprint     : sha256:f730a78e56e2d360378dbf2a0eaea0ac9bbaeab6980bb210d5c3
-│                       │       │                   6abb96eb83e9 
+│                       │       ├ Fingerprint     : sha256:cd2715e9624a77f407c12e19a7d57d0c45fe1ab73926cb65d3b8
+│                       │       │                   c52507d0d35f 
 │                       │       ├ Title           : cpython: Stack overflow parsing XML with deeply nested DTD
 │                       │       │                   content models 
 │                       │       ├ Description     : When an Expat parser with a registered ElementDeclHandler
@@ -19281,7 +20576,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4224              
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:10.07Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.273Z 
-│                       ├ [278] ╭ VulnerabilityID : CVE-2026-42308 
+│                       ├ [320] ╭ VulnerabilityID : CVE-2026-42308 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19289,14 +20584,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : end_of_life 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-42308 
-│                       │       ├ Fingerprint     : sha256:026f9dd4dad0abfae1d591389b408c87eb3e0954199cb8d33119
-│                       │       │                   ad4e0e1d4f3e 
+│                       │       ├ Fingerprint     : sha256:cd72ee94f491994df87ee71f34c9717eda0c4899fd613a08c4f7
+│                       │       │                   b7e6604248ea 
 │                       │       ├ Title           : Pillow: Pillow: Denial of Service via integer overflow in
 │                       │       │                   font processing 
 │                       │       ├ Description     : Pillow is a Python imaging library. Prior to version
@@ -19353,7 +20648,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-42308             
 │                       │       ├ PublishedDate   : 2026-05-09T06:16:09.793Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T21:10:00.143Z 
-│                       ├ [279] ╭ VulnerabilityID : CVE-2026-4360 
+│                       ├ [321] ╭ VulnerabilityID : CVE-2026-4360 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19361,14 +20656,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4360 
-│                       │       ├ Fingerprint     : sha256:5af8fba7efd9baf75d3bfe4828443980e4e24b67a5134980b8b5
-│                       │       │                   adf71e223db9 
+│                       │       ├ Fingerprint     : sha256:d0295733a0c021d5e6e9ffc48528c3d832be924b39d7b81d5587
+│                       │       │                   733d9e866fa0 
 │                       │       ├ Title           : python: Python Tarfile: Unexpected file ownership when
 │                       │       │                   extracting hardlinks 
 │                       │       ├ Description     : In the Tarfile.extract() function, the filter parameter is
@@ -19427,7 +20722,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4360              
 │                       │       ├ PublishedDate   : 2026-06-30T15:16:57.193Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T21:10:00.77Z 
-│                       ├ [280] ╭ VulnerabilityID : CVE-2026-5713 
+│                       ├ [322] ╭ VulnerabilityID : CVE-2026-5713 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19435,14 +20730,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-5713 
-│                       │       ├ Fingerprint     : sha256:499b8f98a663116e513ae4bcd4f678cb124c65024869dc50187f
-│                       │       │                   bf01e2483542 
+│                       │       ├ Fingerprint     : sha256:7493813d441c3f0d2f1b1959c4eb4b160542108092eddc47461e
+│                       │       │                   e856d7ec59b7 
 │                       │       ├ Title           : python: Python: Information disclosure and arbitrary code
 │                       │       │                   execution via remote debugging with a malicious process. 
 │                       │       ├ Description     : The "profiling.sampling" module (Python 3.15+) and "asyncio
@@ -19529,7 +20824,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-5713              
 │                       │       ├ PublishedDate   : 2026-04-14T16:16:48.717Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [281] ╭ VulnerabilityID : CVE-2026-6019 
+│                       ├ [323] ╭ VulnerabilityID : CVE-2026-6019 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19537,14 +20832,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-6019 
-│                       │       ├ Fingerprint     : sha256:10fdb2c50d97514de787773b9e0bfa2c933b52b43b854a1ca5d9
-│                       │       │                   e60b52c7c7b3 
+│                       │       ├ Fingerprint     : sha256:a8f052e3d269fda377e6754dceb805613763b13c465cc8d02d14
+│                       │       │                   f2c7b28dc46f 
 │                       │       ├ Title           : python: Python: Cross-Site Scripting (XSS) vulnerability in
 │                       │       │                    http.cookies module 
 │                       │       ├ Description     : http.cookies.Morsel.js_output() returns an inline <script>
@@ -19628,7 +20923,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-6019              
 │                       │       ├ PublishedDate   : 2026-04-22T20:16:42.617Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:38.513Z 
-│                       ├ [282] ╭ VulnerabilityID : CVE-2026-7210 
+│                       ├ [324] ╭ VulnerabilityID : CVE-2026-7210 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19636,14 +20931,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-7210 
-│                       │       ├ Fingerprint     : sha256:93afa2de9fefb3b7e79ce62cd11588d885e554bed78380e1b0d0
-│                       │       │                   4a004ee602e1 
+│                       │       ├ Fingerprint     : sha256:79b4776cb40b6752eab56db66c45fd5fe331012b3ff96773c844
+│                       │       │                   c11e0b6faa74 
 │                       │       ├ Title           : python: Python/Expat: Denial of Service via crafted XML
 │                       │       │                   document 
 │                       │       ├ Description     : `xml.parsers.expat` and `xml.etree.ElementTree` use
@@ -19712,7 +21007,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-7210              
 │                       │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                       ├ [283] ╭ VulnerabilityID : CVE-2026-7774 
+│                       ├ [325] ╭ VulnerabilityID : CVE-2026-7774 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19720,14 +21015,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-7774 
-│                       │       ├ Fingerprint     : sha256:6188a5c2b45ea9d79e10e3189423d97d15cb3bf74e44bae72b3e
-│                       │       │                   cef33c3feca0 
+│                       │       ├ Fingerprint     : sha256:4e874919701598319155e3810ed3289ae59458ef3b4529760d00
+│                       │       │                   cda63c0ee6e6 
 │                       │       ├ Title           : python: CPython: Python tarfile: Arbitrary file write via
 │                       │       │                   crafted link entries 
 │                       │       ├ Description     : tarfile.data_filter could be bypassed using crafted link
@@ -19786,7 +21081,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/06/04/9    
 │                       │       ├ PublishedDate   : 2026-06-04T16:16:42.103Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:55.783Z 
-│                       ├ [284] ╭ VulnerabilityID : CVE-2026-87910 
+│                       ├ [326] ╭ VulnerabilityID : CVE-2026-87910 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19794,14 +21089,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87910 
-│                       │       ├ Fingerprint     : sha256:bd66d4722f3ca01badf3da3f32b943f4b550917240bfe6bc020f
-│                       │       │                   8ef6d3e3fa2f 
+│                       │       ├ Fingerprint     : sha256:1dd28a42e71cba7f2e753a03554ba6e2bc1bd294a30674b307df
+│                       │       │                   2c90dccfb343 
 │                       │       ├ Title           : python: Python tarfile module: Security filter bypass
 │                       │       │                   allows arbitrary file write 
 │                       │       ├ Description     : When tarfile extracts a link on a system that doesn't
@@ -19889,7 +21184,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-87910             
 │                       │       ├ PublishedDate   : 2026-09-11T18:16:59.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-22T01:16:59.773Z 
-│                       ├ [285] ╭ VulnerabilityID : CVE-2025-13462 
+│                       ├ [327] ╭ VulnerabilityID : CVE-2025-13462 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19897,14 +21192,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-13462 
-│                       │       ├ Fingerprint     : sha256:25194176ab34951795417d4ce4b97cd492cae2378f6ffd4d6cb7
-│                       │       │                   484c81b21cb5 
+│                       │       ├ Fingerprint     : sha256:981f51333e9be72d6e9bf482469d59120ca543c0c8704663fc22
+│                       │       │                   169214bbd59d 
 │                       │       ├ Title           : cpython: cpython: `tarfile` module misinterprets crafted
 │                       │       │                   tar archives leading to data integrity issues 
 │                       │       ├ Description     : The "tarfile" module would still apply normalization of
@@ -19966,7 +21261,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-13462             
 │                       │       ├ PublishedDate   : 2026-03-12T18:16:21.397Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:50.98Z 
-│                       ├ [286] ╭ VulnerabilityID : CVE-2025-1795 
+│                       ├ [328] ╭ VulnerabilityID : CVE-2025-1795 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -19974,14 +21269,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-1795 
-│                       │       ├ Fingerprint     : sha256:d1a3eac2764ace420f83d98c4ff6588c1cc1e2f229f7c7d4aa27
-│                       │       │                   40131170a83a 
+│                       │       ├ Fingerprint     : sha256:9c927a22ca14a4fb1abcd9ae0a05712fd55f08bcb795fdbb143e
+│                       │       │                   a99044c09bfe 
 │                       │       ├ Title           : python: Mishandling of comma during folding and
 │                       │       │                   unicode-encoding of email headers 
 │                       │       ├ Description     : During an address list folding when a separating comma ends
@@ -20036,7 +21331,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-1795              
 │                       │       ├ PublishedDate   : 2025-02-28T19:15:36.55Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44Z 
-│                       ├ [287] ╭ VulnerabilityID : CVE-2026-115559 
+│                       ├ [329] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -20044,14 +21339,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115559 
-│                       │       ├ Fingerprint     : sha256:29b419f090df20a6ef6858632cb7e732a0815f2779ef9d34b5f5
-│                       │       │                   8d55e217fac1 
+│                       │       ├ Fingerprint     : sha256:db7569d07bb1a79ad272f5515868e019a73fa6f3700f383d3ce7
+│                       │       │                   065fce4ba8e0 
 │                       │       ├ Title           : python: python: Response injection in imaplib via unpurged
 │                       │       │                   buffer during STARTTLS 
 │                       │       ├ Description     : IMAP4.starttls() wraps the socket in TLS but leaves
@@ -20093,7 +21388,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115559            
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
 │                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
-│                       ├ [288] ╭ VulnerabilityID : CVE-2026-18503 
+│                       ├ [330] ╭ VulnerabilityID : CVE-2026-18503 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -20101,14 +21396,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18503 
-│                       │       ├ Fingerprint     : sha256:7d04ad52cfc6eb1004caaed8b0a5f7ae8e7a7b0577dab3822dff
-│                       │       │                   69bd744a9200 
+│                       │       ├ Fingerprint     : sha256:eb7ed06bbeaf56f410be055af3000d481f83cec2066dab71564c
+│                       │       │                   3845f2b23667 
 │                       │       ├ Title           : python: Python: Denial of Service via super-linear regular
 │                       │       │                   expression work in csv.Sniffer.sniff() 
 │                       │       ├ Description     : Attacker-controlled CSV samples can trigger super-linear 
@@ -20160,7 +21455,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18503             
 │                       │       ├ PublishedDate   : 2026-08-10T14:17:21.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.89Z 
-│                       ├ [289] ╭ VulnerabilityID : CVE-2026-2297 
+│                       ├ [331] ╭ VulnerabilityID : CVE-2026-2297 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -20168,14 +21463,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-2297 
-│                       │       ├ Fingerprint     : sha256:ab16d05a7d199548a7b7f04c742863855d9875c64c530030e5db
-│                       │       │                   7fb5420c29b1 
+│                       │       ├ Fingerprint     : sha256:2fb1ffbfe3d4f4ae26362ff9372c0066087524c12d926cba67b8
+│                       │       │                   d3b5a4e963bd 
 │                       │       ├ Title           : cpython: CPython: Logging Bypass in Legacy .pyc File Handling 
 │                       │       ├ Description     : The import hook in CPython that handles legacy *.pyc files
 │                       │       │                   (SourcelessFileLoader) is incorrectly handled in FileLoader
@@ -20293,7 +21588,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-2297              
 │                       │       ├ PublishedDate   : 2026-03-04T23:16:10.757Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T18:18:21.813Z 
-│                       ├ [290] ╭ VulnerabilityID : CVE-2026-3479 
+│                       ├ [332] ╭ VulnerabilityID : CVE-2026-3479 
 │                       │       ├ PkgID           : python3@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-17.el9_9.1?arch=x86_64
@@ -20301,14 +21596,14 @@
 │                       │       │                  ╰ UID : feaccb17e117706d 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3479 
-│                       │       ├ Fingerprint     : sha256:ef346f3f0e6c51e7cd73d31c77445f8549826b175ac736b20670
-│                       │       │                   e21f302c5d97 
+│                       │       ├ Fingerprint     : sha256:6308b4c649e31eaa664074b85fdc90ab493959dba1de39efcfcb
+│                       │       │                   269e99cd711e 
 │                       │       ├ Title           : python: Python pkgutil.get_data(): Path Traversal via
 │                       │       │                   improper resource argument validation 
 │                       │       ├ Description     : DISPUTED: The project has clarified that the documentation
@@ -20351,7 +21646,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-3479              
 │                       │       ├ PublishedDate   : 2026-03-18T19:16:06.81Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:43:39.067Z 
-│                       ├ [291] ╭ VulnerabilityID : CVE-2025-11468 
+│                       ├ [333] ╭ VulnerabilityID : CVE-2025-11468 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -20359,14 +21654,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-11468 
-│                       │       ├ Fingerprint     : sha256:4c30f1444e08adefb3fd8ce20d1e3810f739597b57184a0d637e
-│                       │       │                   a164fbfebea9 
+│                       │       ├ Fingerprint     : sha256:c09f2451ec3728c325a4a2bd66adb6f5d733e699839e76b729fe
+│                       │       │                   b71740288437 
 │                       │       ├ Title           : cpython: Missing character filtering in Python 
 │                       │       ├ Description     : When folding a long comment in an email header containing
 │                       │       │                   exclusively unfoldable characters, the parenthesis would
@@ -20417,7 +21712,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-11468             
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.69Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:30:31.043Z 
-│                       ├ [292] ╭ VulnerabilityID : CVE-2025-12781 
+│                       ├ [334] ╭ VulnerabilityID : CVE-2025-12781 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -20425,14 +21720,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-12781 
-│                       │       ├ Fingerprint     : sha256:5abcab782b4d405a621d4cbf8cffaa8220438319a984f6e263db
-│                       │       │                   4bca81b2361b 
+│                       │       ├ Fingerprint     : sha256:5e7de6f742cee4b240aba00dd94c3a899e740df58c799af9241e
+│                       │       │                   e4dff623b9e0 
 │                       │       ├ Title           : cpython: base64.b64decode() always accepts "+/" characters,
 │                       │       │                    despite setting altchars 
 │                       │       ├ Description     : When passing data to the b64decode(), standard_b64decode(),
@@ -20505,7 +21800,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-12781             
 │                       │       ├ PublishedDate   : 2026-01-21T20:16:04.423Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:32:56.797Z 
-│                       ├ [293] ╭ VulnerabilityID : CVE-2025-13837 
+│                       ├ [335] ╭ VulnerabilityID : CVE-2025-13837 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -20513,14 +21808,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-13837 
-│                       │       ├ Fingerprint     : sha256:0274634b244c4e9278c63222cb4951de1b5b277413609e828062
-│                       │       │                   3475a6e0d068 
+│                       │       ├ Fingerprint     : sha256:3bd1df3e5f200e420ed79df8567109e2bb0b9e2eeb7fe9554656
+│                       │       │                   c16c46a2bd35 
 │                       │       ├ Title           : cpython: Out-of-memory when loading Plist 
 │                       │       ├ Description     : When loading a plist file, the plistlib module reads data
 │                       │       │                   in size specified by the file itself, meaning a malicious
@@ -20641,7 +21936,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-13837             
 │                       │       ├ PublishedDate   : 2025-12-01T18:16:04.38Z 
 │                       │       ╰ LastModifiedDate: 2026-09-03T03:15:21.037Z 
-│                       ├ [294] ╭ VulnerabilityID : CVE-2025-15282 
+│                       ├ [336] ╭ VulnerabilityID : CVE-2025-15282 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -20649,14 +21944,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-15282 
-│                       │       ├ Fingerprint     : sha256:531a283fa087fcfa95f1c103accf24149ff80734f0d31785ca05
-│                       │       │                   78b8161a6e56 
+│                       │       ├ Fingerprint     : sha256:0d5fdf7e45413ec0217fc03470cad43a79235ede72b4810a3a90
+│                       │       │                   efbe6f2278e3 
 │                       │       ├ Title           : cpython: Header injection via newlines in data URL
 │                       │       │                   mediatype in Python 
 │                       │       ├ Description     : User-controlled data URLs parsed by
@@ -20768,7 +22063,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-15282             
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.883Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:37:31.58Z 
-│                       ├ [295] ╭ VulnerabilityID : CVE-2025-4516 
+│                       ├ [337] ╭ VulnerabilityID : CVE-2025-4516 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -20776,14 +22071,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-4516 
-│                       │       ├ Fingerprint     : sha256:ba34b8d9d98ac89e5b051a9c29357b19efbbdea39152008814d8
-│                       │       │                   e8e3decf7aad 
+│                       │       ├ Fingerprint     : sha256:3882ecb1f7a7c224e6b0aa06268dc50703f9920f7d39f6dda67a
+│                       │       │                   686ec8a066d8 
 │                       │       ├ Title           : cpython: python: CPython DecodeError Handling Vulnerability 
 │                       │       ├ Description     : There is an issue in CPython when using
 │                       │       │                   `bytes.decode("unicode_escape", error="ignore|replace")`.
@@ -20905,7 +22200,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-4516              
 │                       │       ├ PublishedDate   : 2025-05-15T14:15:31.753Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44.797Z 
-│                       ├ [296] ╭ VulnerabilityID : CVE-2026-0672 
+│                       ├ [338] ╭ VulnerabilityID : CVE-2026-0672 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -20913,14 +22208,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0672 
-│                       │       ├ Fingerprint     : sha256:d360e7e00796852a196e8681da110f562b000c27753992f0d8a6
-│                       │       │                   97ba3d740f62 
+│                       │       ├ Fingerprint     : sha256:603865452fbb6c2a2fb1c9ea88bdbd8e11aac21913429a1e4f6c
+│                       │       │                   c8980d177698 
 │                       │       ├ Title           : cpython: Header injection in http.cookies.Morsel in Python 
 │                       │       ├ Description     : When using http.cookies.Morsel, user-controlled cookie
 │                       │       │                   values and parameters can allow injecting HTTP headers into
@@ -21036,7 +22331,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0672              
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:52.68Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:11:11.133Z 
-│                       ├ [297] ╭ VulnerabilityID : CVE-2026-0864 
+│                       ├ [339] ╭ VulnerabilityID : CVE-2026-0864 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21044,14 +22339,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-0864 
-│                       │       ├ Fingerprint     : sha256:4b318fe1c96a56408e2f2c832c38d830263f92e35fb77962d1af
-│                       │       │                   c7cabf7e2de9 
+│                       │       ├ Fingerprint     : sha256:9b152c55888665209c0e2cd86434a12f8247942dd20c4c7a7ed1
+│                       │       │                   dc772afe49f0 
 │                       │       ├ Title           : python: cpython: Python configparser: Configuration
 │                       │       │                   injection via crafted multi-line input 
 │                       │       ├ Description     : When using the "configparser" module to write configuration
@@ -21116,7 +22411,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-0864              
 │                       │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [298] ╭ VulnerabilityID : CVE-2026-119170 
+│                       ├ [340] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21124,14 +22419,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-119170 
-│                       │       ├ Fingerprint     : sha256:ec2e13d58e52c5a4dc13867959c540b80aa0fa07a3528fafe25a
-│                       │       │                   0bc49c88ca36 
+│                       │       ├ Fingerprint     : sha256:27c42d4bc1d42c2cf7f8d75946bf1a438562da723c80fe64dd84
+│                       │       │                   68c27c65623a 
 │                       │       ├ Title           : python: python: Cryptographic bypass via improper FIPS
 │                       │       │                   algorithm enforcement in hashlib 
 │                       │       ├ Description     : There was a regression in how FIPS algorithms were enforced
@@ -21164,7 +22459,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-119170            
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
 │                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
-│                       ├ [299] ╭ VulnerabilityID : CVE-2026-11972 
+│                       ├ [341] ╭ VulnerabilityID : CVE-2026-11972 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21172,14 +22467,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-11972 
-│                       │       ├ Fingerprint     : sha256:e78e62d3b4eeded4ddd6ce1ab3b5ddce0102434296fb11aa1d25
-│                       │       │                   1846f63364b9 
+│                       │       ├ Fingerprint     : sha256:8b6c7fee8a16ae59be0d2dd996460e56db0a99e18d89cad1c86c
+│                       │       │                   ced1fe5ebdb4 
 │                       │       ├ Title           : python: Python tarfile module: Denial of Service via
 │                       │       │                   improper EOF handling in streaming mode 
 │                       │       ├ Description     : When using the "tarfile" module with a file opened in
@@ -21236,7 +22531,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-11972             
 │                       │       ├ PublishedDate   : 2026-06-23T23:16:49.033Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [300] ╭ VulnerabilityID : CVE-2026-124249 
+│                       ├ [342] ╭ VulnerabilityID : CVE-2026-124249 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21244,14 +22539,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124249 
-│                       │       ├ Fingerprint     : sha256:2bb0f74ab7049d489c47045885eba955933264a99fa17ba622a4
-│                       │       │                   9c85142e5c89 
+│                       │       ├ Fingerprint     : sha256:28539508274df97124f1f8cceca5f36163b24d9477b3ced63df8
+│                       │       │                   8672151e9cd6 
 │                       │       ├ Title           : python: Python: Unauthorized cross-domain cookie deletion
 │                       │       │                   via expired Set-Cookie headers 
 │                       │       ├ Description     : http.cookiejar.CookieJar deleted a stored cookie when a
@@ -21302,7 +22597,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-124249            
 │                       │       ├ PublishedDate   : 2026-11-09T15:17:14.963Z 
 │                       │       ╰ LastModifiedDate: 2026-12-10T01:17:36.107Z 
-│                       ├ [301] ╭ VulnerabilityID : CVE-2026-1502 
+│                       ├ [343] ╭ VulnerabilityID : CVE-2026-1502 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21310,14 +22605,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-1502 
-│                       │       ├ Fingerprint     : sha256:0cd068a9b471e19584927e07b88fb0703f16b26f929ffc2b88f0
-│                       │       │                   054083d2915d 
+│                       │       ├ Fingerprint     : sha256:b971f3cfdcb621df482caf61d1b8af731f543b2d32cbb6cb1f5d
+│                       │       │                   b81b79ebb50f 
 │                       │       ├ Title           : python: Python: HTTP header injection via CR/LF in proxy
 │                       │       │                   tunnel headers 
 │                       │       ├ Description     : CR/LF bytes were not rejected by HTTP client proxy tunnel
@@ -21430,7 +22725,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-1502              
 │                       │       ├ PublishedDate   : 2026-04-10T18:16:40.97Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:30.89Z 
-│                       ├ [302] ╭ VulnerabilityID : CVE-2026-15310 
+│                       ├ [344] ╭ VulnerabilityID : CVE-2026-15310 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21438,14 +22733,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15310 
-│                       │       ├ Fingerprint     : sha256:7087f2dc4a1b85db88970b6c028ba1bcca5e968d08df9b76e04c
-│                       │       │                   a75b261607fc 
+│                       │       ├ Fingerprint     : sha256:466af527bb76186f31885684213dd10b93b7d3c044334fa535eb
+│                       │       │                   2d80064b58d1 
 │                       │       ├ Title           : python: Python: Denial of Service via crafted zip file
 │                       │       │                   memory pre-allocation 
 │                       │       ├ Description     : When decompressing crafted zip files using the
@@ -21534,7 +22829,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15310             
 │                       │       ├ PublishedDate   : 2026-08-25T15:16:30.027Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:27.24Z 
-│                       ├ [303] ╭ VulnerabilityID : CVE-2026-15806 
+│                       ├ [345] ╭ VulnerabilityID : CVE-2026-15806 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21542,14 +22837,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15806 
-│                       │       ├ Fingerprint     : sha256:ae7d0b74f469cc349825c615be5279cc2aa5a92caee6dda1f646
-│                       │       │                   07a747f988c6 
+│                       │       ├ Fingerprint     : sha256:7fb72646b4a5e9bc4acc1eabcf621bc62edd2037df21fa999f76
+│                       │       │                   02014222bf49 
 │                       │       ├ Title           : python: Python: Information disclosure due to incorrect URL
 │                       │       │                    scheme matching 
 │                       │       ├ Description     : The HTTPPasswordMgr class in the urllib.request module,
@@ -21649,7 +22944,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15806             
 │                       │       ├ PublishedDate   : 2026-08-18T16:17:02.22Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:28.26Z 
-│                       ├ [304] ╭ VulnerabilityID : CVE-2026-16052 
+│                       ├ [346] ╭ VulnerabilityID : CVE-2026-16052 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21657,14 +22952,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-16052 
-│                       │       ├ Fingerprint     : sha256:600594762ca589f0c5f5f6f57e93f0363e494a54d2c474482f81
-│                       │       │                   7182179eab0c 
+│                       │       ├ Fingerprint     : sha256:a07afc754dde08cc266f01c4695df2a2f34c8e2878d7a2982009
+│                       │       │                   4bd3fb3003bb 
 │                       │       ├ Title           : python: python: Cookie restriction bypass via unescaped
 │                       │       │                   semicolons in http.cookies.Morsel 
 │                       │       ├ Description     : The http.cookies.Morsel class allows separator semicolons
@@ -21702,7 +22997,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-16052             
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
-│                       ├ [305] ╭ VulnerabilityID : CVE-2026-17084 
+│                       ├ [347] ╭ VulnerabilityID : CVE-2026-17084 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21710,14 +23005,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-17084 
-│                       │       ├ Fingerprint     : sha256:10af0cd29b3ff876c3030f60d6edb1c442d4ba0f020562dac753
-│                       │       │                   1097c17911d0 
+│                       │       ├ Fingerprint     : sha256:85cc33cdc982b0461f58f707230503b9cf2b2773ffc8d928ae4f
+│                       │       │                   19e47fee6bf1 
 │                       │       ├ Title           : python: Python stringprep module: Incorrect domain name
 │                       │       │                   processing breaks IDNA interoperability 
 │                       │       ├ Description     : The "stringprep" module didn't process characters from RFC
@@ -21809,7 +23104,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-17084             
 │                       │       ├ PublishedDate   : 2026-08-18T14:16:56.29Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.323Z 
-│                       ├ [306] ╭ VulnerabilityID : CVE-2026-19672 
+│                       ├ [348] ╭ VulnerabilityID : CVE-2026-19672 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21817,14 +23112,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19672 
-│                       │       ├ Fingerprint     : sha256:b02c670210fecf3e2eff4c617c7d5c115c802ae81efadcf7a041
-│                       │       │                   f2af4c727700 
+│                       │       ├ Fingerprint     : sha256:e5177e264ddeff7a26ecd74ccbe1d7d0037d9e94a789a005604b
+│                       │       │                   726d99b0d7c1 
 │                       │       ├ Title           : python: Python tarfile module: Directory traversal allows
 │                       │       │                   creation of empty directories outside extraction
 │                       │       │                   destination 
@@ -21903,7 +23198,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-19672             
 │                       │       ├ PublishedDate   : 2026-08-19T16:17:06.593Z 
 │                       │       ╰ LastModifiedDate: 2026-08-28T21:16:15.74Z 
-│                       ├ [307] ╭ VulnerabilityID : CVE-2026-3276 
+│                       ├ [349] ╭ VulnerabilityID : CVE-2026-3276 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21911,14 +23206,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3276 
-│                       │       ├ Fingerprint     : sha256:3d11528f0f146528b2ed3a8237160a489614b862d3a2cb12d63b
-│                       │       │                   75642c8eb975 
+│                       │       ├ Fingerprint     : sha256:bb273b4ad1330fa63e07c8c408bba705e2fd0e4c6917612185c7
+│                       │       │                   84c79508a572 
 │                       │       ├ Title           : python: Python unicodedata: Denial of Service due to
 │                       │       │                   excessive CPU consumption 
 │                       │       ├ Description     : unicodedata.normalize() can take excessive CPU time when
@@ -21980,7 +23275,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/06/03/15   
 │                       │       ├ PublishedDate   : 2026-06-03T16:16:29.253Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.943Z 
-│                       ├ [308] ╭ VulnerabilityID : CVE-2026-3644 
+│                       ├ [350] ╭ VulnerabilityID : CVE-2026-3644 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -21988,14 +23283,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3644 
-│                       │       ├ Fingerprint     : sha256:906e98e7566f42e58351eaee399eb4708fe78a8a99a8ae3b990a
-│                       │       │                   ea01b6a21b8c 
+│                       │       ├ Fingerprint     : sha256:a9f57f567c6a04d7781bd160dd805a259aa36dc1d47b3a023aa5
+│                       │       │                   98f8f4da6fb7 
 │                       │       ├ Title           : cpython: Incomplete control character validation in
 │                       │       │                   http.cookies 
 │                       │       ├ Description     : The fix for CVE-2026-0672, which rejected control
@@ -22119,7 +23414,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-3644              
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:09.907Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.12Z 
-│                       ├ [309] ╭ VulnerabilityID : CVE-2026-4224 
+│                       ├ [351] ╭ VulnerabilityID : CVE-2026-4224 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22127,14 +23422,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4224 
-│                       │       ├ Fingerprint     : sha256:a2f103865bd6f2cd31514141db8e361572d45fd3bf6fec832393
-│                       │       │                   2b9d67a3d421 
+│                       │       ├ Fingerprint     : sha256:4128440adfbcb5ca5cd62c01cbf120c9a966dcd6285fd89de62a
+│                       │       │                   36c7c3b6b8d5 
 │                       │       ├ Title           : cpython: Stack overflow parsing XML with deeply nested DTD
 │                       │       │                   content models 
 │                       │       ├ Description     : When an Expat parser with a registered ElementDeclHandler
@@ -22261,7 +23556,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4224              
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:10.07Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.273Z 
-│                       ├ [310] ╭ VulnerabilityID : CVE-2026-42308 
+│                       ├ [352] ╭ VulnerabilityID : CVE-2026-42308 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22269,14 +23564,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : end_of_life 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-42308 
-│                       │       ├ Fingerprint     : sha256:08787350c9cd1a1dacf279bf4764d45ab52aa845e30688fb4635
-│                       │       │                   268873130b0c 
+│                       │       ├ Fingerprint     : sha256:b137d8eaa3031e6775ca6a872e257e316859dd0adf90a4eab0a4
+│                       │       │                   23db91b072f7 
 │                       │       ├ Title           : Pillow: Pillow: Denial of Service via integer overflow in
 │                       │       │                   font processing 
 │                       │       ├ Description     : Pillow is a Python imaging library. Prior to version
@@ -22333,7 +23628,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-42308             
 │                       │       ├ PublishedDate   : 2026-05-09T06:16:09.793Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T21:10:00.143Z 
-│                       ├ [311] ╭ VulnerabilityID : CVE-2026-4360 
+│                       ├ [353] ╭ VulnerabilityID : CVE-2026-4360 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22341,14 +23636,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4360 
-│                       │       ├ Fingerprint     : sha256:27a65c923c326ace4c96b790195044c5ce3b1f0486788156af4e
-│                       │       │                   6613894aa976 
+│                       │       ├ Fingerprint     : sha256:20c7c9b419dfce15dbac628a6c4b887cd1ab8807b0b050a8dde3
+│                       │       │                   603a00183d8e 
 │                       │       ├ Title           : python: Python Tarfile: Unexpected file ownership when
 │                       │       │                   extracting hardlinks 
 │                       │       ├ Description     : In the Tarfile.extract() function, the filter parameter is
@@ -22407,7 +23702,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4360              
 │                       │       ├ PublishedDate   : 2026-06-30T15:16:57.193Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T21:10:00.77Z 
-│                       ├ [312] ╭ VulnerabilityID : CVE-2026-5713 
+│                       ├ [354] ╭ VulnerabilityID : CVE-2026-5713 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22415,14 +23710,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-5713 
-│                       │       ├ Fingerprint     : sha256:55725e2d67eef04729e971264da0d808d9276cf09d33c40f3a6a
-│                       │       │                   f47a76345641 
+│                       │       ├ Fingerprint     : sha256:04f08c5a8f5cc6178ce95c89c5ccfa952c039ac08b4f105e0cd4
+│                       │       │                   6e4faf69f5d9 
 │                       │       ├ Title           : python: Python: Information disclosure and arbitrary code
 │                       │       │                   execution via remote debugging with a malicious process. 
 │                       │       ├ Description     : The "profiling.sampling" module (Python 3.15+) and "asyncio
@@ -22509,7 +23804,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-5713              
 │                       │       ├ PublishedDate   : 2026-04-14T16:16:48.717Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [313] ╭ VulnerabilityID : CVE-2026-6019 
+│                       ├ [355] ╭ VulnerabilityID : CVE-2026-6019 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22517,14 +23812,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-6019 
-│                       │       ├ Fingerprint     : sha256:9986115552b7c0e02a8be7972b53485c27665aca18dcb1e3115e
-│                       │       │                   eeb77849525e 
+│                       │       ├ Fingerprint     : sha256:70ee191273f508ce61a00df17d6e1bbd5374235ecc4ab88b1b04
+│                       │       │                   3a8d3899fe09 
 │                       │       ├ Title           : python: Python: Cross-Site Scripting (XSS) vulnerability in
 │                       │       │                    http.cookies module 
 │                       │       ├ Description     : http.cookies.Morsel.js_output() returns an inline <script>
@@ -22608,7 +23903,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-6019              
 │                       │       ├ PublishedDate   : 2026-04-22T20:16:42.617Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:38.513Z 
-│                       ├ [314] ╭ VulnerabilityID : CVE-2026-7210 
+│                       ├ [356] ╭ VulnerabilityID : CVE-2026-7210 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22616,14 +23911,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-7210 
-│                       │       ├ Fingerprint     : sha256:7a1ba44cbcc6a1c0ecc914fefa1bca9ffbec30a36aceacab50cd
-│                       │       │                   13b4880af9a1 
+│                       │       ├ Fingerprint     : sha256:6a38b46d040cde68e0105122b3f61745587129cbab0c9091304c
+│                       │       │                   054157fc6ab7 
 │                       │       ├ Title           : python: Python/Expat: Denial of Service via crafted XML
 │                       │       │                   document 
 │                       │       ├ Description     : `xml.parsers.expat` and `xml.etree.ElementTree` use
@@ -22692,7 +23987,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-7210              
 │                       │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                       ├ [315] ╭ VulnerabilityID : CVE-2026-7774 
+│                       ├ [357] ╭ VulnerabilityID : CVE-2026-7774 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22700,14 +23995,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-7774 
-│                       │       ├ Fingerprint     : sha256:96f52f66462d56c483908c031ca52549584dd883038c80e4bd01
-│                       │       │                   3bd3b5accd3f 
+│                       │       ├ Fingerprint     : sha256:14338eb1ad89797e2362aeed4a8e69902899fa3145fd5971e2df
+│                       │       │                   554f9f8f1597 
 │                       │       ├ Title           : python: CPython: Python tarfile: Arbitrary file write via
 │                       │       │                   crafted link entries 
 │                       │       ├ Description     : tarfile.data_filter could be bypassed using crafted link
@@ -22766,7 +24061,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/06/04/9    
 │                       │       ├ PublishedDate   : 2026-06-04T16:16:42.103Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:55.783Z 
-│                       ├ [316] ╭ VulnerabilityID : CVE-2026-87910 
+│                       ├ [358] ╭ VulnerabilityID : CVE-2026-87910 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22774,14 +24069,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87910 
-│                       │       ├ Fingerprint     : sha256:34ba72c99c0f65e49a8312884f16d56f190f6ff370f79fb34f10
-│                       │       │                   591996307083 
+│                       │       ├ Fingerprint     : sha256:65c530d3acd7c52b0497a78f7cb8defaa4c2702cfeaa654e47cf
+│                       │       │                   0a81a9409cbb 
 │                       │       ├ Title           : python: Python tarfile module: Security filter bypass
 │                       │       │                   allows arbitrary file write 
 │                       │       ├ Description     : When tarfile extracts a link on a system that doesn't
@@ -22869,7 +24164,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-87910             
 │                       │       ├ PublishedDate   : 2026-09-11T18:16:59.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-22T01:16:59.773Z 
-│                       ├ [317] ╭ VulnerabilityID : CVE-2025-13462 
+│                       ├ [359] ╭ VulnerabilityID : CVE-2025-13462 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22877,14 +24172,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-13462 
-│                       │       ├ Fingerprint     : sha256:06ee45b50a8a9cd0970f113f353c0862a2b84a74435f274f074a
-│                       │       │                   ed1b971e1da2 
+│                       │       ├ Fingerprint     : sha256:dbd8f67ec5d377f41892ea3de4b688f26bba81723c1cabe5013a
+│                       │       │                   6633b6c3bbc7 
 │                       │       ├ Title           : cpython: cpython: `tarfile` module misinterprets crafted
 │                       │       │                   tar archives leading to data integrity issues 
 │                       │       ├ Description     : The "tarfile" module would still apply normalization of
@@ -22946,7 +24241,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-13462             
 │                       │       ├ PublishedDate   : 2026-03-12T18:16:21.397Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:50.98Z 
-│                       ├ [318] ╭ VulnerabilityID : CVE-2025-1795 
+│                       ├ [360] ╭ VulnerabilityID : CVE-2025-1795 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -22954,14 +24249,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-1795 
-│                       │       ├ Fingerprint     : sha256:1d6b35cff4993b4fa2cf2db09f6073ab128b76e13a9d671b682c
-│                       │       │                   7b8fe7ce681a 
+│                       │       ├ Fingerprint     : sha256:8c25d333b615b3f0d99c6d9595f869712fe64e190ab9867371ee
+│                       │       │                   e5d4b3acf55d 
 │                       │       ├ Title           : python: Mishandling of comma during folding and
 │                       │       │                   unicode-encoding of email headers 
 │                       │       ├ Description     : During an address list folding when a separating comma ends
@@ -23016,7 +24311,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-1795              
 │                       │       ├ PublishedDate   : 2025-02-28T19:15:36.55Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44Z 
-│                       ├ [319] ╭ VulnerabilityID : CVE-2026-115559 
+│                       ├ [361] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -23024,14 +24319,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115559 
-│                       │       ├ Fingerprint     : sha256:a50064a1e8c2412bab82761940e90e3c79ceb09c1044af152198
-│                       │       │                   c27c290d9f37 
+│                       │       ├ Fingerprint     : sha256:6c5e4cba7a9b6d8af4201878418448ec726381f6619bc646fd88
+│                       │       │                   33d54f715875 
 │                       │       ├ Title           : python: python: Response injection in imaplib via unpurged
 │                       │       │                   buffer during STARTTLS 
 │                       │       ├ Description     : IMAP4.starttls() wraps the socket in TLS but leaves
@@ -23073,7 +24368,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-115559            
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
 │                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
-│                       ├ [320] ╭ VulnerabilityID : CVE-2026-18503 
+│                       ├ [362] ╭ VulnerabilityID : CVE-2026-18503 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -23081,14 +24376,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18503 
-│                       │       ├ Fingerprint     : sha256:f729174130cad4ab6b25e64bda5e66467b4cd2baf511b5684d65
-│                       │       │                   126b0c95a4a3 
+│                       │       ├ Fingerprint     : sha256:159f9d03deecca85370753f1c7dfc636706c4167d978e076d75f
+│                       │       │                   606baaea1ba6 
 │                       │       ├ Title           : python: Python: Denial of Service via super-linear regular
 │                       │       │                   expression work in csv.Sniffer.sniff() 
 │                       │       ├ Description     : Attacker-controlled CSV samples can trigger super-linear 
@@ -23140,7 +24435,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18503             
 │                       │       ├ PublishedDate   : 2026-08-10T14:17:21.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.89Z 
-│                       ├ [321] ╭ VulnerabilityID : CVE-2026-2297 
+│                       ├ [363] ╭ VulnerabilityID : CVE-2026-2297 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -23148,14 +24443,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-2297 
-│                       │       ├ Fingerprint     : sha256:c6b33ceb7ec57eb6a54e96a99f18dd55cbd45c61730c81d49705
-│                       │       │                   ae6cae952f5f 
+│                       │       ├ Fingerprint     : sha256:4653aaecfae3f1494c428878bf4d769801bbdf0fb1d53ef0b4d4
+│                       │       │                   7b24d79d1f1e 
 │                       │       ├ Title           : cpython: CPython: Logging Bypass in Legacy .pyc File Handling 
 │                       │       ├ Description     : The import hook in CPython that handles legacy *.pyc files
 │                       │       │                   (SourcelessFileLoader) is incorrectly handled in FileLoader
@@ -23273,7 +24568,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-2297              
 │                       │       ├ PublishedDate   : 2026-03-04T23:16:10.757Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T18:18:21.813Z 
-│                       ├ [322] ╭ VulnerabilityID : CVE-2026-3479 
+│                       ├ [364] ╭ VulnerabilityID : CVE-2026-3479 
 │                       │       ├ PkgID           : python3-libs@3.9.25-17.el9_9.1.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-17.el9_9.1?arch=x
@@ -23281,14 +24576,14 @@
 │                       │       │                  ╰ UID : 7a39a5078fdcc246 
 │                       │       ├ InstalledVersion: 3.9.25-17.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-3479 
-│                       │       ├ Fingerprint     : sha256:f628bed162bf167ff4bdafbca4d318838fdcaa2d9e82ee5abb8c
-│                       │       │                   3b47d8485db8 
+│                       │       ├ Fingerprint     : sha256:b6ec6104af6f4c58d6d389fef1523b9529414fe4d9ab883d648e
+│                       │       │                   f64830d95ba5 
 │                       │       ├ Title           : python: Python pkgutil.get_data(): Path Traversal via
 │                       │       │                   improper resource argument validation 
 │                       │       ├ Description     : DISPUTED: The project has clarified that the documentation
@@ -23331,7 +24626,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-3479              
 │                       │       ├ PublishedDate   : 2026-03-18T19:16:06.81Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:43:39.067Z 
-│                       ├ [323] ╭ VulnerabilityID : CVE-2023-45803 
+│                       ├ [365] ╭ VulnerabilityID : CVE-2023-45803 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23339,14 +24634,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-45803 
-│                       │       ├ Fingerprint     : sha256:0bba4a3e3714af20a3c4477b1843da2727158283e67cf858f3a4
-│                       │       │                   a50c2f8a6775 
+│                       │       ├ Fingerprint     : sha256:5b91d0b938ceb0b6642066e86fd0cd3c2b667a0234887d6ba45f
+│                       │       │                   b9b02e73b00a 
 │                       │       ├ Title           : urllib3: Request body not stripped after redirect from 303
 │                       │       │                   status changes request method to GET 
 │                       │       ├ Description     : urllib3 is a user-friendly HTTP client library for Python.
@@ -23470,7 +24765,7 @@
 │                       │       │                  ...
 │                       │       ├ PublishedDate   : 2023-10-17T20:15:10.07Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T06:29:33.207Z 
-│                       ├ [324] ╭ VulnerabilityID : CVE-2024-47081 
+│                       ├ [366] ╭ VulnerabilityID : CVE-2024-47081 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23478,14 +24773,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-47081 
-│                       │       ├ Fingerprint     : sha256:ccc099e6d61def7e23aa2f6ba24dcb978f9a670f76230ce907e7
-│                       │       │                   ee7e0ab440c6 
+│                       │       ├ Fingerprint     : sha256:6378581eb00ecf7b9efba36058e5cfdbe32d4b40206761086965
+│                       │       │                   4ec4b27f823b 
 │                       │       ├ Title           : requests: Requests vulnerable to .netrc credentials leak
 │                       │       │                   via malicious URLs 
 │                       │       ├ Description     : Requests is a HTTP library. Due to a URL parsing issue,
@@ -23568,7 +24863,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2025/06/03/9    
 │                       │       ├ PublishedDate   : 2025-06-09T18:15:24.983Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T07:56:30.697Z 
-│                       ├ [325] ╭ VulnerabilityID : CVE-2025-50181 
+│                       ├ [367] ╭ VulnerabilityID : CVE-2025-50181 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23576,14 +24871,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-50181 
-│                       │       ├ Fingerprint     : sha256:65c13483f972c664151b53aa78294fa773110a41c957e036d4da
-│                       │       │                   950db9b567f2 
+│                       │       ├ Fingerprint     : sha256:fdfd07d1af613b5aed4a3c50046c00c49d42a63c1b2164e5ae98
+│                       │       │                   dc38346a38cc 
 │                       │       ├ Title           : urllib3: urllib3 redirects are not disabled when retries
 │                       │       │                   are disabled on PoolManager instantiation 
 │                       │       ├ Description     : urllib3 is a user-friendly HTTP client library for Python.
@@ -23636,7 +24931,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-50181             
 │                       │       ├ PublishedDate   : 2025-06-19T01:15:24.453Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T09:34:48.843Z 
-│                       ├ [326] ╭ VulnerabilityID : CVE-2025-50182 
+│                       ├ [368] ╭ VulnerabilityID : CVE-2025-50182 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23644,14 +24939,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-50182 
-│                       │       ├ Fingerprint     : sha256:ad1b8ae77125206a7825f186aea5f13ce61640f9ef3cbf873224
-│                       │       │                   43e9d2b1bb2c 
+│                       │       ├ Fingerprint     : sha256:60a873fee3b799038311d7368e7d85c086cf3b4303b106a8eda3
+│                       │       │                   ef236b47d242 
 │                       │       ├ Title           : urllib3: urllib3 does not control redirects in browsers and
 │                       │       │                    Node.js 
 │                       │       ├ Description     : urllib3 is a user-friendly HTTP client library for Python.
@@ -23700,7 +24995,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-50182             
 │                       │       ├ PublishedDate   : 2025-06-19T02:15:17.967Z 
 │                       │       ╰ LastModifiedDate: 2026-11-19T17:47:30.56Z 
-│                       ├ [327] ╭ VulnerabilityID : CVE-2026-13346 
+│                       ├ [369] ╭ VulnerabilityID : CVE-2026-13346 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23708,14 +25003,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-13346 
-│                       │       ├ Fingerprint     : sha256:295092f8dd98f69ffa20b25546397ed7393abc73e0d40cd64774
-│                       │       │                   ab54b0b7caf4 
+│                       │       ├ Fingerprint     : sha256:d03db4d801a9a27a64183527c982fd610a1ce49d11643c9cb937
+│                       │       │                   fa15f2d4fd3a 
 │                       │       ├ Title           : pip: pip: Arbitrary file installation via malicious package
 │                       │       │                    indexes 
 │                       │       ├ Description     : pip would incorrectly handle doubly-encoded package URLs
@@ -23771,7 +25066,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-13346             
 │                       │       ├ PublishedDate   : 2026-07-29T19:16:44.267Z 
 │                       │       ╰ LastModifiedDate: 2026-10-24T13:10:00.147Z 
-│                       ├ [328] ╭ VulnerabilityID : CVE-2026-25645 
+│                       ├ [370] ╭ VulnerabilityID : CVE-2026-25645 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23779,14 +25074,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-25645 
-│                       │       ├ Fingerprint     : sha256:75906a9d0c4b245aff215c689b66316e129f19731f1924a40779
-│                       │       │                   4646927562ca 
+│                       │       ├ Fingerprint     : sha256:90c2e6bfa85e94ce8e9671a57b9839e10354cf993a8b88ec092c
+│                       │       │                   d8b8b82a3b07 
 │                       │       ├ Title           : requests: Requests: Security bypass due to predictable
 │                       │       │                   temporary file creation 
 │                       │       ├ Description     : Requests is a HTTP library. Prior to version 2.33.0, the
@@ -23840,7 +25135,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-25645             
 │                       │       ├ PublishedDate   : 2026-03-25T17:16:52.97Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:25:00.443Z 
-│                       ├ [329] ╭ VulnerabilityID : CVE-2026-32284 
+│                       ├ [371] ╭ VulnerabilityID : CVE-2026-32284 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23848,14 +25143,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-32284 
-│                       │       ├ Fingerprint     : sha256:426eb8f7d6eb282cbf9836a59291ee491b2c0dc8b218a2d2155d
-│                       │       │                   f1d617ea5919 
+│                       │       ├ Fingerprint     : sha256:7c28a2fdf21f6d2667066150d1fa88bd328e0b27dcdfbc46671b
+│                       │       │                   8d560d122692 
 │                       │       ├ Title           : github.com/shamaton/msgpack: msgpack: Denial of Service via
 │                       │       │                    truncated fixext data 
 │                       │       ├ Description     : The msgpack decoder fails to properly validate the input
@@ -23888,7 +25183,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-32284             
 │                       │       ├ PublishedDate   : 2026-03-26T20:16:12.087Z 
 │                       │       ╰ LastModifiedDate: 2026-10-07T18:17:20.127Z 
-│                       ├ [330] ╭ VulnerabilityID : CVE-2026-45409 
+│                       ├ [372] ╭ VulnerabilityID : CVE-2026-45409 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23896,14 +25191,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-45409 
-│                       │       ├ Fingerprint     : sha256:e065953861525f4c29c3352a82fb774242e6fe9999cf12a3a1de
-│                       │       │                   eda61476d401 
+│                       │       ├ Fingerprint     : sha256:9db630105f38e8de892c8abd43e18947dad2b5d00e20fc09ad28
+│                       │       │                   41d36a91708a 
 │                       │       ├ Title           : python-idna: idna: Denial of Service via specially crafted
 │                       │       │                   long inputs 
 │                       │       ├ Description     : Internationalized Domain Names in Applications (IDNA) for
@@ -23984,7 +25279,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-45409             
 │                       │       ├ PublishedDate   : 2026-06-05T23:16:43.343Z 
 │                       │       ╰ LastModifiedDate: 2026-07-23T07:10:00.113Z 
-│                       ├ [331] ╭ VulnerabilityID : CVE-2026-54522 
+│                       ├ [373] ╭ VulnerabilityID : CVE-2026-54522 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -23992,14 +25287,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-54522 
-│                       │       ├ Fingerprint     : sha256:e726bd3a10e6812c935ea8f1dd5f92bdb7f999513aa1bae42d19
-│                       │       │                   37e3dd3e9440 
+│                       │       ├ Fingerprint     : sha256:9128703042472b3946fb3a9312bc5546c21f2e641c0037469fdc
+│                       │       │                   a7b352e7a5be 
 │                       │       ├ Title           : msgpack: MessagePack for Ruby: Information disclosure and
 │                       │       │                   data corruption due to use-after-free in Buffer#clear 
 │                       │       ├ Description     : MessagePack for Ruby is an implementation of the
@@ -24054,7 +25349,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-54522             
 │                       │       ├ PublishedDate   : 2026-07-30T17:16:33.03Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T22:10:00.16Z 
-│                       ├ [332] ╭ VulnerabilityID : CVE-2021-3572 
+│                       ├ [374] ╭ VulnerabilityID : CVE-2021-3572 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
@@ -24062,14 +25357,14 @@
 │                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2021-3572 
-│                       │       ├ Fingerprint     : sha256:f53ff9d2dc15b0a4f68b8fdddf5171bfe847593ee98b9960fec1
-│                       │       │                   6c566267c72c 
+│                       │       ├ Fingerprint     : sha256:5ccbdc8fa647a3a312fd7f13842f8113d10435872fd5597b907c
+│                       │       │                   d35fcdf1862f 
 │                       │       ├ Title           : python-pip: Incorrect handling of unicode separators in git
 │                       │       │                    references 
 │                       │       ├ Description     : A flaw was found in python-pip in the way it handled
@@ -24179,7 +25474,7 @@
 │                       │       │                  https://www.oracle.com/security-alerts/cpujul2022.html      
 │                       │       ├ PublishedDate   : 2021-11-10T18:15:09.51Z 
 │                       │       ╰ LastModifiedDate: 2026-10-08T21:17:40.637Z 
-│                       ├ [333] ╭ VulnerabilityID : CVE-2026-44605 
+│                       ├ [375] ╭ VulnerabilityID : CVE-2026-44605 
 │                       │       ├ PkgID           : rpm@4.16.1.3-45.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm@4.16.1.3-45.el9_9?arch=x86_64&dis
@@ -24187,14 +25482,14 @@
 │                       │       │                  ╰ UID : aead91ff915ae775 
 │                       │       ├ InstalledVersion: 4.16.1.3-45.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-44605 
-│                       │       ├ Fingerprint     : sha256:dd2acc794a7824fa154e5dbd119bd2e1bfb05a4160d1b78d5565
-│                       │       │                   4f299102e2ca 
+│                       │       ├ Fingerprint     : sha256:93df7cd744aa062f887283989d0aedc683f756dea9e694d48e6b
+│                       │       │                   9fcd901f68cc 
 │                       │       ├ Title           : rpm: heap buffer overflow in NDB slot table parsing 
 │                       │       ├ Description     : A flaw was found in the RPM Package Manager (RPM). A local
 │                       │       │                   user could be affected by a heap buffer overflow
@@ -24223,7 +25518,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-44605      
 │                       │       ├ PublishedDate   : 2026-08-05T18:17:11.173Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T17:17:55.203Z 
-│                       ├ [334] ╭ VulnerabilityID : CVE-2026-44605 
+│                       ├ [376] ╭ VulnerabilityID : CVE-2026-44605 
 │                       │       ├ PkgID           : rpm-libs@4.16.1.3-45.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm-libs@4.16.1.3-45.el9_9?arch=x86_6
@@ -24231,14 +25526,14 @@
 │                       │       │                  ╰ UID : dfb5cfd0abcb28b1 
 │                       │       ├ InstalledVersion: 4.16.1.3-45.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-44605 
-│                       │       ├ Fingerprint     : sha256:93a446a6ef703b2b567480b94b944ce1467cea397e19115ff371
-│                       │       │                   d0993d3da710 
+│                       │       ├ Fingerprint     : sha256:c978695d2b2b1cca11bc9d072c93afe7186637a802d0b7b4aaa4
+│                       │       │                   cbe2c2d87749 
 │                       │       ├ Title           : rpm: heap buffer overflow in NDB slot table parsing 
 │                       │       ├ Description     : A flaw was found in the RPM Package Manager (RPM). A local
 │                       │       │                   user could be affected by a heap buffer overflow
@@ -24267,7 +25562,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-44605      
 │                       │       ├ PublishedDate   : 2026-08-05T18:17:11.173Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T17:17:55.203Z 
-│                       ├ [335] ╭ VulnerabilityID : CVE-2026-5958 
+│                       ├ [377] ╭ VulnerabilityID : CVE-2026-5958 
 │                       │       ├ PkgID           : sed@4.8-10.el9.x86_64 
 │                       │       ├ PkgName         : sed 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sed@4.8-10.el9?arch=x86_64&distro=red
@@ -24275,14 +25570,14 @@
 │                       │       │                  ╰ UID : 9ded934c6ba12658 
 │                       │       ├ InstalledVersion: 4.8-10.el9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-5958 
-│                       │       ├ Fingerprint     : sha256:a9a1d8851780e186262926295224273c8186f7094ec317cb7093
-│                       │       │                   d4af0b2cc06c 
+│                       │       ├ Fingerprint     : sha256:93abada65d50c674476826974e1665983f6a9b2b7bfa0c9c3d13
+│                       │       │                   a0efdb61ff7b 
 │                       │       ├ Title           : sed: GNU sed TOCTOU race condition 
 │                       │       ├ Description     : When sed is invoked with both -i (in-place edit) and
 │                       │       │                   --follow-symlinks, the function open_next_file() performs
@@ -24329,7 +25624,7 @@
 │                       │       │                  https://www.gnu.org/software/sed/                      
 │                       │       ├ PublishedDate   : 2026-04-20T12:16:08.433Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [336] ╭ VulnerabilityID : CVE-2026-50812 
+│                       ├ [378] ╭ VulnerabilityID : CVE-2026-50812 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-12.el9_9.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-12.el9_9?arch=x86_
@@ -24337,14 +25632,14 @@
 │                       │       │                  ╰ UID : a68ed9e25108be1a 
 │                       │       ├ InstalledVersion: 3.34.1-12.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-50812 
-│                       │       ├ Fingerprint     : sha256:61d05c4032c5aff03cf599683f7770720fe6b54c301eaab47d05
-│                       │       │                   456414213ff3 
+│                       │       ├ Fingerprint     : sha256:fab17ca0712a3a941d0a88d7a3f32e0c4129615131026fbd57ba
+│                       │       │                   a5d9d8d790ae 
 │                       │       ├ Title           : sqlite: SQLite: Denial of Service via malformed changeset
 │                       │       │                   in Session Extension 
 │                       │       ├ Description     : A NULL pointer dereference in the SQLite Session Extension
@@ -24380,7 +25675,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-50812             
 │                       │       ├ PublishedDate   : 2026-07-08T18:16:32.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-09T19:48:15.277Z 
-│                       ├ [337] ╭ VulnerabilityID : CVE-2024-0232 
+│                       ├ [379] ╭ VulnerabilityID : CVE-2024-0232 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-12.el9_9.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-12.el9_9?arch=x86_
@@ -24388,14 +25683,14 @@
 │                       │       │                  ╰ UID : a68ed9e25108be1a 
 │                       │       ├ InstalledVersion: 3.34.1-12.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-0232 
-│                       │       ├ Fingerprint     : sha256:a1c22fe3bf43c87b67185c435b47394fbf44d8f0af9a487235a5
-│                       │       │                   898dbb172c62 
+│                       │       ├ Fingerprint     : sha256:cccadea102a8a6ebc2c28d75c7f2baa600812290fd35a7d1ba9d
+│                       │       │                   ce4efb498140 
 │                       │       ├ Title           : sqlite: use-after-free bug in jsonParseAddNodeArray 
 │                       │       ├ Description     : A heap use-after-free issue has been identified in SQLite
 │                       │       │                   in the jsonParseAddNodeArray() function in sqlite3.c. This
@@ -24441,7 +25736,7 @@
 │                       │       │                  ...
 │                       │       ├ PublishedDate   : 2024-01-16T14:15:48.327Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T14:17:04.963Z 
-│                       ├ [338] ╭ VulnerabilityID : CVE-2025-70873 
+│                       ├ [380] ╭ VulnerabilityID : CVE-2025-70873 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-12.el9_9.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-12.el9_9?arch=x86_
@@ -24449,14 +25744,14 @@
 │                       │       │                  ╰ UID : a68ed9e25108be1a 
 │                       │       ├ InstalledVersion: 3.34.1-12.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-70873 
-│                       │       ├ Fingerprint     : sha256:249872bf9d8edc4066d7105ea5ac01cb211d5f311c02a84fba5f
-│                       │       │                   b508a8c4a86e 
+│                       │       ├ Fingerprint     : sha256:aef667cf04303b85b245047e8ce7a1fd5ceb7cd5d55b5abf2388
+│                       │       │                   98de9721152f 
 │                       │       ├ Title           : sqlite: SQLite: Information Disclosure via Crafted ZIP File 
 │                       │       ├ Description     : An information disclosure issue in the zipfileInflate
 │                       │       │                   function in the zipfile extension in SQLite v3.51.1 and
@@ -24492,7 +25787,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-70873             
 │                       │       ├ PublishedDate   : 2026-03-12T19:16:15.933Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T02:18:16.173Z 
-│                       ├ [339] ╭ VulnerabilityID : CVE-2026-119377 
+│                       ├ [381] ╭ VulnerabilityID : CVE-2026-119377 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-12.el9_9.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-12.el9_9?arch=x86_
@@ -24500,14 +25795,14 @@
 │                       │       │                  ╰ UID : a68ed9e25108be1a 
 │                       │       ├ InstalledVersion: 3.34.1-12.el9_9 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-119377 
-│                       │       ├ Fingerprint     : sha256:aeffb99c98fbd366b52877e3751a9786148b18ae1dcd0ed081d9
-│                       │       │                   c18272ef56c4 
+│                       │       ├ Fingerprint     : sha256:50be65f111b6c6ba3b2858f1ff273291f16d4526ffe38ccc8843
+│                       │       │                   d9389529badf 
 │                       │       ├ Title           : sqlite: sqlite: Authorization bypass via USING clause in
 │                       │       │                   JOIN queries 
 │                       │       ├ Description     : SQLite before 3.54.0 contains an authorization bypass
@@ -24625,7 +25920,7 @@
 │                       │       │                  thorizer-bypass-via-right-or-full-join-using                
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:36.65Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T22:17:49.053Z 
-│                       ├ [340] ╭ VulnerabilityID : CVE-2026-15059 
+│                       ├ [382] ╭ VulnerabilityID : CVE-2026-15059 
 │                       │       ├ PkgID           : systemd-libs@252-79.el9_9.1.x86_64 
 │                       │       ├ PkgName         : systemd-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/systemd-libs@252-79.el9_9.1?arch=x86_
@@ -24633,14 +25928,14 @@
 │                       │       │                  ╰ UID : cfc5188cee0bd0f5 
 │                       │       ├ InstalledVersion: 252-79.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15059 
-│                       │       ├ Fingerprint     : sha256:79c2d7aca780c793f8aa308ece06d2bcea8e5c7fd7a558409f93
-│                       │       │                   6f8de7c92b27 
+│                       │       ├ Fingerprint     : sha256:7625bb0499b3ce2ba253bb13e5409f0687eb290cd68c0525260e
+│                       │       │                   202d51413ee4 
 │                       │       ├ Title           : systemd: systemd-oomd: Unprivileged users can terminate
 │                       │       │                   arbitrary processes via IPC API 
 │                       │       ├ Description     : Local unprivileged users can terminate arbitrary local
@@ -24670,7 +25965,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15059             
 │                       │       ├ PublishedDate   : 2026-08-10T14:17:20.76Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [341] ╭ VulnerabilityID : CVE-2026-4105 
+│                       ├ [383] ╭ VulnerabilityID : CVE-2026-4105 
 │                       │       ├ PkgID           : systemd-libs@252-79.el9_9.1.x86_64 
 │                       │       ├ PkgName         : systemd-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/systemd-libs@252-79.el9_9.1?arch=x86_
@@ -24678,14 +25973,14 @@
 │                       │       │                  ╰ UID : cfc5188cee0bd0f5 
 │                       │       ├ InstalledVersion: 252-79.el9_9.1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4105 
-│                       │       ├ Fingerprint     : sha256:c353fbe6ad04d61c2ac4c46a6603d1fdbabb8da70b8d268213a8
-│                       │       │                   2b90ad14fbd8 
+│                       │       ├ Fingerprint     : sha256:43968b1920cb3bc14fa68ea46dcab05394faf13ccd089b599774
+│                       │       │                   cbb7477cff91 
 │                       │       ├ Title           : systemd: systemd: Privilege escalation via improper access
 │                       │       │                   control in RegisterMachine D-Bus method 
 │                       │       ├ Description     : A flaw was found in systemd. The systemd-machined service
@@ -24718,7 +26013,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-4105              
 │                       │       ├ PublishedDate   : 2026-03-13T19:55:13.673Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T21:18:22.31Z 
-│                       ├ [342] ╭ VulnerabilityID : CVE-2005-2541 
+│                       ├ [384] ╭ VulnerabilityID : CVE-2005-2541 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
@@ -24726,14 +26021,14 @@
 │                       │       │                  ╰ UID : 3e61d273a60c6944 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : will_not_fix 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2005-2541 
-│                       │       ├ Fingerprint     : sha256:480430ad0660c460cce15fa91544851fcd1a2770f36fe9b54fe5
-│                       │       │                   4ec7878b5821 
+│                       │       ├ Fingerprint     : sha256:24e36df3eb53a9193c618454e24c311ee080196b44a6f8c1d84b
+│                       │       │                   2dcc63844253 
 │                       │       ├ Title           : tar: does not properly warn the user when extracting setuid
 │                       │       │                    or setgid files 
 │                       │       ├ Description     : Tar 1.15.1 does not properly warn the user when extracting
@@ -24759,7 +26054,7 @@
 │                       │       │                  ...
 │                       │       ├ PublishedDate   : 2005-08-10T04:00:00Z 
 │                       │       ╰ LastModifiedDate: 2026-04-16T00:27:16.627Z 
-│                       ├ [343] ╭ VulnerabilityID : CVE-2025-64118 
+│                       ├ [385] ╭ VulnerabilityID : CVE-2025-64118 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
@@ -24767,14 +26062,14 @@
 │                       │       │                  ╰ UID : 3e61d273a60c6944 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-64118 
-│                       │       ├ Fingerprint     : sha256:79738bb8608303cf18cd14a94666b4a3fefc860649831797e82a
-│                       │       │                   280d8eef30c3 
+│                       │       ├ Fingerprint     : sha256:dce739095760f86ce896387208146145783d10cb300d239fe786
+│                       │       │                   53aa63336aca 
 │                       │       ├ Title           : node-tar: tar: node-tar: Information disclosure via reading
 │                       │       │                    a truncated tar file 
 │                       │       ├ Description     : node-tar is a Tar for Node.js. In 7.5.1, using .t (aka
@@ -24814,7 +26109,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2025-64118             
 │                       │       ├ PublishedDate   : 2025-10-30T18:15:33.673Z 
 │                       │       ╰ LastModifiedDate: 2026-10-07T22:10:00.217Z 
-│                       ├ [344] ╭ VulnerabilityID : CVE-2026-33056 
+│                       ├ [386] ╭ VulnerabilityID : CVE-2026-33056 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
@@ -24822,14 +26117,14 @@
 │                       │       │                  ╰ UID : 3e61d273a60c6944 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-33056 
-│                       │       ├ Fingerprint     : sha256:01262fc9b838917843fa55c36d53ad3eaf12c0a761399a1a07cf
-│                       │       │                   fa94e6cadc1a 
+│                       │       ├ Fingerprint     : sha256:682635b1be9f714a8b01b35a4e037583c6a39f2fea7f74c9a95f
+│                       │       │                   44d568a6acf6 
 │                       │       ├ Title           : tar-rs: tar-rs: Arbitrary directory permission modification
 │                       │       │                    via crafted tar archive 
 │                       │       ├ Description     : tar-rs is a tar archive reading/writing library for Rust.
@@ -24887,7 +26182,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-33056             
 │                       │       ├ PublishedDate   : 2026-03-20T08:16:11.603Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:36:52.55Z 
-│                       ├ [345] ╭ VulnerabilityID : CVE-2026-53655 
+│                       ├ [387] ╭ VulnerabilityID : CVE-2026-53655 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
@@ -24895,14 +26190,14 @@
 │                       │       │                  ╰ UID : 3e61d273a60c6944 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-53655 
-│                       │       ├ Fingerprint     : sha256:919acefaee35cd0b180b2d4568762eb5974438c05325239aba52
-│                       │       │                   feed998cea28 
+│                       │       ├ Fingerprint     : sha256:b8209a4ad3c21850298483176f125e5f447754934b69404a7a36
+│                       │       │                   40c236231359 
 │                       │       ├ Title           : node-tar: node-tar: File smuggling due to inconsistent tar
 │                       │       │                   archive parsing 
 │                       │       ├ Description     : node-tar is a full-featured Tar for Node.js. Prior to
@@ -24958,7 +26253,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-53655             
 │                       │       ├ PublishedDate   : 2026-06-22T16:16:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [346] ╭ VulnerabilityID : CVE-2026-59871 
+│                       ├ [388] ╭ VulnerabilityID : CVE-2026-59871 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
@@ -24966,14 +26261,14 @@
 │                       │       │                  ╰ UID : 3e61d273a60c6944 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-59871 
-│                       │       ├ Fingerprint     : sha256:18c9b4715726aefcf587a20f333798ce72f7ca502482080a64bc
-│                       │       │                   a9f732ff9f90 
+│                       │       ├ Fingerprint     : sha256:dcc6d742c135d9873f2f40e99251d1795cd94396aa23632fa2b6
+│                       │       │                   3e2c195e2d6d 
 │                       │       ├ Title           : node-tar: node-tar: Denial of Service due to incorrect PAX
 │                       │       │                   path handling 
 │                       │       ├ Description     : node-tar is a tar archive manipulation library for Node.js.
@@ -25018,7 +26313,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-59871             
 │                       │       ├ PublishedDate   : 2026-07-08T16:16:33.723Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T20:10:00.147Z 
-│                       ├ [347] ╭ VulnerabilityID : CVE-2026-59875 
+│                       ├ [389] ╭ VulnerabilityID : CVE-2026-59875 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
@@ -25026,14 +26321,14 @@
 │                       │       │                  ╰ UID : 3e61d273a60c6944 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-59875 
-│                       │       ├ Fingerprint     : sha256:77389de46400e78c159173c838c43c9575a5e58326735642ef66
-│                       │       │                   a27d028de9b1 
+│                       │       ├ Fingerprint     : sha256:369d32be9e378f8b6dc160cefbbff4dabda501d6974ed30a5d80
+│                       │       │                   24829101ee1b 
 │                       │       ├ Title           : node-tar: node-tar: Denial of Service via crafted archive
 │                       │       │                   with NUL bytes in metadata 
 │                       │       ├ Description     : node-tar is a tar archive manipulation library for Node.js.
@@ -25072,7 +26367,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-59875             
 │                       │       ├ PublishedDate   : 2026-07-08T16:16:34.107Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T17:10:00.197Z 
-│                       ├ [348] ╭ VulnerabilityID : CVE-2023-39804 
+│                       ├ [390] ╭ VulnerabilityID : CVE-2023-39804 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
@@ -25080,14 +26375,14 @@
 │                       │       │                  ╰ UID : 3e61d273a60c6944 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                       │       │                  │         4c8da6e376eedfb912664 
-│                       │       │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                       │       │                            3b057585ff00f415037ce 
+│                       │       ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                       │       │                  │         841e28c0ab5ba559282c3 
+│                       │       │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                       │       │                            b1af21992319a68cb3144 
 │                       │       ├ SeveritySource  : redhat 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2023-39804 
-│                       │       ├ Fingerprint     : sha256:d8a8974e4de826b897b1a01b46088c6b3320533379641c2e5836
-│                       │       │                   70645e390134 
+│                       │       ├ Fingerprint     : sha256:23557808c297874145377ae4a1dc27724245ab5f105a9ca60fef
+│                       │       │                   76f5d74c2ac5 
 │                       │       ├ Title           : tar: Incorrectly handled extension attributes in PAX
 │                       │       │                   archives can lead to a crash 
 │                       │       ├ Description     : In GNU tar before 1.35, mishandled extension attributes in
@@ -25123,7 +26418,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2023-39804             
 │                       │       ├ PublishedDate   : 2024-03-27T04:15:08.897Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T06:12:52.757Z 
-│                       ╰ [349] ╭ VulnerabilityID : CVE-2026-27171 
+│                       ╰ [391] ╭ VulnerabilityID : CVE-2026-27171 
 │                               ├ PkgID           : zlib@1.2.11-40.el9.x86_64 
 │                               ├ PkgName         : zlib 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/zlib@1.2.11-40.el9?arch=x86_64&distro
@@ -25131,14 +26426,14 @@
 │                               │                  ╰ UID : 33b89ca21eff91d1 
 │                               ├ InstalledVersion: 1.2.11-40.el9 
 │                               ├ Status          : affected 
-│                               ├ Layer            ╭ Digest: sha256:7cfd22b3d3d63669a3a93db1fab744efb5bf6a7a4d5
-│                               │                  │         4c8da6e376eedfb912664 
-│                               │                  ╰ DiffID: sha256:ea4709b95027ff7634857986d83d993bbf8cd8509e7
-│                               │                            3b057585ff00f415037ce 
+│                               ├ Layer            ╭ Digest: sha256:3e4475f2b67c400835612da7f7426b016fbe655fd46
+│                               │                  │         841e28c0ab5ba559282c3 
+│                               │                  ╰ DiffID: sha256:703daad4d99c7c46b638a3005a3b74406075a01771a
+│                               │                            b1af21992319a68cb3144 
 │                               ├ SeveritySource  : redhat 
 │                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-27171 
-│                               ├ Fingerprint     : sha256:1a40fe9b0f413fd72b6f7f0c49316629c91d7c5dd71fe497b6f6
-│                               │                   97ddc1cd1c6f 
+│                               ├ Fingerprint     : sha256:9cbb5e484c49ad063068740c518b45fdb6e3b0e867c0ffa4a949
+│                               │                   046acb8a4a5c 
 │                               ├ Title           : zlib: zlib: Denial of Service via infinite loop in CRC32
 │                               │                   combine functions 
 │                               ├ Description     : zlib before 1.3.2 allows CPU consumption via
