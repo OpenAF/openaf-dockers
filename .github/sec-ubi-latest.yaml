@@ -1533,6 +1533,200 @@
     - https://www.cve.org/CVERecord?id=CVE-2025-14017
     PublishedDate: '2026-01-08T10:15:45.667Z'
     LastModifiedDate: '2026-09-15T07:16:23.753Z'
+  - VulnerabilityID: CVE-2026-111480
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+    Fingerprint: sha256:730087e5f2988512d3f26ab61cf036a6ea9ef82be03202c3e5039be151415ba1
+    Title: 'curl: curl_easy_pause UAF from within callback - #653'
+    Description: A flaw was found in curl. Calling the curl_easy_pause function from within an application callback triggers a use-after-free (UAF) condition, where the system attempts to access memory that has already been released. An attacker capable of influencing application callback execution could exploit this issue to crash the application, causing a denial of service.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111480
+    - https://curl.se/docs/CVE-2026-111480.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111480
+    - https://www.cve.org/CVERecord?id=CVE-2026-111480
+  - VulnerabilityID: CVE-2026-111483
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111483
+    Fingerprint: sha256:ec334f4b9547c380dac4111e635ac12952e0ea5c94c411d63b969f3e63f3ddd5
+    Title: 'curl: GnuTLS accepts non-successful OCSP staples'
+    Description: A flaw was found in curl when built with the GnuTLS library backend. When certificate status checking is enabled, a malicious server presenting a revoked certificate can staple an invalid Online Certificate Status Protocol (OCSP) response. Because curl fails to verify the status inside the response, it accepts the revoked certificate and completes the data transfer.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111483
+    - https://curl.se/docs/CVE-2026-111483.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111483
+    - https://www.cve.org/CVERecord?id=CVE-2026-111483
+  - VulnerabilityID: CVE-2026-111484
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111484
+    Fingerprint: sha256:a54c9076d170b30077d52d137c2b39ce8d3d096c0ef1759b2bea13bcf7335578
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+  - VulnerabilityID: CVE-2026-111878
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+    Fingerprint: sha256:cdcbd64f12976b3ef646e5e342d5c58d31e3efb1ac94567f75f92d744eb3e918
+    Title: OpenSSL provider UAF on TLS shutdown
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111878.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111878
+  - VulnerabilityID: CVE-2026-111952
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
+    Fingerprint: sha256:de6882101cf873ed8864c5e4cf1b04343d24a321df29370274cf6c4ac382ad11
+    Title: OpenSSL provider use-after-free again
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111952.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111952
+  - VulnerabilityID: CVE-2026-111954
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
+    Fingerprint: sha256:db1c80ea8c56f91c208385d0759fec45fc79acb8922af87b1724f6184f9b86c8
+    Title: upload reader failed redirect UAF
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111954.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111954
+  - VulnerabilityID: CVE-2026-115528
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115528
+    Fingerprint: sha256:12b49662ae6e308b2237e802d304e9b8331e7068825e9a62c0a98b77baf12e5f
+    Title: 'curl: wolfSSL TLS connect without cert'
+    Description: A flaw was found in curl. When built against the wolfSSL library, curl incorrectly completes Transport Layer Security (TLS) handshakes with servers that present no digital certificate. A remote attacker conducting a man-in-the-middle attack could exploit this vulnerability to intercept or tamper with encrypted network traffic without triggering security warnings.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-115528
+    - https://curl.se/docs/CVE-2026-115528.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115528
+    - https://www.cve.org/CVERecord?id=CVE-2026-115528
+  - VulnerabilityID: CVE-2026-125700
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
+    Fingerprint: sha256:be4f55c324371f7dda490066e71a234182a2f54e666c2cdef2ecccafc0f2f153
+    Title: borrowed header list duphandle UAF
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-125700.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-125700
   - VulnerabilityID: CVE-2026-19931
     PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
     PkgName: curl-minimal
@@ -2200,6 +2394,228 @@
     - https://www.cve.org/CVERecord?id=CVE-2025-15224
     PublishedDate: '2026-01-08T10:15:47.207Z'
     LastModifiedDate: '2026-10-14T19:10:00.297Z'
+  - VulnerabilityID: CVE-2026-111481
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
+    Fingerprint: sha256:277910a31b065b804075ef1610f428b1187db61ee001f169a95bcb83beb00def
+    Title: 'curl: server-set cookie still aborts cookie jar load - #654'
+    Description: A flaw was found in curl. A remote HTTP (Hypertext Transfer Protocol) server can supply an excessively long cookie name and value, causing curl to save a record in its cookie storage file that exceeds line-length parsing limits. Consequently, subsequent curl operations reading from that cookie storage file prematurely stop parsing and ignore all remaining valid cookies. This can result in unexpected session or authentication failures for applications that rely on saved cookies.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111481
+    - https://curl.se/docs/CVE-2026-111481.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111481
+    - https://www.cve.org/CVERecord?id=CVE-2026-111481
+  - VulnerabilityID: CVE-2026-111482
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111482
+    Fingerprint: sha256:5508a148ffe664d084a2c5ab7691b999228b1175cb807efbcd70e600d87eb6f4
+    Title: 'curl: libssh2 known hosts prefix match'
+    Description: A flaw was found in curl when compiled with libssh2. When performing transfers using Secure File Transfer Protocol (SFTP) or Secure Copy Protocol (SCP), the host verification logic compares target host names against trusted entries using prefix matching rather than an exact match. This issue allows a remote attacker to impersonate a trusted server and trick curl into accepting unauthorized connections.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111482
+    - https://curl.se/docs/CVE-2026-111482.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111482
+    - https://www.cve.org/CVERecord?id=CVE-2026-111482
+  - VulnerabilityID: CVE-2026-111950
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+    Fingerprint: sha256:67be53114d4935d14b8e47dcad8fdd5d526d006e09eb8bef4875dda77861bf18
+    Title: TLS session cache diff scheme reuse
+    Description: '[Unknown description]'
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111950.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111950
+  - VulnerabilityID: CVE-2026-111951
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
+    Fingerprint: sha256:417eefa1054795796f23b9a1477106f53c8265eec185ca106fbd6ef2775ef4c6
+    Title: curl -OJ truncate without filename
+    Description: '[Unknown description]'
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111951.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111951
+  - VulnerabilityID: CVE-2026-111953
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111953
+    Fingerprint: sha256:76732cbda0f671dcd1909130da052a86fe9a1a46d69595a5e9da1adf86449afd
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+  - VulnerabilityID: CVE-2026-115529
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115529
+    Fingerprint: sha256:d84235d96150c21c453452a7fa28dad3edbb9b37e24a5a770221f3e1d34cfa94
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+  - VulnerabilityID: CVE-2026-124333
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
+    Fingerprint: sha256:6f4a42cbdd35e6f09c265986c349a7954530d028a40e3056ce212be12f94fa97
+    Title: pinning bypass with TLS early data
+    Description: '[Unknown description]'
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124333.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124333
+  - VulnerabilityID: CVE-2026-124334
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
+    Fingerprint: sha256:185073c8deb2624c98639ac8d530fbb0bd90b7d873ff7364efb5e42a6be83d5a
+    Title: SCP upload failure ignored
+    Description: '[Unknown description]'
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124334.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124334
+  - VulnerabilityID: CVE-2026-124335
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124335
+    Fingerprint: sha256:5a792094d2f05ef90a844ff6639a06761d9e9887fae4e2b0b8d941907f04ad39
+    Title: schannel refcount UAF
+    Description: In Schannel builds of libcurl, multi-threaded applications that share the TLS session cache between threads can hit a heap use-after-free, and later a double free.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+  - VulnerabilityID: CVE-2026-125701
+    PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: curl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 83c0634883b6c6b0
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125701
+    Fingerprint: sha256:8798c7787773fc760fd862bbb59e8c4db5e56d80677d26f5db6b890430471822
+    Title: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin
+    Description: A malicious HTTPS origin can unexpectedly receive the username and password a curl user has configured for their HTTPS proxy. This only happens when curl reaches that origin over HTTP/3 through an HTTP/2 proxy.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
   - VulnerabilityID: CVE-2026-18924
     PkgID: curl-minimal@7.76.1-44.el9_9.1.x86_64
     PkgName: curl-minimal
@@ -2878,7 +3294,9 @@
     CweIDs:
     - CWE-345
     VendorSeverity:
+      alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       ubuntu: 3
     CVSS:
@@ -2888,9 +3306,14 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:111889
     - https://access.redhat.com/errata/RHSA-2026:112763
+    - https://access.redhat.com/errata/RHSA-2026:113916
     - https://access.redhat.com/security/cve/CVE-2026-143951
+    - https://bugzilla.redhat.com/2592478
     - https://bugzilla.redhat.com/show_bug.cgi?id=2592478
+    - https://errata.almalinux.org/9/ALSA-2026-113916.html
     - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+    - https://linux.oracle.com/cve/CVE-2026-143951.html
+    - https://linux.oracle.com/errata/ELSA-2026-113918.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-143951
     - https://ubuntu.com/security/notices/USN-9728-1
     - https://ubuntu.com/security/notices/USN-9728-2
@@ -4548,6 +4971,43 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:46.107Z'
     LastModifiedDate: '2026-12-03T22:17:28.257Z'
+  - VulnerabilityID: CVE-2026-148716
+    PkgID: glibc@2.34-290.el9_9.x86_64
+    PkgName: glibc
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9?arch=x86_64&distro=redhat-9.9
+      UID: 9b8ae572f488141c
+    InstalledVersion: 2.34-290.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148716
+    Fingerprint: sha256:beced2e416fbcac4f34d760e6d0d76c3e10c0305f5aa4f30bf70d8f51fa61ff7
+    Title: 'glibc: glibc: Denial of Service via malformed DNS response handling'
+    Description: |-
+      An application processing a crafted response from a compromised DNS server with RES_NOAAAA set in the GNU C Library versions 2.36 or later may potentially crash due to a read beyond buffer bounds.
+
+      The __res_noaaaa internal function assumes a well formed DNS response and when it does not receive one, it fails to set its input `result` length variable, leaving it uninitialized.  Subsequently, result processing internal routines may assume an incorrect response buffer length due to that variable being either uninitialized or stale and potentially read beyond the response buffer.  Information from these reads is not user-available, so the worst case impact is an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:L
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/12/4
+    - https://access.redhat.com/security/cve/CVE-2026-148716
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-148716
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148716
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037;hb=HEAD
+    - https://www.cve.org/CVERecord?id=CVE-2026-148716
+    PublishedDate: '2026-12-11T22:18:18.61Z'
+    LastModifiedDate: '2026-12-12T07:17:42.817Z'
   - VulnerabilityID: CVE-2026-84243
     VendorIDs:
     - RHSA-2026:110819
@@ -4946,6 +5406,43 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:46.107Z'
     LastModifiedDate: '2026-12-03T22:17:28.257Z'
+  - VulnerabilityID: CVE-2026-148716
+    PkgID: glibc-common@2.34-290.el9_9.x86_64
+    PkgName: glibc-common
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9?arch=x86_64&distro=redhat-9.9
+      UID: 4559b281b766ce96
+    InstalledVersion: 2.34-290.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148716
+    Fingerprint: sha256:6b2a5336049b1fc5db6ae7a4699aff3c3f63727ff90d32fe295b77c60b397419
+    Title: 'glibc: glibc: Denial of Service via malformed DNS response handling'
+    Description: |-
+      An application processing a crafted response from a compromised DNS server with RES_NOAAAA set in the GNU C Library versions 2.36 or later may potentially crash due to a read beyond buffer bounds.
+
+      The __res_noaaaa internal function assumes a well formed DNS response and when it does not receive one, it fails to set its input `result` length variable, leaving it uninitialized.  Subsequently, result processing internal routines may assume an incorrect response buffer length due to that variable being either uninitialized or stale and potentially read beyond the response buffer.  Information from these reads is not user-available, so the worst case impact is an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:L
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/12/4
+    - https://access.redhat.com/security/cve/CVE-2026-148716
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-148716
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148716
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037;hb=HEAD
+    - https://www.cve.org/CVERecord?id=CVE-2026-148716
+    PublishedDate: '2026-12-11T22:18:18.61Z'
+    LastModifiedDate: '2026-12-12T07:17:42.817Z'
   - VulnerabilityID: CVE-2026-84243
     VendorIDs:
     - RHSA-2026:110819
@@ -5344,6 +5841,43 @@
     - https://www.openwall.com/lists/oss-security/2026/11/17/32
     PublishedDate: '2026-11-17T23:17:46.107Z'
     LastModifiedDate: '2026-12-03T22:17:28.257Z'
+  - VulnerabilityID: CVE-2026-148716
+    PkgID: glibc-minimal-langpack@2.34-290.el9_9.x86_64
+    PkgName: glibc-minimal-langpack
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9?arch=x86_64&distro=redhat-9.9
+      UID: d856ff84772fed78
+    InstalledVersion: 2.34-290.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148716
+    Fingerprint: sha256:1c0f2a804997e052d7c07883b0c5da5c6c8bc90072fe2fdae502b15f31144e33
+    Title: 'glibc: glibc: Denial of Service via malformed DNS response handling'
+    Description: |-
+      An application processing a crafted response from a compromised DNS server with RES_NOAAAA set in the GNU C Library versions 2.36 or later may potentially crash due to a read beyond buffer bounds.
+
+      The __res_noaaaa internal function assumes a well formed DNS response and when it does not receive one, it fails to set its input `result` length variable, leaving it uninitialized.  Subsequently, result processing internal routines may assume an incorrect response buffer length due to that variable being either uninitialized or stale and potentially read beyond the response buffer.  Information from these reads is not user-available, so the worst case impact is an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:L
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/12/4
+    - https://access.redhat.com/security/cve/CVE-2026-148716
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-148716
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148716
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037;hb=HEAD
+    - https://www.cve.org/CVERecord?id=CVE-2026-148716
+    PublishedDate: '2026-12-11T22:18:18.61Z'
+    LastModifiedDate: '2026-12-12T07:17:42.817Z'
   - VulnerabilityID: CVE-2026-84243
     VendorIDs:
     - RHSA-2026:110819
@@ -7089,6 +7623,7 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2554209
     - https://github.com/libarchive/libarchive/pull/3318
     - https://nvd.nist.gov/vuln/detail/CVE-2026-17591
+    - https://ubuntu.com/security/notices/USN-9761-1
     - https://www.cve.org/CVERecord?id=CVE-2026-17591
     PublishedDate: '2026-10-16T23:17:01.42Z'
     LastModifiedDate: '2026-11-25T16:17:49.38Z'
@@ -7296,6 +7831,200 @@
     - https://www.cve.org/CVERecord?id=CVE-2025-14017
     PublishedDate: '2026-01-08T10:15:45.667Z'
     LastModifiedDate: '2026-09-15T07:16:23.753Z'
+  - VulnerabilityID: CVE-2026-111480
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+    Fingerprint: sha256:1e8b170d28c63f7919e2e0de29abd6b8749e97f349e8a9b34c6d8a443a8eb344
+    Title: 'curl: curl_easy_pause UAF from within callback - #653'
+    Description: A flaw was found in curl. Calling the curl_easy_pause function from within an application callback triggers a use-after-free (UAF) condition, where the system attempts to access memory that has already been released. An attacker capable of influencing application callback execution could exploit this issue to crash the application, causing a denial of service.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111480
+    - https://curl.se/docs/CVE-2026-111480.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111480
+    - https://www.cve.org/CVERecord?id=CVE-2026-111480
+  - VulnerabilityID: CVE-2026-111483
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111483
+    Fingerprint: sha256:12d91c947e3a9be85ff34c52e9b6168da00ed56a999ea4f6eece60dd90a888a8
+    Title: 'curl: GnuTLS accepts non-successful OCSP staples'
+    Description: A flaw was found in curl when built with the GnuTLS library backend. When certificate status checking is enabled, a malicious server presenting a revoked certificate can staple an invalid Online Certificate Status Protocol (OCSP) response. Because curl fails to verify the status inside the response, it accepts the revoked certificate and completes the data transfer.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111483
+    - https://curl.se/docs/CVE-2026-111483.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111483
+    - https://www.cve.org/CVERecord?id=CVE-2026-111483
+  - VulnerabilityID: CVE-2026-111484
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111484
+    Fingerprint: sha256:6b2dc886cfb9b80cc1ff3ce9f69519c4d5a99090ef4818f6b32ad08da59dd919
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+  - VulnerabilityID: CVE-2026-111878
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+    Fingerprint: sha256:8017da120af3044f953d7592c96c5f967180ca4d1d2c54687cad47ee1932d1c5
+    Title: OpenSSL provider UAF on TLS shutdown
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111878.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111878
+  - VulnerabilityID: CVE-2026-111952
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
+    Fingerprint: sha256:ffc8d9e2191095fd2746b1f4175e1a7f607d85f612b6f1dedfb8a770616f82ac
+    Title: OpenSSL provider use-after-free again
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111952.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111952
+  - VulnerabilityID: CVE-2026-111954
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
+    Fingerprint: sha256:8129f99738f857541f24e71c8fb02072935efa75075a0ee12c39ac6d16992363
+    Title: upload reader failed redirect UAF
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111954.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111954
+  - VulnerabilityID: CVE-2026-115528
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115528
+    Fingerprint: sha256:832baf5eb6e2b63859c04f9e5827f9c537da71e315693ccc8bb980d298a59630
+    Title: 'curl: wolfSSL TLS connect without cert'
+    Description: A flaw was found in curl. When built against the wolfSSL library, curl incorrectly completes Transport Layer Security (TLS) handshakes with servers that present no digital certificate. A remote attacker conducting a man-in-the-middle attack could exploit this vulnerability to intercept or tamper with encrypted network traffic without triggering security warnings.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-115528
+    - https://curl.se/docs/CVE-2026-115528.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115528
+    - https://www.cve.org/CVERecord?id=CVE-2026-115528
+  - VulnerabilityID: CVE-2026-125700
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
+    Fingerprint: sha256:02cb91197e81764e9217ad249fc0260df8ea0b864cf5409cbdf47fcc5c502899
+    Title: borrowed header list duphandle UAF
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-125700.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-125700
   - VulnerabilityID: CVE-2026-19931
     PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
     PkgName: libcurl-minimal
@@ -7963,6 +8692,228 @@
     - https://www.cve.org/CVERecord?id=CVE-2025-15224
     PublishedDate: '2026-01-08T10:15:47.207Z'
     LastModifiedDate: '2026-10-14T19:10:00.297Z'
+  - VulnerabilityID: CVE-2026-111481
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
+    Fingerprint: sha256:d7dd53691020519800b245c12a12eaf38fb425bf0ae98dac6f8619c456abf8fc
+    Title: 'curl: server-set cookie still aborts cookie jar load - #654'
+    Description: A flaw was found in curl. A remote HTTP (Hypertext Transfer Protocol) server can supply an excessively long cookie name and value, causing curl to save a record in its cookie storage file that exceeds line-length parsing limits. Consequently, subsequent curl operations reading from that cookie storage file prematurely stop parsing and ignore all remaining valid cookies. This can result in unexpected session or authentication failures for applications that rely on saved cookies.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111481
+    - https://curl.se/docs/CVE-2026-111481.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111481
+    - https://www.cve.org/CVERecord?id=CVE-2026-111481
+  - VulnerabilityID: CVE-2026-111482
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111482
+    Fingerprint: sha256:073a2bcceea14e50dd097e205d5c5f37629a03ddd3e858c3793e582b01fef92d
+    Title: 'curl: libssh2 known hosts prefix match'
+    Description: A flaw was found in curl when compiled with libssh2. When performing transfers using Secure File Transfer Protocol (SFTP) or Secure Copy Protocol (SCP), the host verification logic compares target host names against trusted entries using prefix matching rather than an exact match. This issue allows a remote attacker to impersonate a trusted server and trick curl into accepting unauthorized connections.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111482
+    - https://curl.se/docs/CVE-2026-111482.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111482
+    - https://www.cve.org/CVERecord?id=CVE-2026-111482
+  - VulnerabilityID: CVE-2026-111950
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+    Fingerprint: sha256:dc091311e110a83663f67f957d2b543792c618549ddad59c495072d50d018f05
+    Title: TLS session cache diff scheme reuse
+    Description: '[Unknown description]'
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111950.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111950
+  - VulnerabilityID: CVE-2026-111951
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
+    Fingerprint: sha256:3cc818e42aadd7a44fb4520b56cd6e6f2f4dbe8f2bf2efbb12b3398a6f8903f6
+    Title: curl -OJ truncate without filename
+    Description: '[Unknown description]'
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111951.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111951
+  - VulnerabilityID: CVE-2026-111953
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111953
+    Fingerprint: sha256:2775b69062acabe8f1bd0f07381ffe7745d22771213a64c012ed7d67fedd4658
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+  - VulnerabilityID: CVE-2026-115529
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115529
+    Fingerprint: sha256:0d4ba8e3b0150d637be91c0f7ec44b6c511f82d8123c09cbdd92b5a5f1caaf53
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+  - VulnerabilityID: CVE-2026-124333
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
+    Fingerprint: sha256:55b72dbe967766c0a14c1e4be9a607780c300c3d01d86cbdf012fe6d698169ab
+    Title: pinning bypass with TLS early data
+    Description: '[Unknown description]'
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124333.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124333
+  - VulnerabilityID: CVE-2026-124334
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
+    Fingerprint: sha256:80d29e754b5f287d985c2727ae8809337c75c0e20a98661a0904fd86edf4779f
+    Title: SCP upload failure ignored
+    Description: '[Unknown description]'
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124334.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124334
+  - VulnerabilityID: CVE-2026-124335
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124335
+    Fingerprint: sha256:3b02cd26a7a9f9f571200f1b1967832d90f250dfb2706b2f67a998b6356ab125
+    Title: schannel refcount UAF
+    Description: In Schannel builds of libcurl, multi-threaded applications that share the TLS session cache between threads can hit a heap use-after-free, and later a double free.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+  - VulnerabilityID: CVE-2026-125701
+    PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
+    PkgName: libcurl-minimal
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arch=x86_64&distro=redhat-9.9
+      UID: 4380f2443a08f507
+    InstalledVersion: 7.76.1-44.el9_9.1
+    Status: affected
+    Layer:
+      Digest: sha256:137a685996b12c0e864d1a48565be2c513551d0ef17c2ff52ec9c685e2e79bec
+      DiffID: sha256:612a748860498b3b9374e14e55af01f985d1d2cb74f2a3e0656c5608d08efe32
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125701
+    Fingerprint: sha256:112f7da37c5b0fe9a0d02c61baf19fb4dcb7fbd9e5028a7240b6bda625d0256c
+    Title: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin
+    Description: A malicious HTTPS origin can unexpectedly receive the username and password a curl user has configured for their HTTPS proxy. This only happens when curl reaches that origin over HTTP/3 through an HTTP/2 proxy.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
   - VulnerabilityID: CVE-2026-18924
     PkgID: libcurl-minimal@7.76.1-44.el9_9.1.x86_64
     PkgName: libcurl-minimal
@@ -9086,7 +10037,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-149375
     - https://www.cve.org/CVERecord?id=CVE-2026-149375
     PublishedDate: '2026-12-10T16:17:41.913Z'
-    LastModifiedDate: '2026-12-10T19:21:37.097Z'
+    LastModifiedDate: '2026-12-14T15:18:04.353Z'
   - VulnerabilityID: CVE-2026-27456
     PkgID: libsmartcols@2.37.4-28.el9_9.1.x86_64
     PkgName: libsmartcols
@@ -22901,6 +23852,7 @@
     - https://access.redhat.com/errata/RHSA-2026:111400
     - https://access.redhat.com/errata/RHSA-2026:112727
     - https://access.redhat.com/errata/RHSA-2026:112781
+    - https://access.redhat.com/errata/RHSA-2026:113932
     - https://access.redhat.com/security/cve/CVE-2026-95519
     - https://bugzilla.redhat.com/2470977
     - https://bugzilla.redhat.com/2537809
@@ -22922,7 +23874,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95519
     - https://www.cve.org/CVERecord?id=CVE-2026-95519
     PublishedDate: '2026-09-24T14:18:20.153Z'
-    LastModifiedDate: '2026-12-11T03:20:28.347Z'
+    LastModifiedDate: '2026-12-14T05:19:39Z'
   - VulnerabilityID: CVE-2026-95520
     VendorIDs:
     - RHSA-2026:111400
@@ -23020,6 +23972,7 @@
     - https://access.redhat.com/errata/RHSA-2026:111400
     - https://access.redhat.com/errata/RHSA-2026:112727
     - https://access.redhat.com/errata/RHSA-2026:112781
+    - https://access.redhat.com/errata/RHSA-2026:113932
     - https://access.redhat.com/security/cve/CVE-2026-95521
     - https://bugzilla.redhat.com/2470977
     - https://bugzilla.redhat.com/2537809
@@ -23041,7 +23994,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95521
     - https://www.cve.org/CVERecord?id=CVE-2026-95521
     PublishedDate: '2026-09-24T14:18:20.29Z'
-    LastModifiedDate: '2026-12-11T03:20:28.927Z'
+    LastModifiedDate: '2026-12-14T05:19:40.813Z'
   - VulnerabilityID: CVE-2026-44605
     PkgID: rpm@4.16.1.3-43.el9_9.x86_64
     PkgName: rpm
@@ -23173,6 +24126,7 @@
     - https://access.redhat.com/errata/RHSA-2026:111400
     - https://access.redhat.com/errata/RHSA-2026:112727
     - https://access.redhat.com/errata/RHSA-2026:112781
+    - https://access.redhat.com/errata/RHSA-2026:113932
     - https://access.redhat.com/security/cve/CVE-2026-95519
     - https://bugzilla.redhat.com/2470977
     - https://bugzilla.redhat.com/2537809
@@ -23194,7 +24148,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95519
     - https://www.cve.org/CVERecord?id=CVE-2026-95519
     PublishedDate: '2026-09-24T14:18:20.153Z'
-    LastModifiedDate: '2026-12-11T03:20:28.347Z'
+    LastModifiedDate: '2026-12-14T05:19:39Z'
   - VulnerabilityID: CVE-2026-95520
     VendorIDs:
     - RHSA-2026:111400
@@ -23292,6 +24246,7 @@
     - https://access.redhat.com/errata/RHSA-2026:111400
     - https://access.redhat.com/errata/RHSA-2026:112727
     - https://access.redhat.com/errata/RHSA-2026:112781
+    - https://access.redhat.com/errata/RHSA-2026:113932
     - https://access.redhat.com/security/cve/CVE-2026-95521
     - https://bugzilla.redhat.com/2470977
     - https://bugzilla.redhat.com/2537809
@@ -23313,7 +24268,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95521
     - https://www.cve.org/CVERecord?id=CVE-2026-95521
     PublishedDate: '2026-09-24T14:18:20.29Z'
-    LastModifiedDate: '2026-12-11T03:20:28.927Z'
+    LastModifiedDate: '2026-12-14T05:19:40.813Z'
   - VulnerabilityID: CVE-2026-44605
     PkgID: rpm-libs@4.16.1.3-43.el9_9.x86_64
     PkgName: rpm-libs
