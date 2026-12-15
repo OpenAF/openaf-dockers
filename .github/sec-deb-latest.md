@@ -520,9 +520,11 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-345
-│                       │       ├ VendorSeverity   ╭ amazon: 3 
-│                       │       │                  ├ redhat: 3 
-│                       │       │                  ╰ ubuntu: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 3 
+│                       │       │                  ╰ ubuntu     : 3 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:
 │                       │       │                           │           H/A:H 
 │                       │       │                           ╰ V3Score : 8.8 
@@ -530,9 +532,14 @@
 │                       │       │                  ─────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:111889        
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:112763        
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:113916        
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-143951   
+│                       │       │                  https://bugzilla.redhat.com/2592478                      
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2592478      
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-113916.html     
 │                       │       │                  https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-143951.html        
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-113918.html    
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-143951         
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-1           
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-2           
@@ -788,9 +795,11 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-345
-│                       │       ├ VendorSeverity   ╭ amazon: 3 
-│                       │       │                  ├ redhat: 3 
-│                       │       │                  ╰ ubuntu: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 3 
+│                       │       │                  ╰ ubuntu     : 3 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:
 │                       │       │                           │           H/A:H 
 │                       │       │                           ╰ V3Score : 8.8 
@@ -798,9 +807,14 @@
 │                       │       │                  ─────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:111889        
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:112763        
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:113916        
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-143951   
+│                       │       │                  https://bugzilla.redhat.com/2592478                      
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2592478      
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-113916.html     
 │                       │       │                  https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-143951.html        
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-113918.html    
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-143951         
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-1           
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-2           
@@ -1056,9 +1070,11 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-345
-│                       │       ├ VendorSeverity   ╭ amazon: 3 
-│                       │       │                  ├ redhat: 3 
-│                       │       │                  ╰ ubuntu: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 3 
+│                       │       │                  ╰ ubuntu     : 3 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:
 │                       │       │                           │           H/A:H 
 │                       │       │                           ╰ V3Score : 8.8 
@@ -1066,9 +1082,14 @@
 │                       │       │                  ─────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:111889        
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:112763        
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:113916        
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-143951   
+│                       │       │                  https://bugzilla.redhat.com/2592478                      
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2592478      
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-113916.html     
 │                       │       │                  https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-143951.html        
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-113918.html    
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-143951         
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-1           
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-2           
@@ -1324,9 +1345,11 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-345
-│                       │       ├ VendorSeverity   ╭ amazon: 3 
-│                       │       │                  ├ redhat: 3 
-│                       │       │                  ╰ ubuntu: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 3 
+│                       │       │                  ╰ ubuntu     : 3 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:
 │                       │       │                           │           H/A:H 
 │                       │       │                           ╰ V3Score : 8.8 
@@ -1334,9 +1357,14 @@
 │                       │       │                  ─────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:111889        
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:112763        
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:113916        
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-143951   
+│                       │       │                  https://bugzilla.redhat.com/2592478                      
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2592478      
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-113916.html     
 │                       │       │                  https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-143951.html        
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-113918.html    
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-143951         
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-1           
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-2           
@@ -7118,9 +7146,11 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-345
-│                       │       ├ VendorSeverity   ╭ amazon: 3 
-│                       │       │                  ├ redhat: 3 
-│                       │       │                  ╰ ubuntu: 3 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 3 
+│                       │       │                  ╰ ubuntu     : 3 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:
 │                       │       │                           │           H/A:H 
 │                       │       │                           ╰ V3Score : 8.8 
@@ -7128,9 +7158,14 @@
 │                       │       │                  ─────────────────────────────────────────────────────────
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:111889        
 │                       │       │                  https://access.redhat.com/errata/RHSA-2026:112763        
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:113916        
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-143951   
+│                       │       │                  https://bugzilla.redhat.com/2592478                      
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2592478      
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-113916.html     
 │                       │       │                  https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+│                       │       │                  https://linux.oracle.com/cve/CVE-2026-143951.html        
+│                       │       │                  https://linux.oracle.com/errata/ELSA-2026-113918.html    
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-143951         
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-1           
 │                       │       │                  https://ubuntu.com/security/notices/USN-9728-2           
@@ -26075,7 +26110,111 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-15534             
 │                       │       ├ PublishedDate   : 2026-08-09T18:16:42.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [213] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [213] ╭ VulnerabilityID : CVE-2026-149763 
+│                       │       ├ PkgID           : sudo@1.9.17p2-7ubuntu5 
+│                       │       ├ PkgName         : sudo 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&dis
+│                       │       │                  │       tro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 3d9685d0aac54907 
+│                       │       ├ InstalledVersion: 1.9.17p2-7ubuntu5 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:9ea411903c4951fcba22656d798b0c316e04b60bd63
+│                       │       │                  │         f2cb5e7c4bffa299c7c20 
+│                       │       │                  ╰ DiffID: sha256:e73f6e7e1074bd9e83bceb7eb297ec05746f6545292
+│                       │       │                            727efbe3050cd3bca10d2 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-149763 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:059e1339b879e2e66fd45561dd591b27462320c0eea0be060193
+│                       │       │                   92f3d9b66258 
+│                       │       ├ Title           : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulner ... 
+│                       │       ├ Description     : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulnerability in sudo_logsrvd that allows
+│                       │       │                   unauthenticated remote attackers to crash the log server
+│                       │       │                   via a RestartMessage. Attackers can obtain a log_id,
+│                       │       │                   reconnect with a RestartMessage and ExitMessage to trigger
+│                       │       │                   do_syslog_sudo() NULL dereferences, dropping sessions and
+│                       │       │                   blocking sudo clients. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-476
+│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ References       ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       │                  ...
+│                       │       ├ PublishedDate   : 2026-12-10T19:21:45.38Z 
+│                       │       ╰ LastModifiedDate: 2026-12-11T17:16:44.043Z 
+│                       ├ [214] ╭ VulnerabilityID : CVE-2026-150135 
+│                       │       ├ PkgID           : sudo@1.9.17p2-7ubuntu5 
+│                       │       ├ PkgName         : sudo 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&dis
+│                       │       │                  │       tro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 3d9685d0aac54907 
+│                       │       ├ InstalledVersion: 1.9.17p2-7ubuntu5 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:9ea411903c4951fcba22656d798b0c316e04b60bd63
+│                       │       │                  │         f2cb5e7c4bffa299c7c20 
+│                       │       │                  ╰ DiffID: sha256:e73f6e7e1074bd9e83bceb7eb297ec05746f6545292
+│                       │       │                            727efbe3050cd3bca10d2 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-150135 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:1a41bafcf595615fb1466cede6120f61ca2500fd04de20b65f59
+│                       │       │                   6939ab8f407d 
+│                       │       ├ Title           : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulner ... 
+│                       │       ├ Description     : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulnerability in sudo_logsrvd that allows
+│                       │       │                   unauthenticated remote attackers to crash the log server.
+│                       │       │                   Attackers can send an AlertMessage followed by two
+│                       │       │                   AcceptMessages, or an AcceptMessage and RejectMessage, on
+│                       │       │                   one connection to trigger strdup on a NULL iolog_path,
+│                       │       │                   stopping central sudo log collection. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-476
+│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ References                                                                    
+│                       │       │                  ─────────────────────────────────────────────────────────────
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/l
+│                       │       │                  ogsrvd.c#L611-L627                                           
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/l
+│                       │       │                  ogsrvd_local.c#L211-L214                                     
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/l
+│                       │       │                  ogsrvd_local.c#L276-L278                                     
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/l
+│                       │       │                  ogsrvd_local.c#L547-L548                                     
+│                       │       │                  https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2e
+│                       │       │                  cd9500f35965fa09e8defa3                                      
+│                       │       │                  https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2e
+│                       │       │                  cd9500f35965fa09e8defa3%20%28main%29                         
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-150135             
+│                       │       │                                                                               
+│                       │       │                  https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-1
+│                       │       │                  7p2-null-pointer-dereference-in-sudo-logsrvd-via-alertmessage
+│                       │       ├ PublishedDate   : 2026-12-11T17:20:48.707Z 
+│                       │       ╰ LastModifiedDate: 2026-12-11T20:28:11.37Z 
+│                       ├ [215] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -26294,7 +26433,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [214] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [216] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -26341,7 +26480,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [215] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [217] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -26560,7 +26699,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [216] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [218] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -26607,7 +26746,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [217] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [219] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -26826,7 +26965,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [218] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [220] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -26873,7 +27012,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [219] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [221] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -27092,7 +27231,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [220] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [222] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -27139,7 +27278,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [221] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [223] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -27358,7 +27497,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [222] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [224] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -27405,7 +27544,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [223] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [225] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -27624,7 +27763,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-121876              
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [224] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [226] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -27671,7 +27810,7 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [225] ╭ VulnerabilityID : CVE-2026-18477 
+│                       ├ [227] ╭ VulnerabilityID : CVE-2026-18477 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -27750,7 +27889,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18477              
 │                       │       ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.39Z 
-│                       ├ [226] ╭ VulnerabilityID : CVE-2026-18508 
+│                       ├ [228] ╭ VulnerabilityID : CVE-2026-18508 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -27824,7 +27963,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18508              
 │                       │       ├ PublishedDate   : 2026-08-03T16:16:28.387Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.95Z 
-│                       ├ [227] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [229] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -27945,7 +28084,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [228] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [230] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -28057,7 +28196,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [229] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [231] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -28110,7 +28249,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ╰ [230] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ╰ [232] ╭ VulnerabilityID : CVE-2026-78410 
 │                               ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                               ├ PkgName         : util-linux 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
