@@ -11,17 +11,17 @@
 │                       │       │                  ╰ UID : b37e478e6bfd3431 
 │                       │       ├ InstalledVersion: 1:2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:b34d4210011d58b60755079b1d090c0320e64e6e28bf07469982
-│                       │       │                   921150d2a6d2 
+│                       │       ├ Fingerprint     : sha256:20f99ffad96b562f8c05b60108ed212029d572c8988c802a5403
+│                       │       │                   ff0ba9b4977f 
 │                       │       ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │       │                   runs privileged X-mount post-hooks 
 │                       │       ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -132,17 +132,17 @@
 │                       │       │                  ╰ UID : b37e478e6bfd3431 
 │                       │       ├ InstalledVersion: 1:2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:651f695b86eb99fb8f5fe8252b8d61ec3e9d64b4d69d1ec69216
-│                       │       │                   fd4b0f2fbbd8 
+│                       │       ├ Fingerprint     : sha256:fdd64969b71dc381f09cd948e22301d8770d3e6796f7fcb87c34
+│                       │       │                   a6bcf24c15fa 
 │                       │       ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │       │                   cgroup migration authority 
 │                       │       ├ Description     : The nsenter --join-cgroup option opens the target
@@ -244,17 +244,17 @@
 │                       │       │                  ╰ UID : b37e478e6bfd3431 
 │                       │       ├ InstalledVersion: 1:2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:5fb5e1480a9f7afd790c32a5ced98cf97478b3bcfcfa1fc7dfcc
-│                       │       │                   159cc07b8493 
+│                       │       ├ Fingerprint     : sha256:1913cd70f825b5c0f0096c35edb804d765fda741d3db9b39da59
+│                       │       │                   ce2e36deaa4a 
 │                       │       ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │       │                   resolution can escape via intermediate symlinks 
 │                       │       ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -297,17 +297,17 @@
 │                       │       │                  ╰ UID : b37e478e6bfd3431 
 │                       │       ├ InstalledVersion: 1:2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:41b7942eb880469ce3692fca487bc8167187060f3c6ab400dafd
-│                       │       │                   407acd4bb24a 
+│                       │       ├ Fingerprint     : sha256:570a612ba7719d5e6d18ac985342c9c50d4a7f0623ba19a86bd1
+│                       │       │                   f5b638f5ba91 
 │                       │       ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │       │                   the source, allowing X-mount.owner/group/mode redirection[
 │                       │       │                   m 
@@ -405,17 +405,17 @@
 │                       │       │                  ╰ UID : db5312db4f972f4f 
 │                       │       ├ InstalledVersion: 0.5.12-12ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102473 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:2f97ae1bcb736b97241c9a49f8746a2cbe2832280ebc1e6c1a94
-│                       │       │                   26c575f7ed9f 
+│                       │       ├ Fingerprint     : sha256:7a440786be3e5be35b29e9284ee4a07090e2c20b30f5af1e396e
+│                       │       │                   3059eaa511cf 
 │                       │       ├ Title           : dash: dash: Super-polynomial backtracking in pmatch when
 │                       │       │                   libc fnmatch is disabled 
 │                       │       ├ Description     : A flaw was found in dash. When built without libc fnmatch,
@@ -449,17 +449,17 @@
 │                       │       │                  ╰ UID : db5312db4f972f4f 
 │                       │       ├ InstalledVersion: 0.5.12-12ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102474 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:cca6a1b0dfc70392458e29a4ba040743f78c1f31d3656af622e4
-│                       │       │                   f37fc9630009 
+│                       │       ├ Fingerprint     : sha256:0cb8fca71864ebf3b0a80cc3c191884253b2e3332911db52c2b8
+│                       │       │                   de226c8ffe09 
 │                       │       ├ Title           : dash: dash: Heap out-of-bounds write in conv_escape via
 │                       │       │                   undersized Unicode escape reservation 
 │                       │       ├ Description     : A flaw was found in dash. The printf builtin reserves four
@@ -493,17 +493,17 @@
 │                       │       │                  ╰ UID : 8e00714f57a6e383 
 │                       │       ├ InstalledVersion: 2:1.02.205-2ubuntu4 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19617 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:e006912cfe3e930fcf73efdf1a44cb8869689e051c6666726632
-│                       │       │                   04f40dd6938c 
+│                       │       ├ Fingerprint     : sha256:59bd4f9f6b0ea7c866ff01ff66e4aed90c9483dfdfe5c6a2bac2
+│                       │       │                   205742fb07b0 
 │                       │       ├ Title           : libdm: lvm2: libdm: Denial of Service via uncontrolled
 │                       │       │                   recursion in config parser 
 │                       │       ├ Description     : A flaw was found in libdm. A local attacker could craft a
@@ -541,17 +541,17 @@
 │                       │       │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:a665074906d5f133f399b7e6c43554cf9a37338bf1a1d66c186c
-│                       │       │                   80d4cb381396 
+│                       │       ├ Fingerprint     : sha256:081c23b918053a3a402d606332aeb81697925c5e494c950cc547
+│                       │       │                   f15f1c57b482 
 │                       │       ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
 │                       │       │                   Service via use-after-free in binary heap erase_if 
 │                       │       ├ Description     : A flaw was found in GCC. When an application calls the
@@ -650,15 +650,18 @@
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-102010      
 │                       │       │                  https://bugzilla.redhat.com/2478395                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811         
 │                       │       │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.
 │                       │       │                  html                                                        
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                
 │                       │       │                                                                              
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1020
 │                       │       │                  10                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98577.html        
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9561
+│                       │       │                  9                                                           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98580               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98475               
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html           
 │                       │       │                                                                              
@@ -679,17 +682,17 @@
 │                       │       │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:ecf31474fe6f75bbb2506c9cc5df66513579b468f4c1bd9ac0e1
-│                       │       │                   691b1126851e 
+│                       │       ├ Fingerprint     : sha256:7d3e416820fdbc5db66bb6802423fa9eee01629f6f26fef4cd3e
+│                       │       │                   560312d17204 
 │                       │       ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
 │                       │       │                   parallel `std 
 │                       │       ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
@@ -736,15 +739,13 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
@@ -759,17 +760,17 @@
 │                       │       │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:d34ca89b4f16ab9671e9d77a5f571f9697e2e087f64630fdccce
-│                       │       │                   e9b6ceac17e7 
+│                       │       ├ Fingerprint     : sha256:65d0072c592bcd54dbe49197e627822a93d75a34c63576406e75
+│                       │       │                   e57dea9629a6 
 │                       │       ├ Title           : gcc: Integer wrap in `std 
 │                       │       ├ Description     : A flaw was found in the libstdc++ component of GCC. An
 │                       │       │                   attacker who can provide an excessively large element count
@@ -816,15 +817,13 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
@@ -839,17 +838,17 @@
 │                       │       │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:5acbbb58b6721a65481365c2761c548cbc9f4937dba9ddbeef4d
-│                       │       │                   25c74f8196bf 
+│                       │       ├ Fingerprint     : sha256:5b4bf4bff4aaec543037f2bdb8676b555c34646e2c87c880e7ee
+│                       │       │                   dc650ce03bcc 
 │                       │       ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
 │                       │       ├ Description     : A flaw was found in GCC libstdc++. When an application
 │                       │       │                   extracts data into a bitset from a wide-character stream,
@@ -901,9 +900,9 @@
 │                       │       │                  55                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
 │                       │       │                                                                              
 │                       │       │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da
 │                       │       │                  75f18736904885674219                                        
@@ -924,17 +923,17 @@
 │                       │       │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:038c65c504c238e1f119945200b6aafae5340cca00e18e7b8723
-│                       │       │                   54c720b3986d 
+│                       │       ├ Fingerprint     : sha256:547632e184b21359ea03b69a624a0dfe617d061cbc31ac4fc8a6
+│                       │       │                   df6491c4fc42 
 │                       │       ├ Title           : gcc: Out-of-bounds read in std::from_chars 
 │                       │       ├ Description     : A flaw was found in gcc. An attacker could cause a Denial
 │                       │       │                   of Service (DoS) by passing a string that is not
@@ -976,7 +975,6 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652         
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044         
 │                       │       │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.
 │                       │       │                  html                                                        
@@ -987,12 +985,10 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
 │                       │       │                  91                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
-│                       │       │                  55                                                          
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524               
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html           
 │                       │       │                                                                              
@@ -1011,17 +1007,17 @@
 │                       │       │                  ╰ UID : 314f94fc9b2c39a8 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:291609e34e8f0eb8ea007507800b1247d738a1778a98fa3ff024
-│                       │       │                   378163cd4bc1 
+│                       │       ├ Fingerprint     : sha256:fe873bb212cdef4c5310fab30b55c443324b2d9be21fe417394a
+│                       │       │                   ac629b21cc48 
 │                       │       ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
 │                       │       │                   on I/O error. 
 │                       │       ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
@@ -1061,17 +1057,17 @@
 │                       │       │                  ╰ UID : 91ed5b63c1bbe889 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:c8ff5279122822384c643a6dcc1ce43fe1efa0a9462ea8c7960e
-│                       │       │                   add9e5fe655f 
+│                       │       ├ Fingerprint     : sha256:1fbf361235fe1dfce297de30ee6b5c4b4ead979c4d077e4defce
+│                       │       │                   c5c480a0e7be 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via malformed PAC in
 │                       │       │                   S4U2Proxy requests 
 │                       │       ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -1097,7 +1093,7 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -1176,9 +1172,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -1212,17 +1208,17 @@
 │                       │       │                  ╰ UID : 91ed5b63c1bbe889 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107778 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:46531c8a143431431d4afc1565d14db4174409b3fb5b1010eb63
-│                       │       │                   f9906eae5d1c 
+│                       │       ├ Fingerprint     : sha256:e3cdd282e132def56e4723d1a689c81140df80808696d8efda41
+│                       │       │                   eb472dc2c6ba 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via crafted forwarded
 │                       │       │                   credentials 
 │                       │       ├ Description     : MIT Kerberos 5 (krb5) through 1.22.2 contains a NULL
@@ -1249,7 +1245,7 @@
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107778      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -1328,9 +1324,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -1364,17 +1360,17 @@
 │                       │       │                  ╰ UID : 91ed5b63c1bbe889 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-131917 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:8925a521d06d7b9a114acefb4cc53c1f6a78fdf1dbac4dc2bfb4
-│                       │       │                   4a4d4e97c11b 
+│                       │       ├ Fingerprint     : sha256:c09bf1ad3811c5fabee76350b8e0fccc2b54080a70526208c742
+│                       │       │                   00d3d9643362 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via password-change service
 │                       │       │                   ping-pong loop 
 │                       │       ├ Description     : MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a
@@ -1384,7 +1380,8 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-405
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
@@ -1411,17 +1408,17 @@
 │                       │       │                  ╰ UID : 551d2f22b780c0b5 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:7c4d538a0e04619ed8591d1c38fa0fcf3d5e338fbc35d21ebe48
-│                       │       │                   3cee716d12bc 
+│                       │       ├ Fingerprint     : sha256:cc9d3c3d332981adc1e1c576d830bd39aec635c7e2ecabdce9fb
+│                       │       │                   803668b00c51 
 │                       │       ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │       │                   runs privileged X-mount post-hooks 
 │                       │       ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -1532,17 +1529,17 @@
 │                       │       │                  ╰ UID : 551d2f22b780c0b5 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:7961c208fb90700fdc10750691b603fe005738878b2f172d1a09
-│                       │       │                   99120de89682 
+│                       │       ├ Fingerprint     : sha256:76e23010f1bae115585f75cc1d49cfcd3cc79f11238e3054f55a
+│                       │       │                   a0d2d7a15561 
 │                       │       ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │       │                   cgroup migration authority 
 │                       │       ├ Description     : The nsenter --join-cgroup option opens the target
@@ -1644,17 +1641,17 @@
 │                       │       │                  ╰ UID : 551d2f22b780c0b5 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:8630e42f57740ce554ea54d303121938e01b41cd75474520a1f8
-│                       │       │                   dbb033165051 
+│                       │       ├ Fingerprint     : sha256:ec0d4398d3e2562ca7786b9108d143c9dd0068a58f0d76abc4c4
+│                       │       │                   11f3bc6d3fc2 
 │                       │       ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │       │                   resolution can escape via intermediate symlinks 
 │                       │       ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -1697,17 +1694,17 @@
 │                       │       │                  ╰ UID : 551d2f22b780c0b5 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:e31292e7d156e0dbf87f8f5e17e523d9b71d0c804088ad69b482
-│                       │       │                   4620221dba82 
+│                       │       ├ Fingerprint     : sha256:157d72b591711012379503c1bf41869704fd72182c83a3ec9e5b
+│                       │       │                   c11c329c5220 
 │                       │       ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │       │                   the source, allowing X-mount.owner/group/mode redirection[
 │                       │       │                   m 
@@ -1805,17 +1802,17 @@
 │                       │       │                  ╰ UID : fe7d74905b27f666 
 │                       │       ├ InstalledVersion: 2.44-1ubuntu2.3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3f3fe4fa97ea16b27516364b54547503cd3c901bae47c9a89968
-│                       │       │                   9f602b3b8348 
+│                       │       ├ Fingerprint     : sha256:d905a4560bce06131c2a9ba70637f48dc721248d40c5ac1392f2
+│                       │       │                   9377c69c9e73 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   CP949 character conversion 
 │                       │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -1862,17 +1859,17 @@
 │                       │       │                  ╰ UID : c7861c5b42b5ed8e 
 │                       │       ├ InstalledVersion: 2.44-1ubuntu2.3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:b19ba133d0507256a5ab68be7eed62b7a91fe256d6532dbf5e13
-│                       │       │                   5e1890251e82 
+│                       │       ├ Fingerprint     : sha256:26bc2f733da15c067b2de6917c2baca9ed968bdb2e937c6763b6
+│                       │       │                   950a74566f96 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   CP949 character conversion 
 │                       │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -1919,17 +1916,17 @@
 │                       │       │                  ╰ UID : 4056c460422305f2 
 │                       │       ├ InstalledVersion: 2.44-1ubuntu2.3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121757 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:e00b5716a548661e38ba15266ecc18d4ecd8e7c5fd0c80d8bc2d
-│                       │       │                   93a28e356f92 
+│                       │       ├ Fingerprint     : sha256:f2170765b28e51f1983769f093e78ee519ea40520213513330b7
+│                       │       │                   9b957f8e85d1 
 │                       │       ├ Title           : glibc: glibc: Denial of Service via out-of-bounds read in
 │                       │       │                   CP949 character conversion 
 │                       │       ├ Description     : Converting crafted CP949 input to UTF-8 character encoding
@@ -1976,17 +1973,17 @@
 │                       │       │                  ╰ UID : e1ab0b61394a2b2d 
 │                       │       ├ InstalledVersion: 2:2.8.7-1ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-154195 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:fffb247bc4cfc0d9b6c8377a060dbb6d3869b9a12d89bd2659bc
-│                       │       │                   a67f3fa7267c 
+│                       │       ├ Fingerprint     : sha256:1fd86c5e230234f18caa4a5e7170ec25a722e961da61372651b4
+│                       │       │                   08f9c5d05e0b 
 │                       │       ├ Title           : cryptsetup: cryptsetup: heap buffer overflow in OPAL
 │                       │       │                   activation via oversized opal_key_size 
 │                       │       ├ Description     : A flaw was found in cryptsetup. A local attacker could
@@ -2006,13 +2003,18 @@
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:
 │                       │       │                           │           H/A:H 
 │                       │       │                           ╰ V3Score : 7 
-│                       │       ├ References                                                             
-│                       │       │                  ──────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:106931     
-│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-154195
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2600585   
-│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-154195      
-│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-154195      
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:106931           
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-154195      
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2600585         
+│                       │       │                  https://gitlab.com/cryptsetup/cryptsetup/-/commit/aa8aa8e891
+│                       │       │                  a36eda2f46fb9e49d09a52b9fcccad                              
+│                       │       │                  https://gitlab.com/cryptsetup/cryptsetup/-/commit/b9cc0129c9
+│                       │       │                  772707e11937223ecc16e0e8f350c6f                             
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-154195            
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-154195            
 │                       │       ├ PublishedDate   : 2026-12-16T21:22:24.847Z 
 │                       │       ╰ LastModifiedDate: 2026-12-20T21:15:10.463Z 
 │                       ├ [24]  ╭ VulnerabilityID : CVE-2026-154197 
@@ -2023,17 +2025,17 @@
 │                       │       │                  ╰ UID : e1ab0b61394a2b2d 
 │                       │       ├ InstalledVersion: 2:2.8.7-1ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-154197 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:22d2b384446390a318aaa9941d53e2023882fe88b96f4564b9b4
-│                       │       │                   79b822147aac 
+│                       │       ├ Fingerprint     : sha256:b572c6f425ca974696c70ccb8e684d89bce02f0cfc9c803726d7
+│                       │       │                   f96db8b947a9 
 │                       │       ├ Title           : cryptsetup: cryptsetup: LUKS cipher spec spaces allow
 │                       │       │                   device-mapper table injection 
 │                       │       ├ Description     : A flaw was found in cryptsetup. An attacker who provides a
@@ -2054,13 +2056,18 @@
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:P/AC:L/PR:N/UI:R/S:C/C:H/I:
 │                       │       │                           │           H/A:N 
 │                       │       │                           ╰ V3Score : 7 
-│                       │       ├ References                                                             
-│                       │       │                  ──────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:106931     
-│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-154197
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2600588   
-│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-154197      
-│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-154197      
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:106931           
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-154197      
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2600588         
+│                       │       │                  https://gitlab.com/cryptsetup/cryptsetup/-/commit/432a2ec61d
+│                       │       │                  c38542ce1b7d864467673ee4aa7da6                              
+│                       │       │                  https://gitlab.com/cryptsetup/cryptsetup/-/commit/c088b43747
+│                       │       │                  9d5fdae49c8e181216949027ffb635                              
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-154197            
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-154197            
 │                       │       ├ PublishedDate   : 2026-12-16T21:22:25.157Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T04:18:19.347Z 
 │                       ├ [25]  ╭ VulnerabilityID : CVE-2026-19617 
@@ -2071,17 +2078,17 @@
 │                       │       │                  ╰ UID : 68a99fb6ee7a1c1a 
 │                       │       ├ InstalledVersion: 2:1.02.205-2ubuntu4 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-19617 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:c61ea6d50a1a9e35bb95a0cd0984e308b01411679d63a2abd1fc
-│                       │       │                   9a92ba6a16c8 
+│                       │       ├ Fingerprint     : sha256:4a196cb93ef505367ebd5e050639abbdcfe00f816659547f7b7b
+│                       │       │                   d5e3e7e52ca7 
 │                       │       ├ Title           : libdm: lvm2: libdm: Denial of Service via uncontrolled
 │                       │       │                   recursion in config parser 
 │                       │       ├ Description     : A flaw was found in libdm. A local attacker could craft a
@@ -2119,17 +2126,17 @@
 │                       │       │                  ╰ UID : cb64dfb59d8b8def 
 │                       │       ├ InstalledVersion: 2.8.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-66382 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:22884b51ddd1aacc38e49357136419251e05bf535a5d66e03f4c
-│                       │       │                   9a2c628013c6 
+│                       │       ├ Fingerprint     : sha256:09701f5cbd01507742bfdbc0ad7b4d939de56a28fd53df2f16a6
+│                       │       │                   28b8a6197e72 
 │                       │       ├ Title           : libexpat: libexpat: Denial of service via crafted file
 │                       │       │                   processing 
 │                       │       ├ Description     : In libexpat through 2.7.3, a crafted file with an
@@ -2176,17 +2183,17 @@
 │                       │       │                  ╰ UID : cb64dfb59d8b8def 
 │                       │       ├ InstalledVersion: 2.8.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102633 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:eb3f9795e91d7bc0c27a9fba342df8821747395dab9f18fd7512
-│                       │       │                   f8872ea57a7d 
+│                       │       ├ Fingerprint     : sha256:559be070320617f185880aad403242cd143c4ff65e024335e91d
+│                       │       │                   b4fbb60be3bb 
 │                       │       ├ Title           : expat: expat: Denial of Service via integer overflow in
 │                       │       │                   expat_realloc 
 │                       │       ├ Description     : libexpat versions 2.7.2 through 2.8.5 contain an integer
@@ -2211,7 +2218,7 @@
 │                       │       │                           ╰ V3Score : 5.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98582            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:98478            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-102633      
 │                       │       │                  https://bugzilla.redhat.com/2517901                         
 │                       │       │                  https://bugzilla.redhat.com/2538967                         
@@ -2233,9 +2240,9 @@
 │                       │       │                  4                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9399
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98582.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98478.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98582               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98478               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/libexpat/libexpat                        
 │                       │       │                                                                              
@@ -2267,17 +2274,17 @@
 │                       │       │                  ╰ UID : 117a90429bbbe0d4 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:6a670855c43b073cdf312e0f54be89e5af6e9be2d6218ef9d8df
-│                       │       │                   a5beed3a8f40 
+│                       │       ├ Fingerprint     : sha256:a61cb1bac8d952fdfcd62f3671d93dc40380704a098a7bcb75c4
+│                       │       │                   970dc3f83353 
 │                       │       ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
 │                       │       │                   Service via use-after-free in binary heap erase_if 
 │                       │       ├ Description     : A flaw was found in GCC. When an application calls the
@@ -2376,15 +2383,18 @@
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-102010      
 │                       │       │                  https://bugzilla.redhat.com/2478395                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811         
 │                       │       │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.
 │                       │       │                  html                                                        
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                
 │                       │       │                                                                              
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1020
 │                       │       │                  10                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98577.html        
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9561
+│                       │       │                  9                                                           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98580               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98475               
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html           
 │                       │       │                                                                              
@@ -2405,17 +2415,17 @@
 │                       │       │                  ╰ UID : 117a90429bbbe0d4 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:c131d8c510d8f55a88b768c00f572a4887b7f70bb9d138f3b23f
-│                       │       │                   079c5c869efe 
+│                       │       ├ Fingerprint     : sha256:9b9b58ec3c0b375a72c5694249997ea09851a18edc451ea09dd9
+│                       │       │                   6f9dacf002b5 
 │                       │       ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
 │                       │       │                   parallel `std 
 │                       │       ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
@@ -2462,15 +2472,13 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
@@ -2485,17 +2493,17 @@
 │                       │       │                  ╰ UID : 117a90429bbbe0d4 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:74109d49b7d60d43dd6be0a11914925463ba24b2a17672f0bc1a
-│                       │       │                   09e7c6423d94 
+│                       │       ├ Fingerprint     : sha256:88949e57e2b2c5315e3a9f316c2cca7a0d2726cbf1978978e952
+│                       │       │                   9d0d7d859216 
 │                       │       ├ Title           : gcc: Integer wrap in `std 
 │                       │       ├ Description     : A flaw was found in the libstdc++ component of GCC. An
 │                       │       │                   attacker who can provide an excessively large element count
@@ -2542,15 +2550,13 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
@@ -2565,17 +2571,17 @@
 │                       │       │                  ╰ UID : 117a90429bbbe0d4 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:476847911cf60af49368529be34c1242fc65e72ee96b807fd4ee
-│                       │       │                   c028b9fa9bc7 
+│                       │       ├ Fingerprint     : sha256:c04298a9bc43c8780142290548275401cc5809ea4daccd9f6294
+│                       │       │                   55b4022a1b68 
 │                       │       ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
 │                       │       ├ Description     : A flaw was found in GCC libstdc++. When an application
 │                       │       │                   extracts data into a bitset from a wide-character stream,
@@ -2627,9 +2633,9 @@
 │                       │       │                  55                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
 │                       │       │                                                                              
 │                       │       │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da
 │                       │       │                  75f18736904885674219                                        
@@ -2650,17 +2656,17 @@
 │                       │       │                  ╰ UID : 117a90429bbbe0d4 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:1724d7022a3d16f9cd02c200c63c28f97ac39b7146d6338fb447
-│                       │       │                   25169a5d5189 
+│                       │       ├ Fingerprint     : sha256:95def0412a9a1d615c3643f235b85fb65e398cd8681f4010c84f
+│                       │       │                   05880506350f 
 │                       │       ├ Title           : gcc: Out-of-bounds read in std::from_chars 
 │                       │       ├ Description     : A flaw was found in gcc. An attacker could cause a Denial
 │                       │       │                   of Service (DoS) by passing a string that is not
@@ -2702,7 +2708,6 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652         
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044         
 │                       │       │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.
 │                       │       │                  html                                                        
@@ -2713,12 +2718,10 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
 │                       │       │                  91                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
-│                       │       │                  55                                                          
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524               
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html           
 │                       │       │                                                                              
@@ -2737,17 +2740,17 @@
 │                       │       │                  ╰ UID : 117a90429bbbe0d4 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:916762eb39860488485e2765d29921bf63ee929d2167daed855f
-│                       │       │                   3870ff02dd64 
+│                       │       ├ Fingerprint     : sha256:744b7fb8f60208d36d175690108d4efd164746b77c2383435fe9
+│                       │       │                   7298ab818eb7 
 │                       │       ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
 │                       │       │                   on I/O error. 
 │                       │       ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
@@ -2787,17 +2790,17 @@
 │                       │       │                  ╰ UID : 75b5f6e01f9d6ec6 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:74b23fe221755a643d8c5be0bc9fb640ddedfd9ea5165005a038
-│                       │       │                   346c43bd1843 
+│                       │       ├ Fingerprint     : sha256:5c78ca42ce31daca53f92c689f321d8ed242f63956e89a5dee88
+│                       │       │                   e3895af6546a 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via malformed PAC in
 │                       │       │                   S4U2Proxy requests 
 │                       │       ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -2823,7 +2826,7 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -2902,9 +2905,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -2938,17 +2941,17 @@
 │                       │       │                  ╰ UID : 75b5f6e01f9d6ec6 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107778 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:054f3bdd00bb37ace6f8d543921e7572ae09170ae63a549fd209
-│                       │       │                   4248231334fa 
+│                       │       ├ Fingerprint     : sha256:a13be706ebd36caacd6b252d0c653e0e072ffb6cba52b4133146
+│                       │       │                   99b89ff79025 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via crafted forwarded
 │                       │       │                   credentials 
 │                       │       ├ Description     : MIT Kerberos 5 (krb5) through 1.22.2 contains a NULL
@@ -2975,7 +2978,7 @@
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107778      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -3054,9 +3057,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -3090,17 +3093,17 @@
 │                       │       │                  ╰ UID : 75b5f6e01f9d6ec6 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-131917 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:027d32b069c4ead3cc0a0d6c3b335a6c01d478d81ea30615cceb
-│                       │       │                   0d9768cad772 
+│                       │       ├ Fingerprint     : sha256:23ceb735b16bfaa7bda09dc17d3521d78c0ca53bf6014e58c735
+│                       │       │                   b067b1544d0f 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via password-change service
 │                       │       │                   ping-pong loop 
 │                       │       ├ Description     : MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a
@@ -3110,7 +3113,8 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-405
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
@@ -3137,17 +3141,17 @@
 │                       │       │                  ╰ UID : cc4187301a0c7c13 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:27ef96daf5bedb0fefd330a4f599ee6aff7c7585d0a53bcdaceb
-│                       │       │                   cccaed3fa4f7 
+│                       │       ├ Fingerprint     : sha256:a74fb0c735a8c5fd262a7591b229450d7171acc2bbf073c71e66
+│                       │       │                   43f29d938b1f 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via malformed PAC in
 │                       │       │                   S4U2Proxy requests 
 │                       │       ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -3173,7 +3177,7 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -3252,9 +3256,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -3288,17 +3292,17 @@
 │                       │       │                  ╰ UID : cc4187301a0c7c13 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107778 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:51a559d734cc5072b96c60ea6fc201ca72e43cf403eb7a265e18
-│                       │       │                   a72fad9f0ee8 
+│                       │       ├ Fingerprint     : sha256:41ed39ed7a89aca6cb9c552faf5584c9342be4564e10f7f0b284
+│                       │       │                   4d3636ab900b 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via crafted forwarded
 │                       │       │                   credentials 
 │                       │       ├ Description     : MIT Kerberos 5 (krb5) through 1.22.2 contains a NULL
@@ -3325,7 +3329,7 @@
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107778      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -3404,9 +3408,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -3440,17 +3444,17 @@
 │                       │       │                  ╰ UID : cc4187301a0c7c13 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-131917 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:fcf1402a603e964c6dc051022192c9c33c1961f08e59809ad5f2
-│                       │       │                   d935e27db874 
+│                       │       ├ Fingerprint     : sha256:e1562b22a4754488ed6c6524ce7ef919c3eef7cd59330e5459fa
+│                       │       │                   5f282f7dbf1b 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via password-change service
 │                       │       │                   ping-pong loop 
 │                       │       ├ Description     : MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a
@@ -3460,7 +3464,8 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-405
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
@@ -3487,17 +3492,17 @@
 │                       │       │                  ╰ UID : 7bc0d8c82212044f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:d06160bf1ffcf2cf6a850b0c8246f6ed52389833e0c768f805dc
-│                       │       │                   0b001d4f6b44 
+│                       │       ├ Fingerprint     : sha256:ec3ddf3e3340b2d118d441d3d700aabc810a753c9b9bca12ec45
+│                       │       │                   dc85664a5089 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via malformed PAC in
 │                       │       │                   S4U2Proxy requests 
 │                       │       ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -3523,7 +3528,7 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -3602,9 +3607,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -3638,17 +3643,17 @@
 │                       │       │                  ╰ UID : 7bc0d8c82212044f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107778 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:949a5888ec9b9ced22b5773073002313f3775c3f2d7f5c604a89
-│                       │       │                   52cb875f4c3d 
+│                       │       ├ Fingerprint     : sha256:650930ae4bb8ca253d0691d61b17f805ac7c79e44b3e040bc9d1
+│                       │       │                   e00482b99655 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via crafted forwarded
 │                       │       │                   credentials 
 │                       │       ├ Description     : MIT Kerberos 5 (krb5) through 1.22.2 contains a NULL
@@ -3675,7 +3680,7 @@
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107778      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -3754,9 +3759,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -3790,17 +3795,17 @@
 │                       │       │                  ╰ UID : 7bc0d8c82212044f 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-131917 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:fe7a74ee08ccd81eaafb7eafd41a242bb464a21ca1f1e19f59de
-│                       │       │                   5036fd367404 
+│                       │       ├ Fingerprint     : sha256:eac4bfa51f2c60c80f9d58016fd53021df5ce4c95a72d2bb8398
+│                       │       │                   6fa3db504e79 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via password-change service
 │                       │       │                   ping-pong loop 
 │                       │       ├ Description     : MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a
@@ -3810,7 +3815,8 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-405
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
@@ -3837,17 +3843,17 @@
 │                       │       │                  ╰ UID : 6857a030f187248c 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107708 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:f28ff1386ab3dcf443e88ac2b1f8a6d56f1b9367fab5e271ff25
-│                       │       │                   1de090bab0ff 
+│                       │       ├ Fingerprint     : sha256:ea4f7c2161a07b2e7840ca545cb095f16d5cb67f6ffa2b6bdb41
+│                       │       │                   8f949a2e7ef6 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via malformed PAC in
 │                       │       │                   S4U2Proxy requests 
 │                       │       ├ Description     : MIT krb5 through 1.22.2 contains a NULL pointer dereference
@@ -3873,7 +3879,7 @@
 │                       │       │                           ╰ V3Score : 4.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107708      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -3952,9 +3958,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -3988,17 +3994,17 @@
 │                       │       │                  ╰ UID : 6857a030f187248c 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107778 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:69cfca75c5d2c84a83c5d5b04f6c1e776bba847a60e28234678a
-│                       │       │                   a148e706addb 
+│                       │       ├ Fingerprint     : sha256:14317d3eb6d47f82872623364666a80d032f477f07b31b3889c0
+│                       │       │                   7454a17d8248 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via crafted forwarded
 │                       │       │                   credentials 
 │                       │       ├ Description     : MIT Kerberos 5 (krb5) through 1.22.2 contains a NULL
@@ -4025,7 +4031,7 @@
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99624            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:99715            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-107778      
 │                       │       │                  https://bugzilla.redhat.com/2478440                         
 │                       │       │                  https://bugzilla.redhat.com/2478445                         
@@ -4104,9 +4110,9 @@
 │                       │       │                  9                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7120
 │                       │       │                  0                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-99624.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99624               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:99715               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/krb5/krb5                                
 │                       │       │                                                                              
@@ -4140,17 +4146,17 @@
 │                       │       │                  ╰ UID : 6857a030f187248c 
 │                       │       ├ InstalledVersion: 1.22.1-3ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-131917 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:01e984721861d466c7effd236d831b154bb97bce9a63ba69c522
-│                       │       │                   5b283f86e2c5 
+│                       │       ├ Fingerprint     : sha256:bcc332a9f2178e985efdbf250c9a8c49908a55f4b376ff4a905e
+│                       │       │                   dba6ce1f1eb5 
 │                       │       ├ Title           : krb5: krb5: Denial of Service via password-change service
 │                       │       │                   ping-pong loop 
 │                       │       ├ Description     : MIT krb5 (aka Kerberos 5) before 1.22.4 is vulnerable to a
@@ -4160,7 +4166,8 @@
 │                       │       ├ CweIDs                  
 │                       │       │                  ───────
 │                       │       │                  CWE-405
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
@@ -4187,17 +4194,17 @@
 │                       │       │                  ╰ UID : fd39f525d9177727 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:dce3ade26796c3c36c0f61ef2b483db88e62be21bb5d9db5296c
-│                       │       │                   07ec068640a3 
+│                       │       ├ Fingerprint     : sha256:ab1c4ac177188f46b5f0c2a7b9f35befa1d0f866856982aa8f90
+│                       │       │                   b12cfccd25b7 
 │                       │       ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │       │                   runs privileged X-mount post-hooks 
 │                       │       ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -4308,17 +4315,17 @@
 │                       │       │                  ╰ UID : fd39f525d9177727 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3556b836f9145d98b55fa034a5c87e108ded2110655bee15b337
-│                       │       │                   d35d5098f286 
+│                       │       ├ Fingerprint     : sha256:7ad0f0ec847ccc35645661c74cadb7c4c2f4c5ba7d0781e68506
+│                       │       │                   f81d4c8ffaeb 
 │                       │       ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │       │                   cgroup migration authority 
 │                       │       ├ Description     : The nsenter --join-cgroup option opens the target
@@ -4420,17 +4427,17 @@
 │                       │       │                  ╰ UID : fd39f525d9177727 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:7a3679e9fa14607459fc7c5ea15ce4342a7de349cbf8c4911816
-│                       │       │                   15b27981ef1f 
+│                       │       ├ Fingerprint     : sha256:d76130f6f4af0ffc34b231ce4fe6fca2edae55a97c1c5595430e
+│                       │       │                   53c756511f52 
 │                       │       ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │       │                   resolution can escape via intermediate symlinks 
 │                       │       ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -4473,17 +4480,17 @@
 │                       │       │                  ╰ UID : fd39f525d9177727 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:a8cd283e2f37399e69d802aae5a49fc17ccdad7b1d982c9c24d9
-│                       │       │                   cc53ef3cfc41 
+│                       │       ├ Fingerprint     : sha256:eeaa9b536260c7c820d3922a6f9841b039bf3cb900af1f26d7d4
+│                       │       │                   2775315a50a7 
 │                       │       ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │       │                   the source, allowing X-mount.owner/group/mode redirection[
 │                       │       │                   m 
@@ -4581,17 +4588,17 @@
 │                       │       │                  ╰ UID : 99fae0628f1e6c89 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:76629079525cb8994e1ef7c5e24fc6a64f59ea6cd090984c84b9
-│                       │       │                   6b13eaeab6ee 
+│                       │       ├ Fingerprint     : sha256:93b49105930f7f2d06316f8cb268ac08060a34a61aaae407fbe0
+│                       │       │                   9666972fecb5 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -4628,17 +4635,17 @@
 │                       │       │                  ╰ UID : 15b8d94c9e9ae1af 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:967072f0e6a7fa617ef72767bf15a40f004d408b5c77fd8d1521
-│                       │       │                   acaf466353ab 
+│                       │       ├ Fingerprint     : sha256:1c36c8b2f0d3b00322b2989fe2966bb27b949dd0d34483812ed8
+│                       │       │                   cabb750e3c6f 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -4675,17 +4682,17 @@
 │                       │       │                  ╰ UID : 4e3cc80a01821e52 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:c4293e5e7fe9b5dc339f776ea1759bff524d4dfc824398b35a94
-│                       │       │                   2acd1e477d47 
+│                       │       ├ Fingerprint     : sha256:f2b513c3299b0f2120812abc3937ea2d3245173c266f4d598ca3
+│                       │       │                   0c29e6dcd137 
 │                       │       ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │       │                   runs privileged X-mount post-hooks 
 │                       │       ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -4796,17 +4803,17 @@
 │                       │       │                  ╰ UID : 4e3cc80a01821e52 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:f3c6da3fe0a1af4e7b26cc4169bc32e58c781f08c345f800c54e
-│                       │       │                   ca4d1a19abb8 
+│                       │       ├ Fingerprint     : sha256:bb84a354daf1c46cb0f43e22c999145dab89e49f75ed433cc1df
+│                       │       │                   6997a5b53790 
 │                       │       ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │       │                   cgroup migration authority 
 │                       │       ├ Description     : The nsenter --join-cgroup option opens the target
@@ -4908,17 +4915,17 @@
 │                       │       │                  ╰ UID : 4e3cc80a01821e52 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3eff465bca631d4803761316f68797caf1aea08ac34efb006c6a
-│                       │       │                   93347ce02279 
+│                       │       ├ Fingerprint     : sha256:f6f048a608a8ee191bf28af5b531071b6a2e8d5221beb33072e4
+│                       │       │                   4aa72fe9b695 
 │                       │       ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │       │                   resolution can escape via intermediate symlinks 
 │                       │       ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -4961,17 +4968,17 @@
 │                       │       │                  ╰ UID : 4e3cc80a01821e52 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:0a5366b303caf7c7312a7e72b9519eeda1562bb61df4b68c44d3
-│                       │       │                   59d7eee41109 
+│                       │       ├ Fingerprint     : sha256:0455e5a718b1dd1aa4fe10f90823cec22908a7f90e11e53e6385
+│                       │       │                   78cd6ab3fe1e 
 │                       │       ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │       │                   the source, allowing X-mount.owner/group/mode redirection[
 │                       │       │                   m 
@@ -5069,17 +5076,17 @@
 │                       │       │                  ╰ UID : 6efab3727a9dec1a 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120665 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3562ed49a27ea2064253a40ab66d952a5e6ff60d35ade603ca6a
-│                       │       │                   b9578b379d64 
+│                       │       ├ Fingerprint     : sha256:d88bb53655889d0f1b79f3bc6693315cd74c82451b87c6791e6c
+│                       │       │                   3696afa9c685 
 │                       │       ├ Title           : openssl: OpenSSL: Server impersonation via improper ECH
 │                       │       │                   certificate validation 
 │                       │       ├ Description     : Issue summary: A TLS client using Encrypted Client Hello
@@ -5183,17 +5190,17 @@
 │                       │       │                  ╰ UID : 6efab3727a9dec1a 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:526450a1631b7d65bebd8320e4869d8f63984734d5b510d37a17
-│                       │       │                   3e11bc3bfb5f 
+│                       │       ├ Fingerprint     : sha256:6e5335d4df4ffaadb7d4f4e031b4b11501b742da7769c2b5f3d1
+│                       │       │                   a3a7b293df42 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer
 │                       │       │                   overflow during ASN.1 re-encoding 
 │                       │       ├ Description     : Issue summary: An application that parses a maliciously
@@ -5275,17 +5282,17 @@
 │                       │       │                  ╰ UID : 6efab3727a9dec1a 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:753ffd4df996c2174f073477c9d899b5e704893e54627c9a48eb
-│                       │       │                   1f7b7622044d 
+│                       │       ├ Fingerprint     : sha256:d1cc350311b5660e342846e4173250b58dc494bee6a2becf8539
+│                       │       │                   5b571479ae09 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
 │                       │       │                   from repeated ClientHello messages 
 │                       │       ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
@@ -5386,17 +5393,17 @@
 │                       │       │                  ╰ UID : 6efab3727a9dec1a 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-35190 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:6684ce9e2941f85071d13365f2d16205f0d6f2886792979284ff
-│                       │       │                   23831e172c64 
+│                       │       ├ Fingerprint     : sha256:8ae4811b58ac7ae6cab57a576b6bcd1f31e9804587fbbc8d5ec4
+│                       │       │                   e3d23998789b 
 │                       │       ├ Title           : openssl: openssl: Denial of Service via out-of-bounds read
 │                       │       │                   during TLS key-share processing 
 │                       │       ├ Description     : Issue summary: A server configured with the Suite B
@@ -5471,7 +5478,7 @@
 │                       │       │                           ╰ V3Score : 5.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-35190       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -5526,9 +5533,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-r3mj-hq6x-h82q           
 │                       │       │                                                                              
@@ -5538,7 +5545,7 @@
 │                       │       │                  7c2e5d138618105cea2152                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/ade64619df04056b3e
 │                       │       │                  5fd1c1befe9425a7c80eb6                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-35190.html            
 │                       │       │                                                                              
@@ -5559,17 +5566,17 @@
 │                       │       │                  ╰ UID : 6efab3727a9dec1a 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84785 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3b658a618e2ad179e291d715c9e05986c8c21a89271a7d57eb4c
-│                       │       │                   fe8fc7d070f7 
+│                       │       ├ Fingerprint     : sha256:42262f62e3263da8a7ed155cea0a68a28afa811e3e91b194bdbc
+│                       │       │                   780a7b60a071 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │       │                   out-of-order QUIC stream fragment buffering 
 │                       │       ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -5639,7 +5646,7 @@
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-84785       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -5694,9 +5701,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-p7pj-vwgw-498c           
 │                       │       │                                                                              
@@ -5706,7 +5713,7 @@
 │                       │       │                  81596231ea6f88e7d27c6e                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/fead004f52d6e5efff
 │                       │       │                  a62019ea451218c0aa79e9                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-84785.html            
 │                       │       │                                                                              
@@ -5727,17 +5734,17 @@
 │                       │       │                  ╰ UID : 6efab3727a9dec1a 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:35b6872c33e92c3b3fe9758dfb92afa91bfb5053d969a4ded098
-│                       │       │                   8030567a5634 
+│                       │       ├ Fingerprint     : sha256:e782a9de5ad94828bc1cf35ec2248402e0cb8be7fa30dd5cbdec
+│                       │       │                   a9a69b0c5423 
 │                       │       ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │       │                   memory in QUIC peer detection 
 │                       │       ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -5799,7 +5806,7 @@
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-88822       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -5854,9 +5861,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-m2vh-6qf5-47p9           
 │                       │       │                                                                              
@@ -5866,7 +5873,7 @@
 │                       │       │                  77640050b5257ed2a70e88                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/911eee8eb7550b95a2
 │                       │       │                  06f1ad8cbdb986098982f3                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-88822.html            
 │                       │       │                                                                              
@@ -5887,17 +5894,17 @@
 │                       │       │                  ╰ UID : bf0a4ce37adcb6ba 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-102010 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:0bca149fe5f4eb989d9a81a161168f343df87701e70c7bedd129
-│                       │       │                   02c3667fdd15 
+│                       │       ├ Fingerprint     : sha256:8351b9b2db7d74c0aa196e470f56884e3a498c7bffcccbe598e8
+│                       │       │                   7eb5dbb886e8 
 │                       │       ├ Title           : gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of
 │                       │       │                   Service via use-after-free in binary heap erase_if 
 │                       │       ├ Description     : A flaw was found in GCC. When an application calls the
@@ -5996,15 +6003,18 @@
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-102010      
 │                       │       │                  https://bugzilla.redhat.com/2478395                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478395         
+│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2537811         
 │                       │       │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.
 │                       │       │                  html                                                        
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                
 │                       │       │                                                                              
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1020
 │                       │       │                  10                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98577.html        
+│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9561
+│                       │       │                  9                                                           
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98483.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98580               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98475               
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-102010.html           
 │                       │       │                                                                              
@@ -6025,17 +6035,17 @@
 │                       │       │                  ╰ UID : bf0a4ce37adcb6ba 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114690 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:84379b1076a6b678a1f1c898e42d60ff5fa1d81763b4e6f05710
-│                       │       │                   6fae733d88c0 
+│                       │       ├ Fingerprint     : sha256:7a13e55533f5453178aedd35e8572cb97608ad1bc731d429c5b2
+│                       │       │                   46ef0c82bbd4 
 │                       │       ├ Title           : gcc: Confirmed out-of-bounds read/write in libstdc++
 │                       │       │                   parallel `std 
 │                       │       ├ Description     : A flaw was found in GCC. An out-of-bounds memory access
@@ -6082,15 +6092,13 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114690.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114690              
@@ -6105,17 +6113,17 @@
 │                       │       │                  ╰ UID : bf0a4ce37adcb6ba 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-114691 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:266fd291e96e44498e87aadf79454ce535fc26270136bcbe5840
-│                       │       │                   5355ca3aa043 
+│                       │       ├ Fingerprint     : sha256:1c7ef9654347fa54f8f4df4b8a2ada2a05d07b17ce626280481f
+│                       │       │                   58504f5d6fde 
 │                       │       ├ Title           : gcc: Integer wrap in `std 
 │                       │       ├ Description     : A flaw was found in the libstdc++ component of GCC. An
 │                       │       │                   attacker who can provide an excessively large element count
@@ -6162,15 +6170,13 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652           
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933           
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044           
 │                       │       │                  https://creativecommons.org/licenses/by/4.0/                  
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html          
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648                 
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html           
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524                 
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-114691.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-99632.html          
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-114691              
@@ -6185,17 +6191,17 @@
 │                       │       │                  ╰ UID : bf0a4ce37adcb6ba 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115455 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:89c9fcc0e8dcff860884063f5e6ece506e554d1f231b0a651285
-│                       │       │                   c5a486c701e6 
+│                       │       ├ Fingerprint     : sha256:999f0300d7208e82fdea0eca996d17e194bdba4fd02a6af38cab
+│                       │       │                   2e57e25fb174 
 │                       │       ├ Title           : gcc: Stack overflow in std::bitset on libstdc++ 
 │                       │       ├ Description     : A flaw was found in GCC libstdc++. When an application
 │                       │       │                   extracts data into a bitset from a wide-character stream,
@@ -6247,9 +6253,9 @@
 │                       │       │                  55                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98534               
 │                       │       │                                                                              
 │                       │       │                  https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da
 │                       │       │                  75f18736904885674219                                        
@@ -6270,17 +6276,17 @@
 │                       │       │                  ╰ UID : bf0a4ce37adcb6ba 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-115456 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:afed7103b29d27d11c0cc0b8cb2f7f0bd40f04495f9ac7399960
-│                       │       │                   b7ef8c7ad423 
+│                       │       ├ Fingerprint     : sha256:6542b3da99d8d28b69bb6ae9338dc1aa66462c2ca0f712c2672a
+│                       │       │                   35563e587a75 
 │                       │       ├ Title           : gcc: Out-of-bounds read in std::from_chars 
 │                       │       ├ Description     : A flaw was found in gcc. An attacker could cause a Denial
 │                       │       │                   of Service (DoS) by passing a string that is not
@@ -6322,7 +6328,6 @@
 │                       │       │                  https://bugzilla.redhat.com/2563044                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478508         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478652         
-│                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2562933         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563044         
 │                       │       │                  https://cert-portal.siemens.com/productcert/html/ssa-457936.
 │                       │       │                  html                                                        
@@ -6333,12 +6338,10 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1146
 │                       │       │                  91                                                          
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
-│                       │       │                  55                                                          
-│                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1154
 │                       │       │                  56                                                          
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-98648.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-98534.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98648               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:98524               
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-115456.html           
 │                       │       │                                                                              
@@ -6357,17 +6360,17 @@
 │                       │       │                  ╰ UID : bf0a4ce37adcb6ba 
 │                       │       ├ InstalledVersion: 16.2.0-3ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125709 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:a2c50955e825da1be06daeaac0e3d4f2dee8d12743dc08348e8e
-│                       │       │                   a06254b9b779 
+│                       │       ├ Fingerprint     : sha256:5fee53266a64188083ff045364d3e546008f0ae65b46aad49780
+│                       │       │                   389f22b7a35b 
 │                       │       ├ Title           : libstdc++: overflow leaves streambuf in inconsistent state
 │                       │       │                   on I/O error. 
 │                       │       ├ Description     : A flaw was found in libstdc++. When a byte-by-byte write
@@ -6407,17 +6410,17 @@
 │                       │       │                  ╰ UID : 81a8061dc550801d 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:036c9d683a152fe7c615bf95c4438051d1e33e076411a4d2d073
-│                       │       │                   489e6bf35566 
+│                       │       ├ Fingerprint     : sha256:8014868ad466c0204e0187a32f67b50c3418156a83c5fa1d1230
+│                       │       │                   2dfff539fab3 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -6454,17 +6457,17 @@
 │                       │       │                  ╰ UID : 3084799a164390de 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3a4896bd4adc5e141b71fa7398427b7ebf4aad31fe8986973a07
-│                       │       │                   c65c7d74e0da 
+│                       │       ├ Fingerprint     : sha256:7a73fe59ce2f12d52b69f198327616041fa4ecab8819f979a6ba
+│                       │       │                   3eeea3e4dc4e 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -6501,17 +6504,17 @@
 │                       │       │                  ╰ UID : 6a32e8daf38f2be0 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:13c44c8955f7e3d2592fa7fcae03044263d875f827a3afcad9b2
-│                       │       │                   927920d8fddd 
+│                       │       ├ Fingerprint     : sha256:db4bcc704a0c57b4806d638289861a3c19ae4170a7226c95a53c
+│                       │       │                   cdd2eff02925 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -6548,17 +6551,17 @@
 │                       │       │                  ╰ UID : ab745806ba7ab987 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:048c70bafd49de0cdc3436c9b73a9ccf9a2cda08ca5cad2d30b8
-│                       │       │                   31d5186a0285 
+│                       │       ├ Fingerprint     : sha256:ffe838a4907f47937c9ba25911604e850a8b40efeeac69746574
+│                       │       │                   047d8baacfae 
 │                       │       ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │       │                   runs privileged X-mount post-hooks 
 │                       │       ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -6669,17 +6672,17 @@
 │                       │       │                  ╰ UID : ab745806ba7ab987 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:0282ef31a0d15aea2b5ea616170f26894a25718ef6b55720be99
-│                       │       │                   91e8b74b32ec 
+│                       │       ├ Fingerprint     : sha256:02649cac3d32f2a35395792034df5938e4881c7055cfd6471caa
+│                       │       │                   e10db8efd375 
 │                       │       ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │       │                   cgroup migration authority 
 │                       │       ├ Description     : The nsenter --join-cgroup option opens the target
@@ -6781,17 +6784,17 @@
 │                       │       │                  ╰ UID : ab745806ba7ab987 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:f0d6c56b27cc514f1b4dafbc9e19792371cdc66e796df2eb9fed
-│                       │       │                   340a8c152bf0 
+│                       │       ├ Fingerprint     : sha256:0e666496bae8b3c0879cdeb3dcd3b4308fc30adb7ce270c2a56e
+│                       │       │                   7803b8839528 
 │                       │       ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │       │                   resolution can escape via intermediate symlinks 
 │                       │       ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -6834,17 +6837,17 @@
 │                       │       │                  ╰ UID : ab745806ba7ab987 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:fd69645a5d1445cbcbc35cf489f14c5a6d1be6d55387f34d6e55
-│                       │       │                   e0e6debe1f83 
+│                       │       ├ Fingerprint     : sha256:ebc90376b5f63fe2766d74921ee8eea1382d9215e57d00257175
+│                       │       │                   1918af6cfa7a 
 │                       │       ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │       │                   the source, allowing X-mount.owner/group/mode redirection[
 │                       │       │                   m 
@@ -6942,17 +6945,17 @@
 │                       │       │                  ╰ UID : 4b59c588a260bd29 
 │                       │       ├ InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:e9057f8016d6561511c1a0265047b5fb964822d85cc7de19d731
-│                       │       │                   49df07dc0ca5 
+│                       │       ├ Fingerprint     : sha256:cf37f4354edab794f54faca8b91ed9590b4e0423914f51f4e3f6
+│                       │       │                   7ca9c4eda732 
 │                       │       ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │       │                   runs privileged X-mount post-hooks 
 │                       │       ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -7063,17 +7066,17 @@
 │                       │       │                  ╰ UID : 4b59c588a260bd29 
 │                       │       ├ InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:512668fd18d602af4e5cda19a37b241897790fd10838d869ac94
-│                       │       │                   76fa7fe93105 
+│                       │       ├ Fingerprint     : sha256:c379cf28cd36bf368919d7ae0af631383aac6e4a0a51b769a2d7
+│                       │       │                   834ad388bad5 
 │                       │       ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │       │                   cgroup migration authority 
 │                       │       ├ Description     : The nsenter --join-cgroup option opens the target
@@ -7175,17 +7178,17 @@
 │                       │       │                  ╰ UID : 4b59c588a260bd29 
 │                       │       ├ InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:abd96962b03689329e085082298e68603dc3030a6239fd150a97
-│                       │       │                   a0edef3b3092 
+│                       │       ├ Fingerprint     : sha256:8f43503766f2885a4f9d04f8a407b93af713acf8febaf85bf864
+│                       │       │                   32ab03695994 
 │                       │       ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │       │                   resolution can escape via intermediate symlinks 
 │                       │       ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -7228,17 +7231,17 @@
 │                       │       │                  ╰ UID : 4b59c588a260bd29 
 │                       │       ├ InstalledVersion: 1:4.16.0-2+really2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3293c93b18ea7ddc5abc9c15c5fc506ea3026ca43f304dc94f54
-│                       │       │                   17334cffbfa6 
+│                       │       ├ Fingerprint     : sha256:9662cd96f507978eb509710edda74caf70d6b1f1cd13839e5601
+│                       │       │                   1e104a41d439 
 │                       │       ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │       │                   the source, allowing X-mount.owner/group/mode redirection[
 │                       │       │                   m 
@@ -7336,17 +7339,17 @@
 │                       │       │                  ╰ UID : 4840869b039d2f0 
 │                       │       ├ InstalledVersion: 1:4.19.3-2ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-56433 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:1d2546139c9986acd1327c079f65063e4c5e0283d9f9bf8a7620
-│                       │       │                   6240a6f14d61 
+│                       │       ├ Fingerprint     : sha256:f94378ab265933e2b4263fbc93dc771161c05345f3053a4e8e61
+│                       │       │                   d17085559a22 
 │                       │       ├ Title           : shadow-utils: Default subordinate ID configuration in
 │                       │       │                   /etc/login.defs could lead to compromise 
 │                       │       ├ Description     : shadow-utils (aka shadow) 4.4 through 4.17.0 establishes a
@@ -7375,7 +7378,7 @@
 │                       │       │                           ╰ V3Score : 3.6 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2025:20145            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2025:20559            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2024-56433       
 │                       │       │                  https://bugzilla.redhat.com/2334165                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2334165         
@@ -7385,9 +7388,9 @@
 │                       │       │                                                                              
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-5643
 │                       │       │                  3                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2025-20145.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2025-20559.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2025:20145               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2025:20559               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/shadow-maint/shadow/blob/e2512d5741d4a44b
 │                       │       │                  dd81a8c2d0029b6222728cf0/etc/login.defs#L238-L241           
@@ -7412,17 +7415,17 @@
 │                       │       │                  ╰ UID : f1ef8643e2787f11 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:2fb18d1d33ed769a7d436c0162bd1974442b48afbb8b0c95dce2
-│                       │       │                   9532c3ec8374 
+│                       │       ├ Fingerprint     : sha256:35c95a607964286263d1b27e41019e11eb2bf863ca9b157e2705
+│                       │       │                   d0fb6720195c 
 │                       │       ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │       │                   runs privileged X-mount post-hooks 
 │                       │       ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -7533,17 +7536,17 @@
 │                       │       │                  ╰ UID : f1ef8643e2787f11 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:0f710d72bd1bfe0f1f2c4411835f4599dd2a3cda51cf4251c824
-│                       │       │                   4feb4c695b20 
+│                       │       ├ Fingerprint     : sha256:1dfc32a1e0fd8933f89c8f5730d24d002dcecbf1f19df25886fd
+│                       │       │                   48356dda2dce 
 │                       │       ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │       │                   cgroup migration authority 
 │                       │       ├ Description     : The nsenter --join-cgroup option opens the target
@@ -7645,17 +7648,17 @@
 │                       │       │                  ╰ UID : f1ef8643e2787f11 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:d756cf320a257b1598d33d4b130e6fa67928a734c128eaf7d4bc
-│                       │       │                   ad92ee216b91 
+│                       │       ├ Fingerprint     : sha256:d736b7f859815b41929de8c25a2b2f0a438e12b1aa4f562cd87f
+│                       │       │                   37f1f8326c85 
 │                       │       ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │       │                   resolution can escape via intermediate symlinks 
 │                       │       ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -7698,17 +7701,17 @@
 │                       │       │                  ╰ UID : f1ef8643e2787f11 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:fd2422345ce51f099d12b21e9de3c971ecd749527f78fe986305
-│                       │       │                   460ce2b3edc9 
+│                       │       ├ Fingerprint     : sha256:39a869ec0414a0540fa784895395a1d82c006ac870fa06986c24
+│                       │       │                   30fd0dec33e9 
 │                       │       ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                       │       │                   the source, allowing X-mount.owner/group/mode redirection[
 │                       │       │                   m 
@@ -7806,17 +7809,17 @@
 │                       │       │                  ╰ UID : bf7b42db314c13c5 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120665 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:8595055137c92220d40720fb3f8c78baa8219c5624e989f0823e
-│                       │       │                   81ce26958e1f 
+│                       │       ├ Fingerprint     : sha256:824e571d0a623b7013567ee09d08c75d0b8876f684565155977e
+│                       │       │                   30c4f5753e86 
 │                       │       ├ Title           : openssl: OpenSSL: Server impersonation via improper ECH
 │                       │       │                   certificate validation 
 │                       │       ├ Description     : Issue summary: A TLS client using Encrypted Client Hello
@@ -7920,17 +7923,17 @@
 │                       │       │                  ╰ UID : bf7b42db314c13c5 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:4f1e878714e0b701f6739583cea272776357fbfed069af186834
-│                       │       │                   2ec47be24990 
+│                       │       ├ Fingerprint     : sha256:8066c5e342f8a746c837b6bd591ce4a38d5362b195ab2cec16e6
+│                       │       │                   4e6adc49216f 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer
 │                       │       │                   overflow during ASN.1 re-encoding 
 │                       │       ├ Description     : Issue summary: An application that parses a maliciously
@@ -8012,17 +8015,17 @@
 │                       │       │                  ╰ UID : bf7b42db314c13c5 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:d3ad5b553f447efa5d44f07065b8ddee6c9b05964ee3c45f7c8a
-│                       │       │                   254a85ae107d 
+│                       │       ├ Fingerprint     : sha256:a7467f4565d3cc80bec86a25ef796456f7ae9ab212750447fe3d
+│                       │       │                   45295d474a4d 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
 │                       │       │                   from repeated ClientHello messages 
 │                       │       ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
@@ -8123,17 +8126,17 @@
 │                       │       │                  ╰ UID : bf7b42db314c13c5 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-35190 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:c7bec95fa1e773d2aa286584977efc32afc923f18eb7677e1e77
-│                       │       │                   6793c5f1ae76 
+│                       │       ├ Fingerprint     : sha256:9e89b879de75f0a716dff1ac40aea7692fc91ef3faa76603aaaf
+│                       │       │                   54468ec2be13 
 │                       │       ├ Title           : openssl: openssl: Denial of Service via out-of-bounds read
 │                       │       │                   during TLS key-share processing 
 │                       │       ├ Description     : Issue summary: A server configured with the Suite B
@@ -8208,7 +8211,7 @@
 │                       │       │                           ╰ V3Score : 5.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-35190       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -8263,9 +8266,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-r3mj-hq6x-h82q           
 │                       │       │                                                                              
@@ -8275,7 +8278,7 @@
 │                       │       │                  7c2e5d138618105cea2152                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/ade64619df04056b3e
 │                       │       │                  5fd1c1befe9425a7c80eb6                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-35190.html            
 │                       │       │                                                                              
@@ -8296,17 +8299,17 @@
 │                       │       │                  ╰ UID : bf7b42db314c13c5 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84785 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:1e013c10d99dc39bd3f1bc3fc7874284d01a8014ba2195d80c81
-│                       │       │                   103a177fa217 
+│                       │       ├ Fingerprint     : sha256:10145280e841af211974a12325e7d335f6093a21a3546420634c
+│                       │       │                   5d3da06ee048 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │       │                   out-of-order QUIC stream fragment buffering 
 │                       │       ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -8376,7 +8379,7 @@
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-84785       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -8431,9 +8434,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-p7pj-vwgw-498c           
 │                       │       │                                                                              
@@ -8443,7 +8446,7 @@
 │                       │       │                  81596231ea6f88e7d27c6e                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/fead004f52d6e5efff
 │                       │       │                  a62019ea451218c0aa79e9                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-84785.html            
 │                       │       │                                                                              
@@ -8464,17 +8467,17 @@
 │                       │       │                  ╰ UID : bf7b42db314c13c5 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:566b873641cbdf1e6292904cfa53653c918201e5d5e10aed9d62
-│                       │       │                   a14e08ada56e 
+│                       │       ├ Fingerprint     : sha256:b442cd43c7d1e76a34969c5481cf7784b60f646bc0f5366ef7e2
+│                       │       │                   c06afada8d9c 
 │                       │       ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │       │                   memory in QUIC peer detection 
 │                       │       ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -8536,7 +8539,7 @@
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-88822       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -8591,9 +8594,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-m2vh-6qf5-47p9           
 │                       │       │                                                                              
@@ -8603,7 +8606,7 @@
 │                       │       │                  77640050b5257ed2a70e88                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/911eee8eb7550b95a2
 │                       │       │                  06f1ad8cbdb986098982f3                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-88822.html            
 │                       │       │                                                                              
@@ -8624,17 +8627,17 @@
 │                       │       │                  ╰ UID : c13f81223420ff59 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120665 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:577e406272d2a5c131f5a3f857c42c6bd8b4557a0d0e72a191c2
-│                       │       │                   e28dcb8d7a35 
+│                       │       ├ Fingerprint     : sha256:ea3cfc643a748d99db7294da1817f1f3416c1524d97970467581
+│                       │       │                   eb81fe632832 
 │                       │       ├ Title           : openssl: OpenSSL: Server impersonation via improper ECH
 │                       │       │                   certificate validation 
 │                       │       ├ Description     : Issue summary: A TLS client using Encrypted Client Hello
@@ -8738,17 +8741,17 @@
 │                       │       │                  ╰ UID : c13f81223420ff59 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120667 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:d53fa973c64103540124af7fda7286097d41b97503658cc18178
-│                       │       │                   d785f5361d47 
+│                       │       ├ Fingerprint     : sha256:a8a199a7d84c77926528a57629147cd5a72255ac4a8ef54ee46a
+│                       │       │                   2a9afb94a21e 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via heap buffer
 │                       │       │                   overflow during ASN.1 re-encoding 
 │                       │       ├ Description     : Issue summary: An application that parses a maliciously
@@ -8830,17 +8833,17 @@
 │                       │       │                  ╰ UID : c13f81223420ff59 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-123780 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:6d5588abe38a54735d637a641c4a5941c2e3d9dd39fbbb6a4f54
-│                       │       │                   4cd906a513f6 
+│                       │       ├ Fingerprint     : sha256:a6fb95197b4183e2bd7ef313e4d2af1a6a85415c48541dac4775
+│                       │       │                   1df129a7fc73 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via memory exhaustion
 │                       │       │                   from repeated ClientHello messages 
 │                       │       ├ Description     : Issue summary: A peer that can make an OpenSSL TLS or DTLS
@@ -8941,17 +8944,17 @@
 │                       │       │                  ╰ UID : c13f81223420ff59 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-35190 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:8b8d412af9b5c5cf93972f00fec43aa6c8da7ce4a4e5849e5e96
-│                       │       │                   731740f6af5d 
+│                       │       ├ Fingerprint     : sha256:7431b0c52d2c2a1e0eac775fcb478db0744462109a2825f70ffc
+│                       │       │                   0cf870e411d4 
 │                       │       ├ Title           : openssl: openssl: Denial of Service via out-of-bounds read
 │                       │       │                   during TLS key-share processing 
 │                       │       ├ Description     : Issue summary: A server configured with the Suite B
@@ -9026,7 +9029,7 @@
 │                       │       │                           ╰ V3Score : 5.9 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-35190       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -9081,9 +9084,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-r3mj-hq6x-h82q           
 │                       │       │                                                                              
@@ -9093,7 +9096,7 @@
 │                       │       │                  7c2e5d138618105cea2152                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/ade64619df04056b3e
 │                       │       │                  5fd1c1befe9425a7c80eb6                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-35190.html            
 │                       │       │                                                                              
@@ -9114,17 +9117,17 @@
 │                       │       │                  ╰ UID : c13f81223420ff59 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84785 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:5e93b20ebef83ab31972ddc56d1881e132b10024cf447055e4db
-│                       │       │                   b33f5f7c2692 
+│                       │       ├ Fingerprint     : sha256:3e2563b61c3e3358614f0fecb8ea2c03a11648e2f0acbd348c9b
+│                       │       │                   8fbb579ad755 
 │                       │       ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │       │                   out-of-order QUIC stream fragment buffering 
 │                       │       ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -9194,7 +9197,7 @@
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-84785       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -9249,9 +9252,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-p7pj-vwgw-498c           
 │                       │       │                                                                              
@@ -9261,7 +9264,7 @@
 │                       │       │                  81596231ea6f88e7d27c6e                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/fead004f52d6e5efff
 │                       │       │                  a62019ea451218c0aa79e9                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-84785.html            
 │                       │       │                                                                              
@@ -9282,17 +9285,17 @@
 │                       │       │                  ╰ UID : c13f81223420ff59 
 │                       │       ├ InstalledVersion: 4.0.3-1ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:0df90d3b26da249af9f97e696c15e830b822421a2fbf3480a62c
-│                       │       │                   e0881b7610f0 
+│                       │       ├ Fingerprint     : sha256:e4eaaa6e1ec8bd7fc96f40a86f255f1932573f148f4c47d65f17
+│                       │       │                   55982ee5921d 
 │                       │       ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │       │                   memory in QUIC peer detection 
 │                       │       ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -9354,7 +9357,7 @@
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111468           
+│                       │       │                  https://access.redhat.com/errata/RHSA-2026:111466           
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2026-88822       
 │                       │       │                  https://bugzilla.redhat.com/2570341                         
 │                       │       │                  https://bugzilla.redhat.com/2570545                         
@@ -9409,9 +9412,9 @@
 │                       │       │                  1                                                           
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-9569
 │                       │       │                  2                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-111468.html       
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-111466.html        
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111468              
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:111466              
 │                       │       │                                                                              
 │                       │       │                  https://github.com/advisories/GHSA-m2vh-6qf5-47p9           
 │                       │       │                                                                              
@@ -9421,7 +9424,7 @@
 │                       │       │                  77640050b5257ed2a70e88                                      
 │                       │       │                  https://github.com/openssl/openssl/commit/911eee8eb7550b95a2
 │                       │       │                  06f1ad8cbdb986098982f3                                      
-│                       │       │                  https://issues.redhat.com/browse/RHEL-289828                
+│                       │       │                  https://issues.redhat.com/browse/RHEL-289840                
 │                       │       │                                                                              
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-88822.html            
 │                       │       │                                                                              
@@ -9442,17 +9445,17 @@
 │                       │       │                  ╰ UID : 15391a358381e6cc 
 │                       │       ├ InstalledVersion: 1:4.19.3-2ubuntu2.2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2024-56433 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:1599483f9861e94483331ee7df60197bab75e95822031d2bb8dc
-│                       │       │                   a2d370807b21 
+│                       │       ├ Fingerprint     : sha256:f57e9ef2465c630444aef6b32862e5ef02bd5271e0781fc3a65e
+│                       │       │                   1a557737a80c 
 │                       │       ├ Title           : shadow-utils: Default subordinate ID configuration in
 │                       │       │                   /etc/login.defs could lead to compromise 
 │                       │       ├ Description     : shadow-utils (aka shadow) 4.4 through 4.17.0 establishes a
@@ -9481,7 +9484,7 @@
 │                       │       │                           ╰ V3Score : 3.6 
 │                       │       ├ References                                                                   
 │                       │       │                  ────────────────────────────────────────────────────────────
-│                       │       │                  https://access.redhat.com/errata/RHSA-2025:20145            
+│                       │       │                  https://access.redhat.com/errata/RHSA-2025:20559            
 │                       │       │                  https://access.redhat.com/security/cve/CVE-2024-56433       
 │                       │       │                  https://bugzilla.redhat.com/2334165                         
 │                       │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2334165         
@@ -9491,9 +9494,9 @@
 │                       │       │                                                                              
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-5643
 │                       │       │                  3                                                           
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2025-20145.html        
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2025-20559.html         
 │                       │       │                                                                              
-│                       │       │                  https://errata.rockylinux.org/RLSA-2025:20145               
+│                       │       │                  https://errata.rockylinux.org/RLSA-2025:20559               
 │                       │       │                                                                              
 │                       │       │                  https://github.com/shadow-maint/shadow/blob/e2512d5741d4a44b
 │                       │       │                  dd81a8c2d0029b6222728cf0/etc/login.defs#L238-L241           
@@ -9510,7 +9513,104 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2024-56433             
 │                       │       ├ PublishedDate   : 2024-12-26T09:15:07.267Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:19:16.297Z 
-│                       ├ [97]  ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [97]  ╭ VulnerabilityID : CVE-2026-155025 
+│                       │       ├ PkgID           : sudo@1.9.17p2-7ubuntu5.1 
+│                       │       ├ PkgName         : sudo 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5.1?arch=amd64&d
+│                       │       │                  │       istro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 9925c734a01c4c68 
+│                       │       ├ InstalledVersion: 1.9.17p2-7ubuntu5.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-155025 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:0e2d0ecad758521e05eb177a5ba91370e455a73a133f95a9f2dd
+│                       │       │                   d36ec8c2256e 
+│                       │       ├ Title           : Sudo 1.9.9 through 1.9.17p2 contains a double free
+│                       │       │                   vulnerability in th ... 
+│                       │       ├ Description     : Sudo 1.9.9 through 1.9.17p2 contains a double free
+│                       │       │                   vulnerability in the DSO-based command intercept
+│                       │       │                   implementation in src/exec_intercept.c. Local users running
+│                       │       │                    commands under intercept or log_subcmds policies can skip
+│                       │       │                   the InterceptHello exchange to trigger use-after-free and
+│                       │       │                   double free, corrupting heap memory and crashing sudo. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-415
+│                       │       ├ VendorSeverity   ╭ azure : 3 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec
+│                       │       │                  _intercept.c#L189-L219                                      
+│                       │       │                  https://github.com/sudo-project/sudo/commit/508b5673d73d3cae
+│                       │       │                  ce10ccc3ab46297e34337763                                    
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-155025            
+│                       │       │                                                                              
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-155025            
+│                       │       │                                                                              
+│                       │       │                  https://www.vulncheck.com/advisories/sudo-1.9.9-through-1.9-
+│                       │       │                  17p2-double-free-via-dso-based-intercept-cleanup            
+│                       │       ├ PublishedDate   : 2026-12-17T15:26:17.117Z 
+│                       │       ╰ LastModifiedDate: 2026-12-17T16:35:40.943Z 
+│                       ├ [98]  ╭ VulnerabilityID : CVE-2026-155918 
+│                       │       ├ PkgID           : sudo@1.9.17p2-7ubuntu5.1 
+│                       │       ├ PkgName         : sudo 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5.1?arch=amd64&d
+│                       │       │                  │       istro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 9925c734a01c4c68 
+│                       │       ├ InstalledVersion: 1.9.17p2-7ubuntu5.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-155918 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:2de17c26ba618f0ade680856892d9defc9dc4cf813e7597317b8
+│                       │       │                   03fadd094a4c 
+│                       │       ├ Title           : Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation
+│                       │       │                    vulnerabil ... 
+│                       │       ├ Description     : Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation
+│                       │       │                    vulnerability that allows local users to bypass site
+│                       │       │                   Defaults settings because sudo_sss_getdefs() treats failed
+│                       │       │                   SSSD cn=defaults queries as non-fatal. Users with an SSSD
+│                       │       │                   sudo rule can freeze their sudo process via the cgroup v2
+│                       │       │                   freezer until sssd_sudo drops the connection, losing
+│                       │       │                   runas_default and running commands as root. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-636
+│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ References                                                                   
+│                       │       │                  ────────────────────────────────────────────────────────────
+│                       │       │                  https://github.com/sudo-project/sudo                        
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/
+│                       │       │                  sudoers/sssd.c#L759-L774                                    
+│                       │       │                  https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/
+│                       │       │                  sudoers/sudoers.c#L247-L254                                 
+│                       │       │                  https://github.com/sudo-project/sudo/commit/202323bcec3d0b15
+│                       │       │                  0a24e0f50873ffc98e55ee74                                    
+│                       │       │                  https://github.com/sudo-project/sudo/commit/f18a2a7479d03cb1
+│                       │       │                  01b9850ac7cec35c42ac3a3b                                    
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-155918            
+│                       │       │                                                                              
+│                       │       │                  https://www.vulncheck.com/advisories/sudo-1.8.6-through-1.9-
+│                       │       │                  17p2-privilege-escalation-via-sssd-defaults-query-failure   
+│                       │       ├ PublishedDate   : 2026-12-18T21:18:28.66Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T15:36:44.427Z 
+│                       ├ [99]  ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -9518,111 +9618,17 @@
 │                       │       │                  ╰ UID : a89cf99ad37d0661 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:53d823f5c4eb8e73745b323e37c237b1ee262aaff5ab9eaf638d
-│                       │       │                   a733f3e765c5 
-│                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
-│                       │       │                   terminals via logger command 
-│                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
-│                       │       │                   sequences to the terminals of arbitrary users when a
-│                       │       │                   "logger -p emerg" command is executed, if ForwardToWall=yes
-│                       │       │                    is set. 
-│                       │       ├ Severity        : LOW 
-│                       │       ├ CweIDs                  
-│                       │       │                  ───────
-│                       │       │                  CWE-669
-│                       │       ├ VendorSeverity   ╭ nvd   : 1 
-│                       │       │                  ├ redhat: 1 
-│                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
-│                       │       │                  │        │           L/A:N 
-│                       │       │                  │        ╰ V3Score : 3.3 
-│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                       │       │                           │           L/A:N 
-│                       │       │                           ╰ V3Score : 2.9 
-│                       │       ├ References                                                               
-│                       │       │                  ────────────────────────────────────────────────────────
-│                       │       │                  http://www.openwall.com/lists/oss-security/2026/05/05/1 
-│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-40228   
-│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-40228         
-│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-40228         
-│                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
-│                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
-│                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [98]  ╭ VulnerabilityID : CVE-2026-40228 
-│                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
-│                       │       ├ PkgName         : systemd-cryptsetup 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
-│                       │       │                  │       h=amd64&distro=ubuntu-26.10 
-│                       │       │                  ╰ UID : 765a7d2e7553b09 
-│                       │       ├ InstalledVersion: 261.3-0ubuntu3 
-│                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
-│                       │       ├ SeveritySource  : ubuntu 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
-│                       │       ├ DataSource       ╭ ID  : ubuntu 
-│                       │       │                  ├ Name: Ubuntu CVE Tracker 
-│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:1cc334d1ab29521b2f93efe0c52b8c23f01fb3455dc011a16193
-│                       │       │                   90ef1b8566c2 
-│                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
-│                       │       │                   terminals via logger command 
-│                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
-│                       │       │                   sequences to the terminals of arbitrary users when a
-│                       │       │                   "logger -p emerg" command is executed, if ForwardToWall=yes
-│                       │       │                    is set. 
-│                       │       ├ Severity        : LOW 
-│                       │       ├ CweIDs                  
-│                       │       │                  ───────
-│                       │       │                  CWE-669
-│                       │       ├ VendorSeverity   ╭ nvd   : 1 
-│                       │       │                  ├ redhat: 1 
-│                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
-│                       │       │                  │        │           L/A:N 
-│                       │       │                  │        ╰ V3Score : 3.3 
-│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:
-│                       │       │                           │           L/A:N 
-│                       │       │                           ╰ V3Score : 2.9 
-│                       │       ├ References                                                               
-│                       │       │                  ────────────────────────────────────────────────────────
-│                       │       │                  http://www.openwall.com/lists/oss-security/2026/05/05/1 
-│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-40228   
-│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-40228         
-│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-40228         
-│                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
-│                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
-│                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [99]  ╭ VulnerabilityID : CVE-2026-40228 
-│                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
-│                       │       ├ PkgName         : systemd-resolved 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
-│                       │       │                  │       amd64&distro=ubuntu-26.10 
-│                       │       │                  ╰ UID : a96294e31c947047 
-│                       │       ├ InstalledVersion: 261.3-0ubuntu3 
-│                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
-│                       │       ├ SeveritySource  : ubuntu 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
-│                       │       ├ DataSource       ╭ ID  : ubuntu 
-│                       │       │                  ├ Name: Ubuntu CVE Tracker 
-│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:67a8cb673ce2e0ae05b64321c3285d4fef75d7278b2d205188ec
-│                       │       │                   3bff4f5f36ac 
+│                       │       ├ Fingerprint     : sha256:68ba3d1b0c0f9069147ff5273a2a1ace13bf81e67c7b7ce6c025
+│                       │       │                   4402ae3be58b 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -9652,24 +9658,24 @@
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
 │                       ├ [100] ╭ VulnerabilityID : CVE-2026-40228 
-│                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
-│                       │       ├ PkgName         : systemd-sysv 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
-│                       │       │                  │       4&distro=ubuntu-26.10 
-│                       │       │                  ╰ UID : fc38e9e705f3b713 
+│                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
+│                       │       ├ PkgName         : systemd-cryptsetup 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
+│                       │       │                  │       h=amd64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 765a7d2e7553b09 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:a46914d7e6ae07bb28fef19eb977061cd64c01d8ade64b476d21
-│                       │       │                   ff7e19ecbac4 
+│                       │       ├ Fingerprint     : sha256:6263b217172aec0aa44af8e6d7880dd5bbe95acc24cde1ec4336
+│                       │       │                   4e26937f0c93 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -9699,24 +9705,24 @@
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
 │                       ├ [101] ╭ VulnerabilityID : CVE-2026-40228 
-│                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
-│                       │       ├ PkgName         : systemd-timesyncd 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
-│                       │       │                  │       =amd64&distro=ubuntu-26.10 
-│                       │       │                  ╰ UID : 520c13ca690c70b9 
+│                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
+│                       │       ├ PkgName         : systemd-resolved 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
+│                       │       │                  │       amd64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : a96294e31c947047 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:d18dc32387a663e1c8ad9eb605346086c8d22407f2adae5de519
-│                       │       │                   7e9e7a3b912d 
+│                       │       ├ Fingerprint     : sha256:e31d07ce1cc7a3cb921a53623d31326ca30dde079944caeb159f
+│                       │       │                   d3e47387c8d5 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -9746,24 +9752,24 @@
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
 │                       ├ [102] ╭ VulnerabilityID : CVE-2026-40228 
-│                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
-│                       │       ├ PkgName         : systemd-tpm 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
-│                       │       │                  │       &distro=ubuntu-26.10 
-│                       │       │                  ╰ UID : 3155a075ce04fbfd 
+│                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
+│                       │       ├ PkgName         : systemd-sysv 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
+│                       │       │                  │       4&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : fc38e9e705f3b713 
 │                       │       ├ InstalledVersion: 261.3-0ubuntu3 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:b1af8e7f9f95f01f0f9aa4789ced64fd2035f14017b51d6889c1
-│                       │       │                   5dbfd21a9e10 
+│                       │       ├ Fingerprint     : sha256:19b8e1391d35d4b4ba8debdc4e7c244c6c286a0739cb8d396080
+│                       │       │                   9b1f27e78a00 
 │                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
 │                       │       │                   terminals via logger command 
 │                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
@@ -9792,7 +9798,101 @@
 │                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [103] ╭ VulnerabilityID : CVE-2026-18477 
+│                       ├ [103] ╭ VulnerabilityID : CVE-2026-40228 
+│                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
+│                       │       ├ PkgName         : systemd-timesyncd 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
+│                       │       │                  │       =amd64&distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 520c13ca690c70b9 
+│                       │       ├ InstalledVersion: 261.3-0ubuntu3 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:d3fb2b8fabdb35eae4919880eff0dba33d1ea262f5259762b441
+│                       │       │                   1de7d2935c73 
+│                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
+│                       │       │                   terminals via logger command 
+│                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
+│                       │       │                   sequences to the terminals of arbitrary users when a
+│                       │       │                   "logger -p emerg" command is executed, if ForwardToWall=yes
+│                       │       │                    is set. 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-669
+│                       │       ├ VendorSeverity   ╭ nvd   : 1 
+│                       │       │                  ├ redhat: 1 
+│                       │       │                  ╰ ubuntu: 1 
+│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           L/A:N 
+│                       │       │                  │        ╰ V3Score : 3.3 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           L/A:N 
+│                       │       │                           ╰ V3Score : 2.9 
+│                       │       ├ References                                                               
+│                       │       │                  ────────────────────────────────────────────────────────
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/05/05/1 
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-40228   
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-40228         
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-40228         
+│                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
+│                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
+│                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
+│                       ├ [104] ╭ VulnerabilityID : CVE-2026-40228 
+│                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
+│                       │       ├ PkgName         : systemd-tpm 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
+│                       │       │                  │       &distro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 3155a075ce04fbfd 
+│                       │       ├ InstalledVersion: 261.3-0ubuntu3 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-40228 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:21c5b45228b581614b52c41132eb32cb5e6d091edb9c0c4a6bd1
+│                       │       │                   65bb1dfd773a 
+│                       │       ├ Title           : systemd: systemd-journald: Unintended output to user
+│                       │       │                   terminals via logger command 
+│                       │       ├ Description     : In systemd 259, systemd-journald can send ANSI escape
+│                       │       │                   sequences to the terminals of arbitrary users when a
+│                       │       │                   "logger -p emerg" command is executed, if ForwardToWall=yes
+│                       │       │                    is set. 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ CweIDs                  
+│                       │       │                  ───────
+│                       │       │                  CWE-669
+│                       │       ├ VendorSeverity   ╭ nvd   : 1 
+│                       │       │                  ├ redhat: 1 
+│                       │       │                  ╰ ubuntu: 1 
+│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           L/A:N 
+│                       │       │                  │        ╰ V3Score : 3.3 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           L/A:N 
+│                       │       │                           ╰ V3Score : 2.9 
+│                       │       ├ References                                                               
+│                       │       │                  ────────────────────────────────────────────────────────
+│                       │       │                  http://www.openwall.com/lists/oss-security/2026/05/05/1 
+│                       │       │                  https://access.redhat.com/security/cve/CVE-2026-40228   
+│                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-40228         
+│                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-40228         
+│                       │       │                  https://www.openwall.com/lists/oss-security/2026/04/08/1
+│                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
+│                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
+│                       ├ [105] ╭ VulnerabilityID : CVE-2026-18477 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -9800,17 +9900,17 @@
 │                       │       │                  ╰ UID : 44fb156c8aa724a2 
 │                       │       ├ InstalledVersion: 1.35+dfsg-5ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18477 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3afba2d69d9e6997a97fcc37cb62f86497933556d7eea12ffe95
-│                       │       │                   d2bb91e7411a 
+│                       │       ├ Fingerprint     : sha256:32f12bd86902aa21a0b12a5b9aca590b1545bbad613283996ddb
+│                       │       │                   0c722776588d 
 │                       │       ├ Title           : tar: tar: TOCTOU in incremental dumpdir 'X' rename handling
 │                       │       │                    allows restore path escape 
 │                       │       ├ Description     : A TOCTOU (Time-of-Check Time-of-Use) vulnerability in GNU
@@ -9863,8 +9963,8 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704 
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-61586.html         
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:61586                
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-61581.html          
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:61581                
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-18477.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-70390.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-18477              
@@ -9872,7 +9972,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18477              
 │                       │       ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
 │                       │       ╰ LastModifiedDate: 2026-12-22T15:18:49.673Z 
-│                       ├ [104] ╭ VulnerabilityID : CVE-2026-18508 
+│                       ├ [106] ╭ VulnerabilityID : CVE-2026-18508 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -9880,17 +9980,17 @@
 │                       │       │                  ╰ UID : 44fb156c8aa724a2 
 │                       │       ├ InstalledVersion: 1.35+dfsg-5ubuntu1 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-18508 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:3e6bb9aa01806cca0622d656bbd962e98e0f42379fa87c54ef7f
-│                       │       │                   dd6ce77cd58a 
+│                       │       ├ Fingerprint     : sha256:bccefc1625c1ddd5c2b907909c0a0cbe629b1d6b728cace76c0c
+│                       │       │                   61b3b60cbcf8 
 │                       │       ├ Title           : tar: tar: --one-top-level hardlink targets not confined to
 │                       │       │                   top-level directory enabling arbitrary file overwrite 
 │                       │       ├ Description     : A flaw was found in GNU tar. When extracting an archive
@@ -9938,8 +10038,8 @@
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18477
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18508
 │                       │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5704 
-│                       │       │                  https://errata.almalinux.org/10/ALSA-2026-61586.html         
-│                       │       │                  https://errata.rockylinux.org/RLSA-2026:61586                
+│                       │       │                  https://errata.almalinux.org/9/ALSA-2026-61581.html          
+│                       │       │                  https://errata.rockylinux.org/RLSA-2026:61581                
 │                       │       │                  https://linux.oracle.com/cve/CVE-2026-18508.html             
 │                       │       │                  https://linux.oracle.com/errata/ELSA-2026-70390.html         
 │                       │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-18508              
@@ -9947,7 +10047,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18508              
 │                       │       ├ PublishedDate   : 2026-08-03T16:16:28.387Z 
 │                       │       ╰ LastModifiedDate: 2026-12-22T15:18:49.97Z 
-│                       ├ [105] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [107] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -9955,17 +10055,17 @@
 │                       │       │                  ╰ UID : 8fc50731715a0b29 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-76642 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:b07255464ce7974d81d0d03e65a042adab156f3ad68e26c34951
-│                       │       │                   7e07270725c3 
+│                       │       ├ Fingerprint     : sha256:5e250807c9f2c62b290819b6d9b74a09bf44ba571bb3576b30d7
+│                       │       │                   f9e9cf8b0252 
 │                       │       ├ Title           : util-linux: util-linux: failed external mount helper still
 │                       │       │                   runs privileged X-mount post-hooks 
 │                       │       ├ Description     : util-linux versions through 2.41.5 and 2.42.2 fail to check
@@ -10068,7 +10168,7 @@
 │                       │       │                  vilege-escalation-via-failed-mount-helper                   
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [106] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [108] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -10076,17 +10176,17 @@
 │                       │       │                  ╰ UID : 8fc50731715a0b29 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78408 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:c54f34e9f804e5a0fb19e99747536a9ee102405356f8dff21a73
-│                       │       │                   160e11d2c54a 
+│                       │       ├ Fingerprint     : sha256:10cc47a96ab4d0bd054b8e2216765d8f4b6831309be4d36ca673
+│                       │       │                   0b8efb12d498 
 │                       │       ├ Title           : util-linux: util-linux: nsenter --join-cgroup leaks root
 │                       │       │                   cgroup migration authority 
 │                       │       ├ Description     : The nsenter --join-cgroup option opens the target
@@ -10180,7 +10280,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78408             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [107] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [109] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -10188,17 +10288,17 @@
 │                       │       │                  ╰ UID : 8fc50731715a0b29 
 │                       │       ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                       │       │                  │         2732153abaac0d8e2d085 
-│                       │       │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                       │       │                            fb3b18df05222a17a1f62 
+│                       │       ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                       │       │                  │         94ae2b9bd84649a0fe047 
+│                       │       │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                       │       │                            6ab663a4a472a7401c11f 
 │                       │       ├ SeveritySource  : ubuntu 
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78409 
 │                       │       ├ DataSource       ╭ ID  : ubuntu 
 │                       │       │                  ├ Name: Ubuntu CVE Tracker 
 │                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                       │       ├ Fingerprint     : sha256:40d7f576907ecded0e1eb09656ff25fd3d694d89c2313686e6a3
-│                       │       │                   00a3ca3c782c 
+│                       │       ├ Fingerprint     : sha256:d5fd248332d0cd08eb3d83e8bea8bc277f878f3f782c124390d8
+│                       │       │                   ca2a599e8db3 
 │                       │       ├ Title           : util-linux: util-linux: X-mount.subdir detached-tree
 │                       │       │                   resolution can escape via intermediate symlinks 
 │                       │       ├ Description     : The X-mount.subdir option uses a detached-tree fast path on
@@ -10233,7 +10333,7 @@
 │                       │       │                  https://www.cve.org/CVERecord?id=CVE-2026-78409             
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ╰ [108] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ╰ [110] ╭ VulnerabilityID : CVE-2026-78410 
 │                               ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                               ├ PkgName         : util-linux 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -10241,17 +10341,17 @@
 │                               │                  ╰ UID : 8fc50731715a0b29 
 │                               ├ InstalledVersion: 2.42.2-1ubuntu2 
 │                               ├ Status          : affected 
-│                               ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c6
-│                               │                  │         2732153abaac0d8e2d085 
-│                               │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5e
-│                               │                            fb3b18df05222a17a1f62 
+│                               ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a89872
+│                               │                  │         94ae2b9bd84649a0fe047 
+│                               │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b119
+│                               │                            6ab663a4a472a7401c11f 
 │                               ├ SeveritySource  : ubuntu 
 │                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-78410 
 │                               ├ DataSource       ╭ ID  : ubuntu 
 │                               │                  ├ Name: Ubuntu CVE Tracker 
 │                               │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
-│                               ├ Fingerprint     : sha256:043331b5c02c7b222d6a9d6147cd5e1b3a4f807653e7358292bb
-│                               │                   4410d07609c0 
+│                               ├ Fingerprint     : sha256:add84c93f515d1ab416bcd17e6335526ff9107c9a661764d7f60
+│                               │                   bd49d27e81d7 
 │                               ├ Title           : util-linux: util-linux: restricted bind mounts do not pin
 │                               │                   the source, allowing X-mount.owner/group/mode redirection[
 │                               │                   m 
@@ -10355,18 +10455,18 @@
 │                             │                  ╰ UID : fb75cc968ac3dc0d 
 │                             ├ InstalledVersion: 0.13.0 
 │                             ├ Status          : affected 
-│                             ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c627
-│                             │                  │         32153abaac0d8e2d085 
-│                             │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5efb
-│                             │                            3b18df05222a17a1f62 
+│                             ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a8987294
+│                             │                  │         ae2b9bd84649a0fe047 
+│                             │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b1196a
+│                             │                            b663a4a472a7401c11f 
 │                             ├ SeveritySource  : ghsa 
 │                             ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-142242 
 │                             ├ DataSource       ╭ ID  : ghsa 
 │                             │                  ├ Name: GitHub Security Advisory Maven 
 │                             │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
 │                             │                          osystem%3Amaven 
-│                             ├ Fingerprint     : sha256:f5e8f91fe8161b152abef314c20109ec246bb9da922666a3bda69b
-│                             │                   3c55cc9979 
+│                             ├ Fingerprint     : sha256:ecd8c0f398c0eba299dc9684839997a3f1d224fbe6123993d3d8a7
+│                             │                   ddbdca98df 
 │                             ├ Title           : JWT vulnerable to memory exhaustion through unbounded JWE
 │                             │                   decompression 
 │                             ├ Description     : JJWT through 0.13.0 contains an unbounded decompression
@@ -10414,16 +10514,16 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c627
-                        │     │                  │         32153abaac0d8e2d085 
-                        │     │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5efb
-                        │     │                            3b18df05222a17a1f62 
+                        │     ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a8987294
+                        │     │                  │         ae2b9bd84649a0fe047 
+                        │     │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b1196a
+                        │     │                            b663a4a472a7401c11f 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97044 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:f0942cac6de56bfc087d7fa34141aa5176f9fc484f7458b903ff7c
-                        │     │                   1bc900dd69 
+                        │     ├ Fingerprint     : sha256:e5d78d58103b4eb62bce4298c8c31ab24562d014bc81ec7d0ec5ec
+                        │     │                   c5c7d68665 
                         │     ├ Title           : net/http: golang: golang: Denial of Service via unrestricted
                         │     │                   DNS label length in Unicode hostname conversion 
                         │     ├ Description     : Conversion of Unicode hostnames to ASCII did not limit the
@@ -10474,16 +10574,16 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c627
-                        │     │                  │         32153abaac0d8e2d085 
-                        │     │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5efb
-                        │     │                            3b18df05222a17a1f62 
+                        │     ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a8987294
+                        │     │                  │         ae2b9bd84649a0fe047 
+                        │     │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b1196a
+                        │     │                            b663a4a472a7401c11f 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97048 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:b7d285a834e1fa439d28044e4c460699141579c59b80f36850c98c
-                        │     │                   ffc8687669 
+                        │     ├ Fingerprint     : sha256:61b9193b000509f5534675624a6175b5a9cbf5d915b442759aada3
+                        │     │                   f4c6f60f21 
                         │     ├ Title           : A maliciously-crafted Content-Type or Content-Disposition
                         │     │                   header could ... 
                         │     ├ Description     : A maliciously-crafted Content-Type or Content-Disposition
@@ -10523,16 +10623,16 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c627
-                        │     │                  │         32153abaac0d8e2d085 
-                        │     │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5efb
-                        │     │                            3b18df05222a17a1f62 
+                        │     ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a8987294
+                        │     │                  │         ae2b9bd84649a0fe047 
+                        │     │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b1196a
+                        │     │                            b663a4a472a7401c11f 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97049 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:d727933ef7f5d48ec53342b79cab3c7086d62e798ff06655d807b1
-                        │     │                   ff1f28ebc9 
+                        │     ├ Fingerprint     : sha256:ae37d8903fef7d2876f088ea03bb2d6c2d0c839f16b9aa59bff50f
+                        │     │                   6d6117efb5 
                         │     ├ Title           : A Content-Disposition header containing a small field and/or
                         │     │                   file name ... 
                         │     ├ Description     : A Content-Disposition header containing a small field and/or
@@ -10571,16 +10671,16 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c627
-                        │     │                  │         32153abaac0d8e2d085 
-                        │     │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5efb
-                        │     │                            3b18df05222a17a1f62 
+                        │     ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a8987294
+                        │     │                  │         ae2b9bd84649a0fe047 
+                        │     │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b1196a
+                        │     │                            b663a4a472a7401c11f 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97050 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:f202f8645c197e5556a17e2c792173c73c1685e82e3831c8fd659c
-                        │     │                   f06dd3a96e 
+                        │     ├ Fingerprint     : sha256:8709151be310bede9cc402d6e3f863f7d72acbd6dde7619128c9cd
+                        │     │                   e911289e02 
                         │     ├ Title           : When using the ReportErrorsWithLegacySemantics(true) option
                         │     │                   (always se ... 
                         │     ├ Description     : When using the ReportErrorsWithLegacySemantics(true) option
@@ -10621,16 +10721,16 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c627
-                        │     │                  │         32153abaac0d8e2d085 
-                        │     │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5efb
-                        │     │                            3b18df05222a17a1f62 
+                        │     ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a8987294
+                        │     │                  │         ae2b9bd84649a0fe047 
+                        │     │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b1196a
+                        │     │                            b663a4a472a7401c11f 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97053 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:8d8a79aeaa7f9c6369194212f1bb7fcefce067266eaadfd1297d8c
-                        │     │                   ef5dd82f4f 
+                        │     ├ Fingerprint     : sha256:16eb36de67c690e25178dfb445e25a852f29fa95fc9a8941b39452
+                        │     │                   2d00065d74 
                         │     ├ Title           : Under certain circumstances, an HTTPS proxy could observe the
                         │     │                    content  ... 
                         │     ├ Description     : Under certain circumstances, an HTTPS proxy could observe the
@@ -10676,16 +10776,16 @@
                         │     ├ InstalledVersion: v1.27.3 
                         │     ├ FixedVersion    : 1.26.12, 1.27.5 
                         │     ├ Status          : fixed 
-                        │     ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c627
-                        │     │                  │         32153abaac0d8e2d085 
-                        │     │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5efb
-                        │     │                            3b18df05222a17a1f62 
+                        │     ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a8987294
+                        │     │                  │         ae2b9bd84649a0fe047 
+                        │     │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b1196a
+                        │     │                            b663a4a472a7401c11f 
                         │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97047 
                         │     ├ DataSource       ╭ ID  : govulndb 
                         │     │                  ├ Name: The Go Vulnerability Database 
                         │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                        │     ├ Fingerprint     : sha256:d7ab4e9b5f18dd55cb01f2ee0b2d2e939bbb920e600327c70e584d
-                        │     │                   efdb3a023a 
+                        │     ├ Fingerprint     : sha256:b28bff59e8c551ed48e9fc54abc2dcb9a388ebddee73b569231ab1
+                        │     │                   cb29e61bd4 
                         │     ├ Title           : A malicious backend returning a very large number of trailers
                         │     │                    could ca ... 
                         │     ├ Description     : A malicious backend returning a very large number of trailers
@@ -10745,16 +10845,16 @@
                               ├ InstalledVersion: v1.27.3 
                               ├ FixedVersion    : 1.26.11, 1.27.4 
                               ├ Status          : fixed 
-                              ├ Layer            ╭ Digest: sha256:00a5d622fc70ebd1bc59da5ac6caa474d943eed70c627
-                              │                  │         32153abaac0d8e2d085 
-                              │                  ╰ DiffID: sha256:a7d90eb2a530d26c6399a608f3eb6daa59eab5bdd5efb
-                              │                            3b18df05222a17a1f62 
+                              ├ Layer            ╭ Digest: sha256:0dc6858c58d83dbd1f1989b6ba6820a5b9562a8987294
+                              │                  │         ae2b9bd84649a0fe047 
+                              │                  ╰ DiffID: sha256:c784da01c21d7b8fa1e8966c6933cece9452b01b1196a
+                              │                            b663a4a472a7401c11f 
                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
                               ├ DataSource       ╭ ID  : govulndb 
                               │                  ├ Name: The Go Vulnerability Database 
                               │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                              ├ Fingerprint     : sha256:5b231fa41c0c43c0959334d1217653822d32d5822e7e755efe944a
-                              │                   242445d3d9 
+                              ├ Fingerprint     : sha256:5e98824c926ef91a6545a45fdd8d58ffb924229613b7e14148a4f6
+                              │                   2426126df7 
                               ├ Title           : net/http: golang: net/http: Denial of Service via race
                               │                   condition when handling oversized HTTP/1 requests 
                               ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
@@ -10784,7 +10884,7 @@
                               │                            ╰ V3Score : 5.9 
                               ├ References                                                                    
                               │                  ─────────────────────────────────────────────────────────────
-                              │                  https://access.redhat.com/errata/RHSA-2026:102587            
+                              │                  https://access.redhat.com/errata/RHSA-2026:102586            
                               │                  https://access.redhat.com/security/cve/CVE-2026-97054        
                               │                  https://bugzilla.redhat.com/2571442                          
                               │                  https://bugzilla.redhat.com/2571443                          
@@ -10823,8 +10923,8 @@
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
                               │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-                              │                  https://errata.almalinux.org/10/ALSA-2026-102587.html        
-                              │                  https://errata.rockylinux.org/RLSA-2026:102587               
+                              │                  https://errata.almalinux.org/9/ALSA-2026-102586.html         
+                              │                  https://errata.rockylinux.org/RLSA-2026:102586               
                               │                  https://go.dev/cl/862185                                     
                               │                  https://go.dev/issue/82563                                   
                               │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
