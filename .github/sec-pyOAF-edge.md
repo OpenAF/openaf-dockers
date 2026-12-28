@@ -20,8 +20,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:f8fa91dbbbc668d8a88ea910911372820dcd3624be4897b7d1e70
-│                       │      │                   4ef37f220c5 
+│                       │      ├ Fingerprint     : sha256:f6c8bbff0276a3b2735765fbbaf84c564cc1eeec90ad454f1d554
+│                       │      │                   6a421f6533b 
 │                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
 │                       │      │                   resume offset exceeds the reported file size 
 │                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -68,8 +68,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:0accd77964e248e1ef98779ad1b1ad4e46acd923e42d3f4958d26
-│                       │      │                   f57d75b36a4 
+│                       │      ├ Fingerprint     : sha256:8a40c06cdd2025097f89468627fecb866f35566967d02e6991265
+│                       │      │                   9eb9059eccb 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
 │                       │      │                   in awk_sub() function 
 │                       │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -114,8 +114,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:614795007b7b9faf91558c98f6ff984731727b0e62a1dcd635c84
-│                       │      │                   63a9f520494 
+│                       │      ├ Fingerprint     : sha256:a7984a9f48db9c36709717db0b271e16ee263287a0583a75547ac
+│                       │      │                   5bbcbd0fb19 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
 │                       │      │                   evalcommand() function 
 │                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -161,8 +161,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:630e5cc5718253d321fbb177a31e877514fc8ec5bf2b2cb913276
-│                       │      │                   491eea880c3 
+│                       │      ├ Fingerprint     : sha256:fe3e17dbd186af9513f691b9d00b680bfd6202eb0cbae8e562e7c
+│                       │      │                   8e85900dced 
 │                       │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
 │                       │      │                   injection 
 │                       │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
@@ -218,8 +218,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:9aaadb1242735426f24a5939299bde8aeb5bcccbb7f3aa3b2c03f
-│                       │      │                   c52f8635219 
+│                       │      ├ Fingerprint     : sha256:d7206b55007fb73b6c99400cd3ea297c1a34644b0766f253240aa
+│                       │      │                   7a3e6a7ac43 
 │                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
 │                       │      │                   resume offset exceeds the reported file size 
 │                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -266,8 +266,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:20d8eef56e093b3325971c9c9fb821960cf569361715751c8caec
-│                       │      │                   f55634ede2c 
+│                       │      ├ Fingerprint     : sha256:4c5aa936460b4b0c9ce3559b33f687bbec6cb0f9ba2d647e61ec3
+│                       │      │                   ce9d2adf610 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
 │                       │      │                   in awk_sub() function 
 │                       │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -312,8 +312,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:1205bbe582a9d9cccaf0a2fbe626ccc9c72e55ea14c61f4d5f107
-│                       │      │                   061427b963e 
+│                       │      ├ Fingerprint     : sha256:e78b18fa0d29b0e68318ab6724813a8ef19452830a261e55acc84
+│                       │      │                   efc3f304e22 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
 │                       │      │                   evalcommand() function 
 │                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -359,8 +359,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:b14831b21c0bd1fb94b38843da8b5a30ca863524145c1a49cba3e
-│                       │      │                   8ddb2b697bb 
+│                       │      ├ Fingerprint     : sha256:d0b74d85d28ea2cb74f3c49e13693ae8557cbd37a28099ea541c7
+│                       │      │                   393ad208578 
 │                       │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
 │                       │      │                   injection 
 │                       │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
@@ -416,8 +416,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:f60c2e3255a4b8519450f4c3c598d0a19627d9f643e803acfc7ab
-│                       │      │                   c039e9a7e55 
+│                       │      ├ Fingerprint     : sha256:481221930e068aa14d2577fa16d86accf6c72a84a214e0bf9e288
+│                       │      │                   5e2e89f17d0 
 │                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
 │                       │      │                   resume offset exceeds the reported file size 
 │                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -464,8 +464,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:f4c100040a322f2ee33d342abc142c9c1b5276dbe4f078084eb78
-│                       │      │                   10dfa718bda 
+│                       │      ├ Fingerprint     : sha256:52402b9e60430038cbc6a66db9b4daa975fcc968928aae862bb24
+│                       │      │                   f6f1ee1477c 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
 │                       │      │                   in awk_sub() function 
 │                       │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -510,8 +510,8 @@
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:02bc855c2b0641f525640ef439a5749f314d82e7fee0b36d83202
-│                       │      │                   07d13fc24a9 
+│                       │      ├ Fingerprint     : sha256:def5b1ac7b15cbfe0b2750445d5c3c8357cdaa3c7029eb9c85016
+│                       │      │                   e83ccc0b4fe 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
 │                       │      │                   evalcommand() function 
 │                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -557,8 +557,8 @@
 │                              ├ DataSource       ╭ ID  : alpine 
 │                              │                  ├ Name: Alpine Secdb 
 │                              │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                              ├ Fingerprint     : sha256:c9a2329ea346a34ea6cb8501729640ea70e029607996a7b013bce
-│                              │                   9aa4c29a4aa 
+│                              ├ Fingerprint     : sha256:6e23977afcd233181c067a2dac8985be78b4fa8995487a690ab5b
+│                              │                   bfb512497c2 
 │                              ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
 │                              │                   injection 
 │                              ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
@@ -597,8 +597,62 @@
 │                              │                  https://www.cve.org/CVERecord?id=CVE-2025-60876              
 │                              ├ PublishedDate   : 2025-11-10T20:15:48.683Z 
 │                              ╰ LastModifiedDate: 2026-06-17T09:50:10.33Z 
-╰ [1] ╭ Target  : Java 
-      ├ Class   : lang-pkgs 
-      ├ Type    : jar 
-      ╰ Packages 
+╰ [1] ╭ Target         : Java 
+      ├ Class          : lang-pkgs 
+      ├ Type           : jar 
+      ├ Packages        
+      ╰ Vulnerabilities ─ [0] ╭ VulnerabilityID : CVE-2026-142242 
+                              ├ VendorIDs                           
+                              │                  ───────────────────
+                              │                  GHSA-j78m-9g88-c867
+                              ├ PkgName         : io.jsonwebtoken:jjwt-impl 
+                              ├ PkgPath         : openaf/openaf.jar 
+                              ├ PkgIdentifier    ╭ PURL: pkg:maven/io.jsonwebtoken/jjwt-impl@0.13.0 
+                              │                  ╰ UID : fb75cc968ac3dc0d 
+                              ├ InstalledVersion: 0.13.0 
+                              ├ Status          : affected 
+                              ├ Layer            ╭ Digest: sha256:8329828b943d96ba8010d46f07e1d0f23bdaa85fb9826
+                              │                  │         3df7d63ba11807235a7 
+                              │                  ╰ DiffID: sha256:dd0f77bd3ac0beaa87053a68d559bab2b3b204458b3ea
+                              │                            ce43626a27252736d59 
+                              ├ SeveritySource  : ghsa 
+                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-142242 
+                              ├ DataSource       ╭ ID  : ghsa 
+                              │                  ├ Name: GitHub Security Advisory Maven 
+                              │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
+                              │                          osystem%3Amaven 
+                              ├ Fingerprint     : sha256:cc76a45fd1e9590b16b41b5ec355a4f139e247fb12cab2f5ba74d1
+                              │                   a8b24d902a 
+                              ├ Title           : JWT vulnerable to memory exhaustion through unbounded JWE
+                              │                   decompression 
+                              ├ Description     : JJWT through 0.13.0 contains an unbounded decompression
+                              │                   vulnerability in DefaultJwtParser that allows unauthenticated
+                              │                    remote attackers to exhaust memory by submitting highly
+                              │                   compressible JWEs. Attackers who know the recipient's public
+                              │                   key can craft small DEF or GZIP compressed JWEs using
+                              │                   RSA-OAEP, RSA1_5 or ECDH-ES that inflate to hundreds of
+                              │                   megabytes, causing OutOfMemoryError and denial of service. 
+                              ├ Severity        : HIGH 
+                              ├ CweIDs                  
+                              │                  ───────
+                              │                  CWE-409
+                              ├ VendorSeverity   ─ ghsa: 3 
+                              ├ CVSS             ─ ghsa ╭ V3Vector : CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H 
+                              │                         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:
+                              │                         │            N/VA:H/SC:N/SI:N/SA:N 
+                              │                         ├ V3Score  : 5.9 
+                              │                         ╰ V40Score : 8.2 
+                              ├ References       ...
+                              │                  ...
+                              │                  ...
+                              │                  ...
+                              │                  ...
+                              │                  ...
+                              │                  ...
+                              │                  ...
+                              │                  ...
+                              │                  ...
+                              │                  ...
+                              ├ PublishedDate   : 2026-12-02T17:17:48.28Z 
+                              ╰ LastModifiedDate: 2026-12-04T16:29:40.94Z 
 ```
