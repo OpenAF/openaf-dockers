@@ -12,16 +12,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r12 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124747 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:e521074454fb4755b17c758ef865a01ae091f03502d3f3c83d1c1
-│                       │      │                   53632b12825 
+│                       │      ├ Fingerprint     : sha256:3cb531ca40d796d8cebe04bdcf18f8b9a3795f32101b92d866573
+│                       │      │                   54c3fa3293e 
 │                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
 │                       │      │                   resume offset exceeds the reported file size 
 │                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -60,16 +60,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r10 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38753 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:31453a308f43677d446c4ccf65e6070a5803d4f53c4edf7f5b466
-│                       │      │                   650bdf30a2e 
+│                       │      ├ Fingerprint     : sha256:27c9f598e3213c990fad7e9b7ea48c4fbc092676f319d1364c5e8
+│                       │      │                   b4da3a42120 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
 │                       │      │                   in awk_sub() function 
 │                       │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -106,16 +106,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r13 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38755 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:ff23f0209b92fc580537676e538871a6eb8fd922cb326f73d16b7
-│                       │      │                   75513903061 
+│                       │      ├ Fingerprint     : sha256:3d75ce0cc8ed96e45ce39e42ede065242a1eae54f86e042ac485a
+│                       │      │                   2ec2e883be7 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
 │                       │      │                   evalcommand() function 
 │                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -153,16 +153,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r11 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-60876 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:b44f9be5ee8e89af16f384f48c07a45dd83ff3058a3c70cfd4c43
-│                       │      │                   7065c3a31e1 
+│                       │      ├ Fingerprint     : sha256:44045fca4c18127eebfd9b7e42ab6983a5ae3bf17229cb7e837f5
+│                       │      │                   a11f9a06ef0 
 │                       │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
 │                       │      │                   injection 
 │                       │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
@@ -210,16 +210,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r12 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124747 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:8bc29eac62a1292ce4484c23347ced4c698e85772256041f1d617
-│                       │      │                   b83bcfdfaa3 
+│                       │      ├ Fingerprint     : sha256:3a25bd5b31c52132522c2052339dd330dcce4b76944f934bce167
+│                       │      │                   cd452e19dea 
 │                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
 │                       │      │                   resume offset exceeds the reported file size 
 │                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -258,16 +258,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r10 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38753 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:95bcb54e014887b7357a0372e9d998f266a7ab79d68e278d5e912
-│                       │      │                   ca7a8ef3c0e 
+│                       │      ├ Fingerprint     : sha256:17fd40a0bd97ca9ce51c65c50eefe486674956fdfd2e4324ac04b
+│                       │      │                   ad77191ace2 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
 │                       │      │                   in awk_sub() function 
 │                       │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -304,16 +304,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r13 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38755 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:0179009e7ffe0693b19d3c7e3bb354af21f90788e0fe4bccc72d6
-│                       │      │                   f3b1d136ad1 
+│                       │      ├ Fingerprint     : sha256:657c6c0dd24e9f684c493941afaf145a28ab5ffb4f8dc4e319a7f
+│                       │      │                   462357e5331 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
 │                       │      │                   evalcommand() function 
 │                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -351,16 +351,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r11 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-60876 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:4fd2e3c960151bd64eccf6a23351fa6e57d465a1913f1eb22ec99
-│                       │      │                   75921a7ecb5 
+│                       │      ├ Fingerprint     : sha256:acc4f63e4f0f59655b5ffb0115f15762fe4664dc933544b2c9b9e
+│                       │      │                   909806bb81a 
 │                       │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
 │                       │      │                   injection 
 │                       │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
@@ -408,16 +408,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r12 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124747 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:612c33bdbe9f5795f95a0bee1c884a8cf55c32135a08db6112730
-│                       │      │                   56e7367d114 
+│                       │      ├ Fingerprint     : sha256:1ef85a3b1e50b5957857f2a842358f54b38d599d03b63371886aa
+│                       │      │                   d1db3bf33b0 
 │                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
 │                       │      │                   resume offset exceeds the reported file size 
 │                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
@@ -456,16 +456,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r10 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38753 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:a67ae489d2a902c3239c58a920880ec7623068733129c9b30869e
-│                       │      │                   99ee69db06b 
+│                       │      ├ Fingerprint     : sha256:1f14bdaaf7091fcc38b38161e01180713b8f5fbae8ca3293db3f4
+│                       │      │                   435d14c93f1 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
 │                       │      │                   in awk_sub() function 
 │                       │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
@@ -502,16 +502,16 @@
 │                       │      ├ InstalledVersion: 1.38.0-r9 
 │                       │      ├ FixedVersion    : 1.38.0-r13 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                       │      │                  │         ef20adf98bca13f0e94a 
-│                       │      │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                       │      │                            2b82e493728b82b0e1f4 
+│                       │      ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                       │      │                  │         49b17d2b6a3ddbafbc90 
+│                       │      │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                       │      │                            bcf42484f209232356b2 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38755 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:c391ca2921ffac49030925de1f97fef45ae20adf6321aa826bfaf
-│                       │      │                   ec795d15d8c 
+│                       │      ├ Fingerprint     : sha256:61eb208d5ce51f464e4226ab9af28e159078eaeff5a879fed6e71
+│                       │      │                   8eb7cb26f14 
 │                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
 │                       │      │                   evalcommand() function 
 │                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
@@ -549,16 +549,16 @@
 │                              ├ InstalledVersion: 1.38.0-r9 
 │                              ├ FixedVersion    : 1.38.0-r11 
 │                              ├ Status          : fixed 
-│                              ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843c
-│                              │                  │         ef20adf98bca13f0e94a 
-│                              │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec
-│                              │                            2b82e493728b82b0e1f4 
+│                              ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a
+│                              │                  │         49b17d2b6a3ddbafbc90 
+│                              │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66
+│                              │                            bcf42484f209232356b2 
 │                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-60876 
 │                              ├ DataSource       ╭ ID  : alpine 
 │                              │                  ├ Name: Alpine Secdb 
 │                              │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                              ├ Fingerprint     : sha256:9f4b2ff297ec42a4c6984c0378fa339800c811eeb2dcaaa614d54
-│                              │                   a0d83aa5691 
+│                              ├ Fingerprint     : sha256:67e99cec5a755c96c3f4a7734f80fe433e7daccb3e6b452596a54
+│                              │                   3842a61c025 
 │                              ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
 │                              │                   injection 
 │                              ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
@@ -611,18 +611,18 @@
                               │                  ╰ UID : fb75cc968ac3dc0d 
                               ├ InstalledVersion: 0.13.0 
                               ├ Status          : affected 
-                              ├ Layer            ╭ Digest: sha256:c1e8149a1d7000f7d11bc6dfa772eecf5ba4d392843ce
-                              │                  │         f20adf98bca13f0e94a 
-                              │                  ╰ DiffID: sha256:30db97ad36bf913622adaae515eacc613398191b01ec2
-                              │                            b82e493728b82b0e1f4 
+                              ├ Layer            ╭ Digest: sha256:b76eb542a731d9451976ac93d1e93e3e37b28447d43a4
+                              │                  │         9b17d2b6a3ddbafbc90 
+                              │                  ╰ DiffID: sha256:2ef5b7cd9a82d8800d0cfa9c5cd9d819f4f1d2af2c66b
+                              │                            cf42484f209232356b2 
                               ├ SeveritySource  : ghsa 
                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-142242 
                               ├ DataSource       ╭ ID  : ghsa 
                               │                  ├ Name: GitHub Security Advisory Maven 
                               │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
                               │                          osystem%3Amaven 
-                              ├ Fingerprint     : sha256:bf2dbfdfabd951c67c715044b300e678ecc1cf00391826c7cea1dc
-                              │                   cef45c33cc 
+                              ├ Fingerprint     : sha256:e0fcb8d7c0a1d38b1c0c8b3fa2c990535b6fa5f3c20d4648f7b36b
+                              │                   9449108eae 
                               ├ Title           : JWT vulnerable to memory exhaustion through unbounded JWE
                               │                   decompression 
                               ├ Description     : JJWT through 0.13.0 contains an unbounded decompression
