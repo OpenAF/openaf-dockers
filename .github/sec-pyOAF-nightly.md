@@ -87,20 +87,12 @@
 │                       │      │                           ╰ V3Score : 7.5 
 │                       │      ├ References                                                                    
 │                       │      │                  ─────────────────────────────────────────────────────────────
-│                       │      │                  https://github.com/jwtk/jjwt/blob/0.13.0/impl/src/main/java/i
-│                       │      │                  o/jsonwebtoken/impl/compression/AbstractCompressionAlgorithm.
-│                       │      │                  ...                                                          
+│                       │      │                  http://busybox.com                                           
 │                       │      │                  https://access.redhat.com/security/cve/CVE-2026-38753        
-│                       │      │                                                                               
-│                       │      │                                                                               
 │                       │      │                  https://busybox.net                                          
-│                       │      │                                                                               
-│                       │      │                                                                               
 │                       │      │                  https://lists.busybox.net/pipermail/busybox/2026-June/092352.
 │                       │      │                  html                                                         
-│                       │      │                                                                               
 │                       │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-38753              
-│                       │      │                                                                               
 │                       │      │                                                                               
 │                       │      │                  https://www.cve.org/CVERecord?id=CVE-2026-38753              
 │                       │      ├ PublishedDate   : 2026-07-15T21:16:36.677Z 
