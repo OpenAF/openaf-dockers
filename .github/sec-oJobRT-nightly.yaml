@@ -13,14 +13,14 @@
     FixedVersion: 1.38.0-r12
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124747
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:d58698fc7bdd3e1017119b573d37436786a4d3670a41d3c4c42b5b6295cefcb8
+    Fingerprint: sha256:fe999cd4b2f0777f594c6f9df1d8953f1303dcd72c18e2f0d56cd26241f3a4a0
     Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
     Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
     Severity: HIGH
@@ -50,14 +50,14 @@
     FixedVersion: 1.38.0-r10
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:accf117d4d08150ee0b9b244dd2d4e5e8f970f718f2ddb5ae7bc1ab9222f9ab2
+    Fingerprint: sha256:fcabcbef52e8d539f9f2c2f116fbe5e0f5710bcbfdfbe30158660c18f0ab6018
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -90,14 +90,14 @@
     FixedVersion: 1.38.0-r13
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38755
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:0595fd0252216c1c9bd2d47de66412a184dbe4cfed78b50903ccfca8c09cf610
+    Fingerprint: sha256:bd1e5c70a3c5038f9fa9b2ab586e335c05d9edc4f531853c65748767b88598dc
     Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
     Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
     Severity: MEDIUM
@@ -131,14 +131,14 @@
     FixedVersion: 1.38.0-r11
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-60876
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:8014f9de152f225256fe72b0bb9137c287cdedf48a090723733ae174f9322b03
+    Fingerprint: sha256:50a0714b0b9dbc05c66621521fedb332f376a24799a2b6e17f203be49e9f7ed9
     Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
     Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
     Severity: LOW
@@ -173,14 +173,14 @@
     FixedVersion: 1.38.0-r12
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124747
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:e8480929a922e6887d6ffedf2213c71263c3f57a0477ed038e4dda6f7c053fcb
+    Fingerprint: sha256:82b1434af155c716dcade1fe493b8f6697f69b28c1b1efece816c161fff2460b
     Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
     Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
     Severity: HIGH
@@ -210,14 +210,14 @@
     FixedVersion: 1.38.0-r10
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:8569661c2e886cab06b2730bb63c6868a8d9b0d3c334f06b16c72fb5c48be59c
+    Fingerprint: sha256:84e2c3369d183b233bf2e7a98fdb1c46fed5bb959506aed005fe8eca4ec85c87
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -250,14 +250,14 @@
     FixedVersion: 1.38.0-r13
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38755
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:1328c18ff4454f5eca4a7cf13038608114974b8553909cbd5cfd39deb5f14b24
+    Fingerprint: sha256:458d410ab9fc1dd4ed836d1de8b89c68221b388e8faeaecf0d27ef8cfaf2a64f
     Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
     Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
     Severity: MEDIUM
@@ -291,14 +291,14 @@
     FixedVersion: 1.38.0-r11
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-60876
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:2782199950e26bdb55f89c46260d11e5a58689aff8e8159b5256ecfe0e4feb6f
+    Fingerprint: sha256:732a33b8129403a231ca3dd535d7e070654b1b4dfe014088ebf4de35035b08fd
     Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
     Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
     Severity: LOW
@@ -333,14 +333,14 @@
     FixedVersion: 1.38.0-r12
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124747
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:3e48f0cc7d09af3b832cbbee177e126dcd6bc783125aed47b7f4cece9095edd6
+    Fingerprint: sha256:168fdd55bea913e94328a4927bbe79f99e06d2713b124ca192e3d57c5a09a95e
     Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
     Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
     Severity: HIGH
@@ -370,14 +370,14 @@
     FixedVersion: 1.38.0-r10
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:a104441a9a415088d71f2200936f47b30863757111378e5a15fbaee5217989c8
+    Fingerprint: sha256:dfb18d4bb0c0352c58286eafa965f13c0ce940b88f887aa5f95415feb945f9e6
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -410,14 +410,14 @@
     FixedVersion: 1.38.0-r13
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38755
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:81f99e8d578a9ff70124fb333471e1d70114425ae5f2e7561d95612785fa71fb
+    Fingerprint: sha256:2ae3372937eb1251adb4956ed5cb8bd1eced1086e89e9f755bb7e9353f9e67ae
     Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
     Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
     Severity: MEDIUM
@@ -451,14 +451,14 @@
     FixedVersion: 1.38.0-r11
     Status: fixed
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-60876
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:2c98ee9e9c29dbf3ab700dc11207534699a99fd6ade0e4dfe9990eebb0472e09
+    Fingerprint: sha256:76ff019f90ce66705b54ea6cf137a3c4ddec3acc95feea95125950b3629eab95
     Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
     Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
     Severity: LOW
@@ -499,15 +499,15 @@
     InstalledVersion: 0.13.0
     Status: affected
     Layer:
-      Digest: sha256:3d31d5f2c2ae514f92993db966953f69eb9a22f8be49ed3c5ba749d738e52936
-      DiffID: sha256:2bc49050fe2cc21d954c7cd0dafa1d70e000a52a3f163eb781d23b7e57469ae5
+      Digest: sha256:9dbb3eae00b14a6a250455e5e81fe52322e75edeebe137d4a4dc8eb59e1f7f16
+      DiffID: sha256:239e38b2b99c3c9beda2a11a245404a47c11b146e8481ec85e791a4aa54019ab
     SeveritySource: ghsa
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-142242
     DataSource:
       ID: ghsa
       Name: GitHub Security Advisory Maven
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven
-    Fingerprint: sha256:b70326294d43cce7621e4f6808aa3bed3781ac3ad4eb74830fbf11aefa8445d3
+    Fingerprint: sha256:e6e1df7ce52c91ec22fd1d4c72d9546479bd350ba98f47c558cdcc0c3861e06b
     Title: JWT vulnerable to memory exhaustion through unbounded JWE decompression
     Description: JJWT through 0.13.0 contains an unbounded decompression vulnerability in DefaultJwtParser that allows unauthenticated remote attackers to exhaust memory by submitting highly compressible JWEs. Attackers who know the recipient's public key can craft small DEF or GZIP compressed JWEs using RSA-OAEP, RSA1_5 or ECDH-ES that inflate to hundreds of megabytes, causing OutOfMemoryError and denial of service.
     Severity: HIGH
